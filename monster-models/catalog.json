@@ -854,6 +854,41 @@
       "defaultAnimation": "MAIN | em057_00 | 0003"
     },
     {
+      "id": "em058_00",
+      "em": "em058",
+      "title": "岚龙",
+      "nameEn": "Amatsu",
+      "nameJa": "アマツマガツチ",
+      "game": "怪物猎人：崛起 曙光",
+      "games": [
+        "怪物猎人：崛起 曙光"
+      ],
+      "species": "古龙种",
+      "detail": "完整体 · 185 段原版动作 · 触须动作近似适配",
+      "releaseTag": "amatsu-sunbreak-v1",
+      "file": "Amatsu_All_Actions_ChainPose.glb",
+      "size": 34505676,
+      "sha": "92cc740f9dd1a91dcee2379adf763dfcddd0e025a0fc517ae706e979d8bfa9cb",
+      "iconFile": "Amatsu_Icon.png",
+      "iconSize": 118602,
+      "iconSha": "8e5052bef9cf2220b3660d7d3ff9a387b4eaa7f4920dea771a93a2a2534e4785",
+      "hiddenNodes": [],
+      "cameraAnchor": "Cog",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 55000,
+      "fillLux": 24000,
+      "ambientLux": 38000,
+      "defaultAnimation": "em058_00_01001_Loop",
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": []
+    },
+    {
       "id": "em082_00",
       "em": "em082",
       "title": "泡狐龙",
