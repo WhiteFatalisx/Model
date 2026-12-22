@@ -1734,7 +1734,8 @@
                 "SafiJiiva_DesktopMesh_21"
               ]
             }
-          ]
+          ],
+          "inheritEmissiveFrom": "supercritical"
         }
       ],
       "hiddenNodes": [],
