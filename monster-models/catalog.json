@@ -880,33 +880,6 @@
       "mods": []
     },
     {
-      "id": "em082_tengen",
-      "em": "em082",
-      "title": "天眼状态（骨骼）",
-      "nameEn": "Mizutsune",
-      "nameJa": "タマミツネ",
-      "game": "怪物猎人：荒野",
-      "games": [
-        "怪物猎人：荒野"
-      ],
-      "species": "海龙种",
-      "detail": "原版头鳍、背鳍和触须姿态组合 · 无特效",
-      "releaseTag": "mizutsune-tengen-bone-v1",
-      "file": "Mizutsune_Tengen_BonePose.glb",
-      "size": 155951548,
-      "sha": "479149608935b650fbf720d4bdba0e179de5ee73dd343612c705d6ab70230773",
-      "iconFile": "Mizutsune_Tengen_Icon.png",
-      "iconSize": 103655,
-      "iconSha": "b55a6277f5f47249ebaa6b83bc93df0c3e435acdd5e476a938217ef5293a6ca6",
-      "hiddenNodes": [],
-      "defaultAnimation": "em0082_00_003_Loop",
-      "loopDefault": true,
-      "displacementDefault": true,
-      "cameraFollowDefault": false,
-      "mods": [],
-      "variantOf": "em082_00"
-    },
-    {
       "id": "em086_05",
       "em": "em086",
       "title": "神秘红光天彗龙",
