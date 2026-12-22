@@ -271,6 +271,13 @@
                     },
                     "additionalProperties": false
                   }
+                },
+                "disableEmissive": {
+                  "type": "boolean"
+                },
+                "inheritEmissiveFrom": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9][a-z0-9_-]{0,31}$"
                 }
               },
               "allOf": [
@@ -317,6 +324,43 @@
                       "hideNodes",
                       "showNodes"
                     ]
+                  }
+                },
+                {
+                  "if": {
+                    "required": [
+                      "inheritEmissiveFrom"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "kind": {
+                        "const": "mesh"
+                      },
+                      "disableEmissive": {
+                        "const": false
+                      }
+                    },
+                    "required": [
+                      "meshPriority",
+                      "meshReplacements",
+                      "hideNodes",
+                      "showNodes"
+                    ]
+                  }
+                },
+                {
+                  "if": {
+                    "required": [
+                      "disableEmissive"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "kind": {
+                        "const": "mesh"
+                      }
+                    }
                   }
                 }
               ],
