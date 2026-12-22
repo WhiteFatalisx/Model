@@ -1058,7 +1058,75 @@
           ],
           "refraction": false,
           "defaultEnabled": false,
-          "exclusiveGroup": "risen_state"
+          "meshPriority": 10,
+          "meshReplacements": [
+            {
+              "base": "LOD_0_Group_0_Sub_1__film_00",
+              "show": [
+                "energy__LOD_0_Group_0_Sub_1__film_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_2__body_00",
+              "show": [
+                "energy__LOD_0_Group_0_Sub_2__body_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_3__jet_00",
+              "show": [
+                "energy__LOD_0_Group_0_Sub_3__jet_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_100_Sub_0__body_00",
+              "show": [
+                "energy__LOD_0_Group_100_Sub_0__body_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_102_Sub_0__body_00",
+              "show": [
+                "energy__LOD_0_Group_102_Sub_0__body_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_103_Sub_0__jet_00",
+              "show": [
+                "energy__LOD_0_Group_103_Sub_0__jet_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_104_Sub_0__jet_00",
+              "show": [
+                "energy__LOD_0_Group_104_Sub_0__jet_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_104_Sub_1__body_00",
+              "show": [
+                "energy__LOD_0_Group_104_Sub_1__body_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_105_Sub_0__body_00",
+              "show": [
+                "energy__LOD_0_Group_105_Sub_0__body_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_106_Sub_0__body_00",
+              "show": [
+                "energy__LOD_0_Group_106_Sub_0__body_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_107_Sub_0__body_00",
+              "show": [
+                "energy__LOD_0_Group_107_Sub_0__body_00"
+              ]
+            }
+          ]
         },
         {
           "id": "overcome",
@@ -1098,7 +1166,75 @@
           ],
           "refraction": false,
           "defaultEnabled": false,
-          "exclusiveGroup": "risen_state"
+          "meshPriority": 100,
+          "meshReplacements": [
+            {
+              "base": "LOD_0_Group_0_Sub_1__film_00",
+              "show": [
+                "overcome__LOD_0_Group_0_Sub_1__film_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_2__body_00",
+              "show": [
+                "overcome__LOD_0_Group_0_Sub_2__body_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_3__jet_00",
+              "show": [
+                "overcome__LOD_0_Group_0_Sub_3__jet_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_100_Sub_0__body_00",
+              "show": [
+                "overcome__LOD_0_Group_100_Sub_0__body_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_102_Sub_0__body_00",
+              "show": [
+                "overcome__LOD_0_Group_102_Sub_0__body_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_103_Sub_0__jet_00",
+              "show": [
+                "overcome__LOD_0_Group_103_Sub_0__jet_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_104_Sub_0__jet_00",
+              "show": [
+                "overcome__LOD_0_Group_104_Sub_0__jet_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_104_Sub_1__body_00",
+              "show": [
+                "overcome__LOD_0_Group_104_Sub_1__body_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_105_Sub_0__body_00",
+              "show": [
+                "overcome__LOD_0_Group_105_Sub_0__body_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_106_Sub_0__body_00",
+              "show": [
+                "overcome__LOD_0_Group_106_Sub_0__body_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_107_Sub_0__body_00",
+              "show": [
+                "overcome__LOD_0_Group_107_Sub_0__body_00"
+              ]
+            }
+          ]
         }
       ],
       "iconFile": "Risen_Valstrax_Icon.png",
@@ -1862,7 +1998,8 @@
                 "Xenojiiva_DesktopMesh_05"
               ]
             }
-          ]
+          ],
+          "disableEmissive": true
         }
       ],
       "hiddenNodes": []
