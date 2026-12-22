@@ -110,9 +110,23 @@ def validate_mode_pairs(modes):
                 require(maps[a["id"]] is not None and maps[b["id"]] is not None,"shared base without explicit replacements")
                 require(a["meshPriority"]!=b["meshPriority"],"equal mesh priorities on shared base")
 
+def validate_emission_inheritance(modes):
+    by_id={m["id"]:m for m in modes}
+    for receiver in modes:
+        if "inheritEmissiveFrom" not in receiver:continue
+        key=receiver["inheritEmissiveFrom"]
+        require(isinstance(key,str) and re.fullmatch(r"[a-z0-9][a-z0-9_-]{0,31}",key),"invalid emission donor id")
+        donor=by_id.get(key)
+        require(donor is not None and receiver.get("kind")=="mesh" and donor.get("kind")=="mesh","unknown or non-mesh emission donor")
+        require(not receiver.get("disableEmissive") and not donor.get("disableEmissive") and "inheritEmissiveFrom" not in donor,"emission inheritance conflict or chain")
+        rm= replacement_map(receiver); dm=replacement_map(donor)
+        require(rm is not None and dm is not None and bool(rm[0]&dm[0]) and donor["meshPriority"]<receiver["meshPriority"],"emission inheritance requires overlapping ordered replacement maps")
+        require(not receiver.get("exclusiveGroup") or receiver.get("exclusiveGroup")!=donor.get("exclusiveGroup"),"emission donor and receiver must be simultaneously selectable")
+
 def validate_forms(models, full_catalog=False):
     by_id={}
     for r in models:
+        validate_emission_inheritance(r.get("mods",[]))
         for mode in r.get("mods",[]):
             if "disableEmissive" in mode:
                 require(mode.get("kind")=="mesh" and type(mode["disableEmissive"]) is bool,"disableEmissive must be a boolean on mesh modes")
