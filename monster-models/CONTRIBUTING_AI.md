@@ -87,6 +87,12 @@
 
 最低客户端版本：26.12.22.28。旧版客户端仅刷新目录不会应用本字段。
 
+### 3.6 独立自发光继承（可选）
+
+较高优先级的 mesh 模式可声明 `"inheritEmissiveFrom": "<较低优先级的模式 ID>"`。仅当两个模式都已启用时生效。重叠网格仍由较高优先级的模式控制；查看器仅在相同替换基节点下、坐标/法线/UV0/关节/权重/索引完全一致且基础色贴图哈希相同的不透明标准表面继承自发光贴图、自发光因子及强度，不改变其余材质、任何网格或动画。两个模式必须使用显式 `meshReplacements`，且源模式优先级低于接收模式；不能形成链式继承，不能与 `disableEmissive` 同时设置。已有发光贴图、材质不透明度异常、使用额外UV通道或纹理变换的表面不适用。退出任一模式即恢复原有材质。
+
+最低客户端版本：26.12.23.2。旧客户端不会应用继承字段。
+
 ## 4. 目录字段
 
 文件：[`monster-models/catalog.json`](./catalog.json)，顶层必须为 `{"schema":1,"models":[...]}`。传给维护者的 `entry.json` 可以只含一个模型对象。
@@ -117,7 +123,7 @@
 
 每种完整形态使用自己的稳定 ID、GLB、图标、真实动作名称、默认动作及 `mods`，不继承主模型骨架或局部网格配置；原版与亚种允许不同骨骼和动作数量。各形态按 SHA 独立下载、校验和更新，切换先释放旧模型再载入新模型。若同一族有多个变种，均直接指向主模型（如 `em001_01`、`em001_02` 的 `variantOf` 均为 `em001_00`）。提交独立资产时执行原有 GLB 校验；合并目录时额外执行 `python validate_submission.py catalog.json --catalog-only`，拒绝缺父项、跨 EM、重复 ID、多级关系或重复的整模型文件名。
 
-MOD 对象：`id`（唯一，`[a-z0-9][a-z0-9_-]{0,31}`）、`title`（功能显示名，≤48 字符）、`kind`（mesh）、`baseSha`（基础 GLB 的 SHA-256）、`releaseTag/file/size/sha`（附件实际数据）、`jointCount`（1–256）、`showNodes`（1–128 项）、`hideNodes`（0–128 项）、`refraction`（默认 false）、`defaultEnabled`（默认 false）、`exclusiveGroup`（可选，同 ID 格式）、`meshPriority` 和 `meshReplacements`（可选，成对出现，见 3.4）、`disableEmissive`（可选，见 3.5）。节点名大小写敏感；每个 MOD 节点名 ≤120 字符。
+MOD 对象：`id`（唯一，`[a-z0-9][a-z0-9_-]{0,31}`）、`title`（功能显示名，≤48 字符）、`kind`（mesh）、`baseSha`（基础 GLB 的 SHA-256）、`releaseTag/file/size/sha`（附件实际数据）、`jointCount`（1–256）、`showNodes`（1–128 项）、`hideNodes`（0–128 项）、`refraction`（默认 false）、`defaultEnabled`（默认 false）、`exclusiveGroup`（可选，同 ID 格式）、`meshPriority` 和 `meshReplacements`（可选，成对出现，见 3.4）、`disableEmissive`（可选，见 3.5）、`inheritEmissiveFrom`（可选，见 3.6）。节点名大小写敏感；每个 MOD 节点名 ≤120 字符。
 
 ### 条目模板
 
