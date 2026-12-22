@@ -42,9 +42,9 @@
       "title": "樱火龙",
       "nameEn": "Pink Rathian",
       "nameJa": "リオレイア亜種",
-      "game": "怪物猎人：世界 冰原",
+      "game": "怪物猎人：世界",
       "games": [
-        "怪物猎人：世界 冰原"
+        "怪物猎人：世界"
       ],
       "species": "飞龙种",
       "detail": "粉色太太",
@@ -78,9 +78,9 @@
       "title": "金火龙",
       "nameEn": "Gold Rathian",
       "nameJa": "リオレイア希少種",
-      "game": "怪物猎人：世界 冰原",
+      "game": "怪物猎人：世界",
       "games": [
-        "怪物猎人：世界 冰原"
+        "怪物猎人：世界"
       ],
       "species": "飞龙种",
       "detail": "金色太太",
@@ -149,9 +149,9 @@
       "title": "苍火龙",
       "nameEn": "Azure Rathalos",
       "nameJa": "リオレウス亜種",
-      "game": "怪物猎人：世界 冰原",
+      "game": "怪物猎人：世界",
       "games": [
-        "怪物猎人：世界 冰原"
+        "怪物猎人：世界"
       ],
       "species": "飞龙种",
       "detail": "没那么无能的丈夫",
@@ -185,9 +185,9 @@
       "title": "银火龙",
       "nameEn": "Silver Rathalos",
       "nameJa": "リオレウス希少種",
-      "game": "怪物猎人：世界 冰原",
+      "game": "怪物猎人：世界",
       "games": [
-        "怪物猎人：世界 冰原"
+        "怪物猎人：世界"
       ],
       "species": "飞龙种",
       "detail": "有点用的丈夫",
@@ -225,9 +225,9 @@
       "file": "Fatalis_Iceborne_All_Actions.glb",
       "size": 243755644,
       "sha": "b194ac8d6d2b4572dd7ef3508211549a925594d6884e0e0b8348b84c300a2989",
-      "game": "怪物猎人：世界 冰原",
+      "game": "怪物猎人：世界",
       "games": [
-        "怪物猎人：世界 冰原"
+        "怪物猎人：世界"
       ],
       "species": "古龙种",
       "iconFile": "Fatalis_Kiranico_Icon_Compat.png",
@@ -269,9 +269,9 @@
       "title": "迅龙",
       "nameEn": "Nargacuga",
       "nameJa": "ナルガクルガ",
-      "game": "怪物猎人：世界 冰原",
+      "game": "怪物猎人：世界",
       "games": [
-        "怪物猎人：世界 冰原"
+        "怪物猎人：世界"
       ],
       "species": "飞龙种",
       "detail": "烧迅喵",
@@ -303,9 +303,9 @@
       "title": "煌黑龙",
       "nameEn": "Alatreon",
       "nameJa": "アルバトリオン",
-      "game": "怪物猎人：世界 冰原",
+      "game": "怪物猎人：世界",
       "games": [
-        "怪物猎人：世界 冰原"
+        "怪物猎人：世界"
       ],
       "species": "古龙种",
       "detail": "烧艾尔",
@@ -789,9 +789,9 @@
       "title": "雷狼龙",
       "nameEn": "Zinogre",
       "nameJa": "ジンオウガ",
-      "game": "怪物猎人：世界 冰原",
+      "game": "怪物猎人：世界",
       "games": [
-        "怪物猎人：世界 冰原"
+        "怪物猎人：世界"
       ],
       "species": "牙龙种",
       "detail": "烧雷狼",
@@ -823,9 +823,9 @@
       "title": "狱狼龙",
       "nameEn": "Stygian Zinogre",
       "nameJa": "ジンオウガ亜種",
-      "game": "怪物猎人：世界 冰原",
+      "game": "怪物猎人：世界",
       "games": [
-        "怪物猎人：世界 冰原"
+        "怪物猎人：世界"
       ],
       "species": "牙龙种",
       "detail": "423 个原版动作 · 完整体",
@@ -859,9 +859,9 @@
       "title": "岚龙",
       "nameEn": "Amatsu",
       "nameJa": "アマツマガツチ",
-      "game": "怪物猎人：崛起 曙光",
+      "game": "怪物猎人：崛起",
       "games": [
-        "怪物猎人：崛起 曙光"
+        "怪物猎人：崛起"
       ],
       "species": "古龙种",
       "detail": "完整体 · 185 段原版动作 · 触须重力适配",
@@ -994,9 +994,9 @@
       "title": "怪异克服天彗龙",
       "nameEn": "Risen Crimson Glow Valstrax",
       "nameJa": "傀異克服バルファルク",
-      "game": "怪物猎人：崛起 曙光",
+      "game": "怪物猎人：崛起",
       "games": [
-        "怪物猎人：崛起 曙光"
+        "怪物猎人：崛起"
       ],
       "species": "古龙种",
       "detail": "完整体 · 398 段原版动作",
@@ -1281,9 +1281,9 @@
       "title": "歼世灭尽龙",
       "nameEn": "Ruiner Nergigante",
       "nameJa": "悉くを殲ぼすネルギガンテ",
-      "game": "怪物猎人：世界 冰原",
+      "game": "怪物猎人：世界",
       "games": [
-        "怪物猎人：世界 冰原"
+        "怪物猎人：世界"
       ],
       "species": "古龙种",
       "detail": "完整体 · 原版动作",
@@ -1332,9 +1332,9 @@
       "title": "冥赤龙",
       "nameEn": "Safi'jiiva",
       "nameJa": "ムフェト・ジーヴァ",
-      "game": "怪物猎人：世界 冰原",
+      "game": "怪物猎人：世界",
       "games": [
-        "怪物猎人：世界 冰原"
+        "怪物猎人：世界"
       ],
       "species": "古龙种",
       "detail": "吸多了",
@@ -2010,9 +2010,9 @@
       "title": "风漂龙",
       "nameEn": "Legiana",
       "nameJa": "レイギエナ",
-      "game": "怪物猎人：世界 冰原",
+      "game": "怪物猎人：世界",
       "games": [
-        "怪物猎人：世界 冰原"
+        "怪物猎人：世界"
       ],
       "species": "飞龙种",
       "detail": "山歌对唱一号",
@@ -2069,9 +2069,9 @@
       "title": "霜翼风漂龙",
       "nameEn": "Shrieking Legiana",
       "nameJa": "凍て刺すレイギエナ",
-      "game": "怪物猎人：世界 冰原",
+      "game": "怪物猎人：世界",
       "games": [
-        "怪物猎人：世界 冰原"
+        "怪物猎人：世界"
       ],
       "species": "飞龙种",
       "detail": "山歌对唱2号",
@@ -2137,9 +2137,9 @@
       "title": "冰呪龙",
       "nameEn": "Velkhana",
       "nameJa": "イヴェルカーナ",
-      "game": "怪物猎人：世界 冰原",
+      "game": "怪物猎人：世界",
       "games": [
-        "怪物猎人：世界 冰原"
+        "怪物猎人：世界"
       ],
       "species": "古龙种",
       "detail": "烧冰冰",
@@ -2253,9 +2253,9 @@
       "title": "溟波龙",
       "nameEn": "Namielle",
       "nameJa": "ネロミェール",
-      "game": "怪物猎人：世界 冰原",
+      "game": "怪物猎人：世界",
       "games": [
-        "怪物猎人：世界 冰原"
+        "怪物猎人：世界"
       ],
       "species": "古龙种",
       "detail": "抽水马桶",
@@ -2339,9 +2339,9 @@
       "title": "原初爵银龙",
       "nameEn": "Primordial Malzeno",
       "nameJa": "原初を刻むメル・ゼナ",
-      "game": "怪物猎人：崛起 曙光",
+      "game": "怪物猎人：崛起",
       "games": [
-        "怪物猎人：崛起 曙光"
+        "怪物猎人：崛起"
       ],
       "species": "古龙种",
       "detail": "烧爵",
