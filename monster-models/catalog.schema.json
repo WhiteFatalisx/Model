@@ -1,0 +1,373 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Valstrax model catalog schema 1",
+  "type": "object",
+  "required": [
+    "schema",
+    "models"
+  ],
+  "properties": {
+    "schema": {
+      "const": 1
+    },
+    "models": {
+      "type": "array",
+      "maxItems": 256,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "em",
+          "title",
+          "releaseTag",
+          "file",
+          "size",
+          "sha"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^em[0-9]{3,5}_[a-z0-9]{1,20}$"
+          },
+          "em": {
+            "type": "string",
+            "pattern": "^em[0-9]{3,5}$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 38
+          },
+          "nameEn": {
+            "type": "string",
+            "maxLength": 96
+          },
+          "nameJa": {
+            "type": "string",
+            "maxLength": 96
+          },
+          "game": {
+            "type": "string",
+            "maxLength": 96
+          },
+          "games": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "maxLength": 96
+            }
+          },
+          "species": {
+            "type": "string",
+            "maxLength": 48
+          },
+          "detail": {
+            "type": "string",
+            "maxLength": 100
+          },
+          "icon": {
+            "type": "string",
+            "maxLength": 35
+          },
+          "iconFile": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{1,100}\\.png$"
+          },
+          "iconSize": {
+            "type": "integer",
+            "minimum": 8,
+            "maximum": 262144
+          },
+          "iconSha": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "releaseTag": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,79}$"
+          },
+          "file": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{1,100}\\.glb$"
+          },
+          "size": {
+            "type": "integer",
+            "minimum": 28,
+            "maximum": 402653184
+          },
+          "sha": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "hiddenNodes": {
+            "type": "array",
+            "uniqueItems": true,
+            "maxItems": 32,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120
+            }
+          },
+          "cameraAnchor": {
+            "type": "string",
+            "maxLength": 120
+          },
+          "cameraHome": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "items": {
+              "type": "number",
+              "minimum": -30,
+              "maximum": 30
+            }
+          },
+          "keyLux": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 150000
+          },
+          "fillLux": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 150000
+          },
+          "ambientLux": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 150000
+          },
+          "defaultAnimation": {
+            "type": "string",
+            "maxLength": 160
+          },
+          "loopDefault": {
+            "type": "boolean"
+          },
+          "displacementDefault": {
+            "type": "boolean"
+          },
+          "cameraFollowDefault": {
+            "type": "boolean"
+          },
+          "mods": {
+            "type": "array",
+            "maxItems": 16,
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "title",
+                "kind",
+                "baseSha"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9][a-z0-9_-]{0,31}$"
+                },
+                "title": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 48
+                },
+                "baseSha": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "kind": {
+                  "enum": [
+                    "mesh",
+                    "legacyFatalisEye",
+                    "legacyFatalisMesh"
+                  ]
+                },
+                "releaseTag": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,79}$"
+                },
+                "file": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9_-]{1,100}\\.glb$"
+                },
+                "size": {
+                  "type": "integer",
+                  "minimum": 28,
+                  "maximum": 134217728
+                },
+                "sha": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "jointCount": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 256
+                },
+                "showNodes": {
+                  "type": "array",
+                  "uniqueItems": true,
+                  "maxItems": 128,
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 120
+                  },
+                  "minItems": 1
+                },
+                "hideNodes": {
+                  "type": "array",
+                  "uniqueItems": true,
+                  "maxItems": 128,
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 120
+                  }
+                },
+                "refraction": {
+                  "type": "boolean"
+                },
+                "defaultEnabled": {
+                  "type": "boolean"
+                },
+                "exclusiveGroup": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9][a-z0-9_-]{0,31}$"
+                },
+                "meshPriority": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "meshReplacements": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 128,
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "base",
+                      "show"
+                    ],
+                    "properties": {
+                      "base": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 120
+                      },
+                      "show": {
+                        "type": "array",
+                        "minItems": 1,
+                        "maxItems": 128,
+                        "uniqueItems": true,
+                        "items": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 120
+                        }
+                      }
+                    },
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "kind": {
+                        "const": "mesh"
+                      }
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "file",
+                      "size",
+                      "sha",
+                      "jointCount",
+                      "showNodes"
+                    ]
+                  }
+                },
+                {
+                  "if": {
+                    "anyOf": [
+                      {
+                        "required": [
+                          "meshPriority"
+                        ]
+                      },
+                      {
+                        "required": [
+                          "meshReplacements"
+                        ]
+                      }
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "kind": {
+                        "const": "mesh"
+                      }
+                    },
+                    "required": [
+                      "hideNodes",
+                      "showNodes"
+                    ]
+                  }
+                }
+              ],
+              "dependentRequired": {
+                "meshPriority": [
+                  "meshReplacements"
+                ],
+                "meshReplacements": [
+                  "meshPriority"
+                ]
+              }
+            }
+          },
+          "rootMotion": {
+            "type": "object",
+            "required": [
+              "baseSha",
+              "file",
+              "size",
+              "sha"
+            ],
+            "properties": {
+              "baseSha": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "releaseTag": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,79}$"
+              },
+              "file": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9_-]{1,100}\\.vfm$"
+              },
+              "size": {
+                "type": "integer",
+                "minimum": 28,
+                "maximum": 20971520
+              },
+              "sha": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            }
+          },
+          "variantOf": {
+            "type": "string",
+            "pattern": "^em[0-9]{3,5}_[a-z0-9]{1,20}$"
+          }
+        }
+      }
+    }
+  }
+}

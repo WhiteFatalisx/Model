@@ -1,0 +1,169 @@
+#!/usr/bin/env python3
+"""Offline preflight for the public Valstrax catalog; no network or credentials."""
+import argparse, hashlib, json, mmap, struct, re, math
+from pathlib import Path
+
+def require(ok, msg):
+    if not ok: raise ValueError(msg)
+
+def asset(root, obj, file_key="file", size_key="size", sha_key="sha", max_bytes=384*1024*1024):
+    name=obj[file_key];size=obj[size_key];sha=obj[sha_key]
+    require(re.fullmatch(r"[A-Za-z0-9_-]{1,100}\.(glb|png|vfm)",name),f"invalid filename {name}")
+    require(type(size) is int and 0<size<=max_bytes,f"size limit {name}")
+    require(re.fullmatch(r"[0-9a-f]{64}",sha),f"invalid SHA {name}")
+    p=root/name;require(p.is_file() and p.stat().st_size==size,f"size or missing file {name}")
+    with p.open("rb") as f: require(hashlib.file_digest(f,"sha256").hexdigest()==sha,f"SHA mismatch {name}")
+    return p
+
+def glb(path, allow_palettes=False, overlay=False):
+    with path.open("rb") as f, mmap.mmap(f.fileno(),0,access=mmap.ACCESS_READ) as b:
+        magic,version,total,n,t=struct.unpack_from("<IIIII",b)
+        require((magic,version,total,t)==(0x46546c67,2,len(b),0x4e4f534a),"GLB header")
+        require(n%4==0 and n<=(8 if overlay else 192 if allow_palettes else 64)*1024*1024,"JSON chunk limit")
+        j=json.loads(b[20:20+n]);nn,tt=struct.unpack_from("<II",b,20+n);start=28+n
+        require(tt==0x004e4942 and nn==len(b)-start,"BIN chunk")
+        require(len(j["buffers"])==1 and not j["buffers"][0].get("uri"),"embedded buffer")
+        require(all("uri" not in i for i in j.get("images",[])),"external images")
+        skins=j["skins"];nodes=j["nodes"]
+        require(n<=(8 if overlay else 64 if len(skins)==1 else 192)*1024*1024,"JSON chunk limit for single-skin assets")
+        require(1<=len(skins)<=64 and (len(skins)==1 or allow_palettes),"one skin required for replacement models; base-only assets may use up to 64 palettes")
+        joints=[];mats=[];joint_binds={};palette_sizes=[]
+        for skin in skins:
+            palette=[nodes[i]["name"] for i in skin["joints"]]
+            require(1<=len(palette)<=256 and len(set(palette))==len(palette) and all(palette),"bone palette limit or names")
+            palette_sizes.append(len(palette))
+            a=j["accessors"][skin["inverseBindMatrices"]];v=j["bufferViews"][a["bufferView"]]
+            require(a["componentType"]==5126 and a["type"]=="MAT4" and a["count"]==len(palette) and v.get("byteStride",64)==64,"inverse bind accessor")
+            off=start+v.get("byteOffset",0)+a.get("byteOffset",0)
+            require(off>=start and off+64*len(palette)<=len(b),"inverse bind bounds")
+            bind=struct.unpack_from("<"+"f"*(16*len(palette)),b,off)
+            require(all(math.isfinite(x) for x in bind),"non-finite bind matrices")
+            for k,name in enumerate(palette):
+                matrix=bind[16*k:16*(k+1)]
+                if name in joint_binds:
+                    require(all(abs(x-y)<=1e-5 for x,y in zip(matrix,joint_binds[name])),"palette joint bind mismatch: "+name)
+                else:
+                    joint_binds[name]=matrix;joints.append(name);mats.extend(matrix)
+        renderables={}
+        for node in nodes:
+            if "mesh" not in node:continue
+            name=node["name"];require(name not in renderables,"duplicate render node "+name)
+            skin=node.get("skin");require(type(skin) is int and 0<=skin<len(skins),"unskinned render node "+name)
+            renderables[name]=node["mesh"]
+            for prim in j["meshes"][node["mesh"]]["primitives"]:
+                attrs=prim["attributes"];require({"POSITION","JOINTS_0","WEIGHTS_0"}<=attrs.keys(),"skinning attributes")
+                require(not ({"COLOR_1","JOINTS_1","WEIGHTS_1"}&attrs.keys()),"unavailable mobile attribute")
+                a=j["accessors"][attrs["JOINTS_0"]];v=j["bufferViews"][a["bufferView"]]
+                require(a["type"]=="VEC4" and a["componentType"] in (5121,5123),"joint indices accessor")
+                size=1 if a["componentType"]==5121 else 2;fmt="<4B" if size==1 else "<4H";step=v.get("byteStride",4*size)
+                off=start+v.get("byteOffset",0)+a.get("byteOffset",0)
+                require(off>=start and off+max(0,a["count"]-1)*step+4*size<=len(b),"joint index bounds")
+                require(all(max(struct.unpack_from(fmt,b,off+k*step))<palette_sizes[skin] for k in range(a["count"])),"joint index outside assigned palette")
+        names=[a.get("name","") for a in j.get("animations",[])]
+        require(all(names) and len(set(names))==len(names),"animation names missing/duplicated")
+        checked=set()
+        for clip in j.get("animations",[]):
+            for sampler in clip["samplers"]:
+                i=sampler["input"]
+                if i in checked:continue
+                checked.add(i)
+                a=j["accessors"][i];v=j["bufferViews"][a["bufferView"]]
+                require(a["type"]=="SCALAR" and a["componentType"]==5126 and a["count"]>=2,
+                        f"single-key animation sampler in {clip['name']}; repeat fixed value at 0 and end")
+                step=v.get("byteStride",4);offset=start+v.get("byteOffset",0)+a.get("byteOffset",0)
+                times=[struct.unpack_from("<f",b,offset+k*step)[0] for k in range(a["count"])]
+                require(all(math.isfinite(t) for t in times) and all(y>x for x,y in zip(times,times[1:])),
+                        f"invalid animation time values in {clip['name']}")
+        return joints,mats,renderables,names
+
+def replacement_map(mode):
+    priority="meshPriority" in mode
+    mapping="meshReplacements" in mode
+    require(priority==mapping,"meshPriority and meshReplacements must be paired")
+    if not priority:return None
+    require(mode["kind"]=="mesh" and type(mode["meshPriority"]) is int and 0<=mode["meshPriority"]<=100,"meshPriority")
+    pairs=mode["meshReplacements"]
+    require(isinstance(pairs,list) and 1<=len(pairs)<=128,"meshReplacements length")
+    bases=set();outputs=set()
+    def name(x):return isinstance(x,str) and 1<=len(x)<=120
+    for pair in pairs:
+        require(isinstance(pair,dict) and set(pair)=={"base","show"},"meshReplacements entry")
+        base=pair["base"];show=pair["show"]
+        require(name(base) and base not in bases,"duplicate or invalid replacement base")
+        require(isinstance(show,list) and 1<=len(show)<=128 and all(name(x) for x in show),"replacement show")
+        require(len(show)==len(set(show)) and not outputs&set(show),"duplicate replacement output")
+        bases.add(base);outputs.update(show)
+    require(bases==set(mode.get("hideNodes",[])) and outputs==set(mode.get("showNodes",[])),"replacement groups must exactly cover hide/show")
+    require(not bases&outputs,"replacement base/output overlap")
+    return bases,outputs
+
+def validate_mode_pairs(modes):
+    maps={m["id"]:replacement_map(m) for m in modes}
+    for i,a in enumerate(modes):
+        for b in modes[i+1:]:
+            if a.get("exclusiveGroup") and a.get("exclusiveGroup")==b.get("exclusiveGroup"):continue
+            if a.get("kind")!="mesh" or b.get("kind")!="mesh":continue
+            ah,as_=set(a.get("hideNodes",[])),set(a.get("showNodes",[]))
+            bh,bs=set(b.get("hideNodes",[])),set(b.get("showNodes",[]))
+            require(not (as_&bh or bs&ah or as_&bs),"cross-mode node identity clash")
+            if ah&bh:
+                require(maps[a["id"]] is not None and maps[b["id"]] is not None,"shared base without explicit replacements")
+                require(a["meshPriority"]!=b["meshPriority"],"equal mesh priorities on shared base")
+
+def validate_forms(models, full_catalog=False):
+    by_id={}
+    for r in models:
+        for mode in r.get("mods",[]):
+            if "disableEmissive" in mode:
+                require(mode.get("kind")=="mesh" and type(mode["disableEmissive"]) is bool,"disableEmissive must be a boolean on mesh modes")
+        ident=r["id"]
+        require(ident not in by_id, "duplicate model id: "+ident)
+        by_id[ident]=r
+        if "variantOf" not in r:continue
+        parent=r["variantOf"]
+        require(isinstance(parent,str) and re.fullmatch(r"em[0-9]{3,5}_[a-z0-9]{1,20}",parent),"invalid variantOf")
+        require(parent != ident and parent.split("_",1)[0] == r["em"],"variant must point to another same-EM model")
+    for r in models:
+        if "variantOf" not in r:continue
+        parent=by_id.get(r["variantOf"])
+        if parent is None:
+            require(not full_catalog,"variant parent not found: "+r["variantOf"])
+            continue
+        require(parent["em"]==r["em"] and "variantOf" not in parent,"variant parent must be a same-EM main row")
+        require(parent["file"]!=r["file"],"full variants need distinct GLB filenames")
+
+def row(root,r):
+    p=asset(root,r);j,m,names,clips=glb(p,allow_palettes=not r.get("mods"));print(r["id"],"bones",len(j),"animations",len(clips),"meshes",len(names))
+    if "iconFile" in r:asset(root,r,"iconFile","iconSize","iconSha",256*1024)
+    hidden=set(r.get("hiddenNodes",[]));require(hidden<=names.keys(),"unknown hidden node")
+    anchor=r.get("cameraAnchor","");require(not anchor or anchor in j,"unknown camera anchor")
+    default=r.get("defaultAnimation","");require(not default or default in clips,"unknown default animation")
+    modes=set()
+    for mode in r.get("mods",[]):
+        key=mode["id"];require(re.fullmatch(r"[a-z0-9][a-z0-9_-]{0,31}",key) and key not in modes,"mode id");modes.add(key)
+        require(mode["baseSha"]==r["sha"],"mode base SHA")
+        if mode["kind"] in ("legacyFatalisEye","legacyFatalisMesh"):
+            require(r["sha"]=="b194ac8d6d2b4572dd7ef3508211549a925594d6884e0e0b8348b84c300a2989","legacy mode scope");continue
+        require(mode["kind"]=="mesh" and mode["jointCount"]==len(j),"mode kind/joint count")
+        q=asset(root,mode,max_bytes=128*1024*1024);jj,mm,nn,aa=glb(q,overlay=True)
+        require(jj==j and all(abs(x-y)<=1e-5 for x,y in zip(m,mm)),"mod joint or bind mismatch")
+        require(not aa,"mod must not contain separate animations")
+        show=mode["showNodes"];hide=mode.get("hideNodes",[])
+        require(0<len(show)<=128 and len(set(show))==len(show) and set(show)<=nn.keys(),"showNodes")
+        require(len(hide)<=128 and set(hide)<=names.keys() and not set(hide)&hidden,"hideNodes")
+        print("  verified",mode["title"],len(show),"show",len(hide),"hide")
+    validate_mode_pairs(r.get("mods",[]))
+    if "rootMotion" in r:
+        x=r["rootMotion"];q=asset(root,x,max_bytes=20*1024*1024);require(x["baseSha"]==r["sha"],"VFM base SHA")
+        with q.open("rb") as f:
+            require(f.read(4)==b"VFM1","VFM magic");n=struct.unpack(">H",f.read(2))[0]
+            require(f.read(n).decode()==r["sha"],"VFM header SHA")
+    print("PASS",r["id"])
+if __name__=="__main__":
+    p=argparse.ArgumentParser();p.add_argument("entry");p.add_argument("assets",nargs="?");p.add_argument("--catalog-only",action="store_true");a=p.parse_args()
+    obj=json.loads(Path(a.entry).read_text(encoding="utf8"));models=obj.get("models",[obj])
+    validate_forms(models, full_catalog="models" in obj)
+    if a.catalog_only:print("PASS catalog model relationships",len(models))
+    else:
+        require(a.assets is not None,"assets directory required without --catalog-only")
+        for r in models:row(Path(a.assets),r)

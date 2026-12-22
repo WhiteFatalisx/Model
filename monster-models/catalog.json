@@ -1,0 +1,2268 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em001_00",
+      "em": "em001",
+      "title": "雌火龙",
+      "nameEn": "Rathian",
+      "nameJa": "リオレイア",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "飞龙种",
+      "detail": "烧太太",
+      "releaseTag": "rathian-mesh-rig-2026-12-22",
+      "file": "Rathian_All_Actions_ModRig.glb",
+      "size": 85797444,
+      "sha": "cd37558fb45fef9dd5106b03f564836e32a77748a8e71a506c7a8797c0529b98",
+      "iconFile": "Rathian_Icon.png",
+      "iconSize": 157898,
+      "iconSha": "622a14825462a7ff4db9407ff0d0873e37fb9b9f3f3c6e55e72dfc73413c0fe0",
+      "cameraAnchor": "MhBone_000",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 55000,
+      "fillLux": 24000,
+      "ambientLux": 38000,
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [],
+      "hiddenNodes": [],
+      "defaultAnimation": "MAIN | em001_00 | 0001"
+    },
+    {
+      "id": "em001_01",
+      "em": "em001",
+      "title": "樱火龙",
+      "nameEn": "Pink Rathian",
+      "nameJa": "リオレイア亜種",
+      "game": "怪物猎人：世界 冰原",
+      "games": [
+        "怪物猎人：世界 冰原"
+      ],
+      "species": "飞龙种",
+      "detail": "粉色太太",
+      "releaseTag": "rathian-world-2026-12-22",
+      "file": "PinkRathian_All_Actions.glb",
+      "size": 89277508,
+      "sha": "f537a555719f04f828e790d8fc7e80015ccbebf308949703f92c9e6ddeae64e7",
+      "iconFile": "PinkRathian_Icon.png",
+      "iconSize": 161920,
+      "iconSha": "e1b2b198b8c1b4ae63212e049ed1de132c3fea58268861804300b92908cb30d4",
+      "cameraAnchor": "MhBone_000",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 55000,
+      "fillLux": 24000,
+      "ambientLux": 38000,
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [],
+      "hiddenNodes": [],
+      "variantOf": "em001_00",
+      "defaultAnimation": "MAIN | em001_00 | 0001"
+    },
+    {
+      "id": "em001_02",
+      "em": "em001",
+      "title": "金火龙",
+      "nameEn": "Gold Rathian",
+      "nameJa": "リオレイア希少種",
+      "game": "怪物猎人：世界 冰原",
+      "games": [
+        "怪物猎人：世界 冰原"
+      ],
+      "species": "飞龙种",
+      "detail": "金色太太",
+      "releaseTag": "rathian-world-2026-12-22",
+      "file": "GoldRathian_All_Actions.glb",
+      "size": 115203320,
+      "sha": "b3dfc0f10829f7a307321580bd0443630b18898655cbf3272fe39848cfa10936",
+      "iconFile": "GoldRathian_Icon.png",
+      "iconSize": 166872,
+      "iconSha": "40fa810870ec4bac35e92d0768a976d0136dbf3394486070eadbb6020afb7a63",
+      "cameraAnchor": "MhBone_000",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 55000,
+      "fillLux": 24000,
+      "ambientLux": 38000,
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [],
+      "hiddenNodes": [],
+      "variantOf": "em001_00",
+      "defaultAnimation": "MAIN | em001_00 | 0001"
+    },
+    {
+      "id": "em002_00",
+      "em": "em002",
+      "title": "火龙",
+      "nameEn": "Rathalos",
+      "nameJa": "リオレウス",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "飞龙种",
+      "detail": "无能的丈夫",
+      "releaseTag": "rathalos-world-2026-12-22",
+      "file": "Rathalos_All_Actions.glb",
+      "size": 86607012,
+      "sha": "867f8bc08ef573408895075a1f4f52a03d56de359b8700fc00d4abb354898512",
+      "cameraAnchor": "MhBone_000",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 55000,
+      "fillLux": 24000,
+      "ambientLux": 38000,
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [],
+      "hiddenNodes": [],
+      "defaultAnimation": "MAIN | em002_00 | 0001",
+      "iconFile": "Rathalos_Icon.png",
+      "iconSize": 107986,
+      "iconSha": "11d17d8559b0c8e93487aa7dd07e7dc55938cd4259a6467638841cad4b124092"
+    },
+    {
+      "id": "em002_01",
+      "em": "em002",
+      "title": "苍火龙",
+      "nameEn": "Azure Rathalos",
+      "nameJa": "リオレウス亜種",
+      "game": "怪物猎人：世界 冰原",
+      "games": [
+        "怪物猎人：世界 冰原"
+      ],
+      "species": "飞龙种",
+      "detail": "没那么无能的丈夫",
+      "releaseTag": "rathalos-world-2026-12-22",
+      "file": "AzureRathalos_All_Actions.glb",
+      "size": 87507568,
+      "sha": "7641a09992bb0f2ac106edbdd6441d79d67963d0c5f36f76f6d556ca12cccdb9",
+      "iconFile": "AzureRathalos_Icon.png",
+      "iconSize": 108766,
+      "iconSha": "bc3fbd5ff91d5127ff66144c48d8ab524f5d2e0e156b5b9aedadc56026a1f60a",
+      "cameraAnchor": "MhBone_000",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 55000,
+      "fillLux": 24000,
+      "ambientLux": 38000,
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [],
+      "hiddenNodes": [],
+      "variantOf": "em002_00",
+      "defaultAnimation": "MAIN | em002_00 | 0001"
+    },
+    {
+      "id": "em002_02",
+      "em": "em002",
+      "title": "银火龙",
+      "nameEn": "Silver Rathalos",
+      "nameJa": "リオレウス希少種",
+      "game": "怪物猎人：世界 冰原",
+      "games": [
+        "怪物猎人：世界 冰原"
+      ],
+      "species": "飞龙种",
+      "detail": "有点用的丈夫",
+      "releaseTag": "rathalos-world-2026-12-22",
+      "file": "SilverRathalos_All_Actions.glb",
+      "size": 107858220,
+      "sha": "f21ee7ed449e73800dd9f747afbb791e9183bae1bd517f79a8865e67eaf6591c",
+      "iconFile": "SilverRathalos_Icon.png",
+      "iconSize": 104799,
+      "iconSha": "bf9d7748b7379bafffbb12ee516f3ecb86ad12fa6ca493c8d6ee143fc92cf639",
+      "cameraAnchor": "MhBone_000",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 55000,
+      "fillLux": 24000,
+      "ambientLux": 38000,
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [],
+      "hiddenNodes": [],
+      "variantOf": "em002_00",
+      "defaultAnimation": "MAIN | em002_00 | 0001"
+    },
+    {
+      "id": "em013_00",
+      "em": "em013",
+      "title": "黑龙",
+      "nameEn": "Fatalis",
+      "nameJa": "ミラボレアス",
+      "releaseTag": "fatalis",
+      "file": "Fatalis_Iceborne_All_Actions.glb",
+      "size": 243755644,
+      "sha": "b194ac8d6d2b4572dd7ef3508211549a925594d6884e0e0b8348b84c300a2989",
+      "game": "怪物猎人：世界 冰原",
+      "games": [
+        "怪物猎人：世界 冰原"
+      ],
+      "species": "古龙种",
+      "iconFile": "Fatalis_Kiranico_Icon_Compat.png",
+      "iconSize": 247462,
+      "iconSha": "2842e0178a61aaf41b9178680666bae3f9a7933e05eaba20a3be010497eaa1f6",
+      "detail": "烧米拉",
+      "cameraAnchor": "MhBone_000",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 55000,
+      "fillLux": 24000,
+      "ambientLux": 38000,
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [
+        {
+          "id": "eye",
+          "title": "烧龙模式",
+          "kind": "legacyFatalisEye",
+          "baseSha": "b194ac8d6d2b4572dd7ef3508211549a925594d6884e0e0b8348b84c300a2989",
+          "defaultEnabled": false
+        },
+        {
+          "id": "mesh",
+          "title": "龙缝模式",
+          "kind": "legacyFatalisMesh",
+          "baseSha": "b194ac8d6d2b4572dd7ef3508211549a925594d6884e0e0b8348b84c300a2989",
+          "defaultEnabled": false
+        }
+      ]
+    },
+    {
+      "id": "em037_00",
+      "em": "em037",
+      "title": "迅龙",
+      "nameEn": "Nargacuga",
+      "nameJa": "ナルガクルガ",
+      "game": "怪物猎人：世界 冰原",
+      "games": [
+        "怪物猎人：世界 冰原"
+      ],
+      "species": "飞龙种",
+      "detail": "烧迅喵",
+      "releaseTag": "nargacuga-world-2026-12-22",
+      "file": "Nargacuga_All_Actions.glb",
+      "size": 85716884,
+      "sha": "f54fe747deb4d25cccf3e233f93ce5d55af723cbdc4f341e87d72ca60f8e34f3",
+      "iconFile": "Nargacuga_Icon.png",
+      "iconSize": 143386,
+      "iconSha": "03a0597e2344f3f5d2818d37cb40a27f1e0d0f28ac54a8246b1e453901cce6a4",
+      "cameraAnchor": "MhBone_000",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 55000,
+      "fillLux": 24000,
+      "ambientLux": 38000,
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [],
+      "hiddenNodes": []
+    },
+    {
+      "id": "em050_00",
+      "em": "em050",
+      "title": "煌黑龙",
+      "nameEn": "Alatreon",
+      "nameJa": "アルバトリオン",
+      "game": "怪物猎人：世界 冰原",
+      "games": [
+        "怪物猎人：世界 冰原"
+      ],
+      "species": "古龙种",
+      "detail": "烧艾尔",
+      "releaseTag": "elder-models-2026-12-22",
+      "file": "Alatreon_All_Actions_Intact.glb",
+      "size": 156564680,
+      "sha": "b31f46aad5e1ee9b39df66ce44fcd9a5646a8d27c0c3aa456e9d31372a658305",
+      "iconFile": "Alatreon_Icon.png",
+      "iconSize": 261403,
+      "iconSha": "1c987f9656baae21d454222c7ab37f72d35306c36087fdf17518b813144c0a65",
+      "cameraAnchor": "MhBone_000",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 55000,
+      "fillLux": 24000,
+      "ambientLux": 38000,
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [
+        {
+          "id": "mesh",
+          "title": "龙缝模式",
+          "kind": "mesh",
+          "baseSha": "b31f46aad5e1ee9b39df66ce44fcd9a5646a8d27c0c3aa456e9d31372a658305",
+          "releaseTag": "elder-models-2026-12-22",
+          "file": "Alatreon_Variant.glb",
+          "size": 27300488,
+          "sha": "994ef0fb47e68c4f6277b42b4561ea6c5dc770ef26ed8ff8a68cfd3646723297",
+          "jointCount": 185,
+          "showNodes": [
+            "VariantBody",
+            "VariantPart"
+          ],
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_0__Ch_EM050_Mt__2"
+          ],
+          "defaultEnabled": false,
+          "meshPriority": 100,
+          "meshReplacements": [
+            {
+              "base": "LOD_0_Group_0_Sub_0__Ch_EM050_Mt__2",
+              "show": [
+                "VariantBody",
+                "VariantPart"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alatreon-fire",
+          "title": "火属性活性",
+          "kind": "mesh",
+          "file": "Alatreon_FireActive.glb",
+          "size": 42599900,
+          "sha": "7936a3d5cbdd9068e40ce637bd5dca47c6102e3543d00119784bb8b5451229af",
+          "defaultEnabled": false,
+          "exclusiveGroup": "element",
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_0__Ch_EM050_Mt__2",
+            "LOD_0_Group_0_Sub_1__Ch_EM050_Mt__3",
+            "LOD_0_Group_0_Sub_2__Ch_EM050_Mt__3",
+            "LOD_0_Group_0_Sub_3__Ch_EM050_Mt__3",
+            "LOD_0_Group_0_Sub_4__Ch_EM050_Mt__3",
+            "LOD_0_Group_0_Sub_5__Ch_EM050_Mt__3",
+            "LOD_0_Group_0_Sub_6__Ch_EM050_Mt__3",
+            "LOD_0_Group_0_Sub_7__Ch_EM050_Mt__3",
+            "LOD_0_Group_0_Sub_8__Ch_EM050_Mt__3",
+            "LOD_0_Group_0_Sub_9__Ch_EM050_Mt__3",
+            "LOD_0_Group_100_Sub_0__Ch_EM050_Mt__2",
+            "LOD_0_Group_100_Sub_1__Ch_EM050_Mt__3",
+            "LOD_0_Group_101_Sub_0__Ch_EM050_Mt__2",
+            "LOD_0_Group_102_Sub_0__Ch_EM050_Mt__2",
+            "LOD_0_Group_103_Sub_0__Ch_EM050_Mt__3"
+          ],
+          "showNodes": [
+            "ElementMesh_00",
+            "ElementMesh_01",
+            "ElementMesh_02",
+            "ElementMesh_03",
+            "ElementMesh_04",
+            "ElementMesh_05",
+            "ElementMesh_06",
+            "ElementMesh_07",
+            "ElementMesh_08",
+            "ElementMesh_09",
+            "ElementMesh_10",
+            "ElementMesh_11",
+            "ElementMesh_12",
+            "ElementMesh_13",
+            "ElementMesh_14"
+          ],
+          "baseSha": "b31f46aad5e1ee9b39df66ce44fcd9a5646a8d27c0c3aa456e9d31372a658305",
+          "releaseTag": "elder-models-2026-12-22",
+          "jointCount": 185,
+          "refraction": false,
+          "meshPriority": 10,
+          "meshReplacements": [
+            {
+              "base": "LOD_0_Group_0_Sub_0__Ch_EM050_Mt__2",
+              "show": [
+                "ElementMesh_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_1__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_01"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_2__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_02"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_3__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_03"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_4__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_04"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_5__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_05"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_6__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_06"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_7__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_07"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_8__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_08"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_9__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_09"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_100_Sub_0__Ch_EM050_Mt__2",
+              "show": [
+                "ElementMesh_10"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_100_Sub_1__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_11"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_101_Sub_0__Ch_EM050_Mt__2",
+              "show": [
+                "ElementMesh_12"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_102_Sub_0__Ch_EM050_Mt__2",
+              "show": [
+                "ElementMesh_13"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_103_Sub_0__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_14"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alatreon-ice",
+          "title": "冰属性活性",
+          "kind": "mesh",
+          "file": "Alatreon_IceActive.glb",
+          "size": 47098288,
+          "sha": "79433f5deebbc7f02938a8b558d7a70924437c69cbeb9c61201d0ebc2b37ea47",
+          "defaultEnabled": false,
+          "exclusiveGroup": "element",
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_0__Ch_EM050_Mt__2",
+            "LOD_0_Group_0_Sub_1__Ch_EM050_Mt__3",
+            "LOD_0_Group_0_Sub_2__Ch_EM050_Mt__3",
+            "LOD_0_Group_0_Sub_3__Ch_EM050_Mt__3",
+            "LOD_0_Group_0_Sub_4__Ch_EM050_Mt__3",
+            "LOD_0_Group_0_Sub_5__Ch_EM050_Mt__3",
+            "LOD_0_Group_0_Sub_6__Ch_EM050_Mt__3",
+            "LOD_0_Group_0_Sub_7__Ch_EM050_Mt__3",
+            "LOD_0_Group_0_Sub_8__Ch_EM050_Mt__3",
+            "LOD_0_Group_0_Sub_9__Ch_EM050_Mt__3",
+            "LOD_0_Group_100_Sub_0__Ch_EM050_Mt__2",
+            "LOD_0_Group_100_Sub_1__Ch_EM050_Mt__3",
+            "LOD_0_Group_101_Sub_0__Ch_EM050_Mt__2",
+            "LOD_0_Group_102_Sub_0__Ch_EM050_Mt__2",
+            "LOD_0_Group_103_Sub_0__Ch_EM050_Mt__3"
+          ],
+          "showNodes": [
+            "ElementMesh_00",
+            "ElementMesh_01",
+            "ElementMesh_02",
+            "ElementMesh_03",
+            "ElementMesh_04",
+            "ElementMesh_05",
+            "ElementMesh_06",
+            "ElementMesh_07",
+            "ElementMesh_08",
+            "ElementMesh_09",
+            "ElementMesh_10",
+            "ElementMesh_11",
+            "ElementMesh_12",
+            "ElementMesh_13",
+            "ElementMesh_14"
+          ],
+          "baseSha": "b31f46aad5e1ee9b39df66ce44fcd9a5646a8d27c0c3aa456e9d31372a658305",
+          "releaseTag": "elder-models-2026-12-22",
+          "jointCount": 185,
+          "refraction": false,
+          "meshPriority": 10,
+          "meshReplacements": [
+            {
+              "base": "LOD_0_Group_0_Sub_0__Ch_EM050_Mt__2",
+              "show": [
+                "ElementMesh_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_1__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_01"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_2__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_02"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_3__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_03"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_4__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_04"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_5__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_05"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_6__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_06"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_7__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_07"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_8__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_08"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_9__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_09"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_100_Sub_0__Ch_EM050_Mt__2",
+              "show": [
+                "ElementMesh_10"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_100_Sub_1__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_11"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_101_Sub_0__Ch_EM050_Mt__2",
+              "show": [
+                "ElementMesh_12"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_102_Sub_0__Ch_EM050_Mt__2",
+              "show": [
+                "ElementMesh_13"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_103_Sub_0__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_14"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alatreon-dragon",
+          "title": "龙属性活性",
+          "kind": "mesh",
+          "file": "Alatreon_DragonActive.glb",
+          "size": 42347632,
+          "sha": "3302068fda42443b61dcf0de4aec9ac9ba0e2a32b9a47b177d8bc20b4b694d4b",
+          "defaultEnabled": false,
+          "exclusiveGroup": "element",
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_0__Ch_EM050_Mt__2",
+            "LOD_0_Group_0_Sub_1__Ch_EM050_Mt__3",
+            "LOD_0_Group_0_Sub_2__Ch_EM050_Mt__3",
+            "LOD_0_Group_0_Sub_3__Ch_EM050_Mt__3",
+            "LOD_0_Group_0_Sub_4__Ch_EM050_Mt__3",
+            "LOD_0_Group_0_Sub_5__Ch_EM050_Mt__3",
+            "LOD_0_Group_0_Sub_6__Ch_EM050_Mt__3",
+            "LOD_0_Group_0_Sub_7__Ch_EM050_Mt__3",
+            "LOD_0_Group_0_Sub_8__Ch_EM050_Mt__3",
+            "LOD_0_Group_0_Sub_9__Ch_EM050_Mt__3",
+            "LOD_0_Group_100_Sub_0__Ch_EM050_Mt__2",
+            "LOD_0_Group_100_Sub_1__Ch_EM050_Mt__3",
+            "LOD_0_Group_101_Sub_0__Ch_EM050_Mt__2",
+            "LOD_0_Group_102_Sub_0__Ch_EM050_Mt__2",
+            "LOD_0_Group_103_Sub_0__Ch_EM050_Mt__3"
+          ],
+          "showNodes": [
+            "ElementMesh_00",
+            "ElementMesh_01",
+            "ElementMesh_02",
+            "ElementMesh_03",
+            "ElementMesh_04",
+            "ElementMesh_05",
+            "ElementMesh_06",
+            "ElementMesh_07",
+            "ElementMesh_08",
+            "ElementMesh_09",
+            "ElementMesh_10",
+            "ElementMesh_11",
+            "ElementMesh_12",
+            "ElementMesh_13",
+            "ElementMesh_14"
+          ],
+          "baseSha": "b31f46aad5e1ee9b39df66ce44fcd9a5646a8d27c0c3aa456e9d31372a658305",
+          "releaseTag": "elder-models-2026-12-22",
+          "jointCount": 185,
+          "refraction": false,
+          "meshPriority": 10,
+          "meshReplacements": [
+            {
+              "base": "LOD_0_Group_0_Sub_0__Ch_EM050_Mt__2",
+              "show": [
+                "ElementMesh_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_1__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_01"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_2__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_02"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_3__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_03"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_4__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_04"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_5__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_05"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_6__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_06"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_7__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_07"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_8__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_08"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_9__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_09"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_100_Sub_0__Ch_EM050_Mt__2",
+              "show": [
+                "ElementMesh_10"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_100_Sub_1__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_11"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_101_Sub_0__Ch_EM050_Mt__2",
+              "show": [
+                "ElementMesh_12"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_102_Sub_0__Ch_EM050_Mt__2",
+              "show": [
+                "ElementMesh_13"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_103_Sub_0__Ch_EM050_Mt__3",
+              "show": [
+                "ElementMesh_14"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "em057_00",
+      "em": "em057",
+      "title": "雷狼龙",
+      "nameEn": "Zinogre",
+      "nameJa": "ジンオウガ",
+      "game": "怪物猎人：世界 冰原",
+      "games": [
+        "怪物猎人：世界 冰原"
+      ],
+      "species": "牙龙种",
+      "detail": "烧雷狼",
+      "releaseTag": "zinogre-world-2026-12-22",
+      "file": "Zinogre_All_Actions.glb",
+      "size": 84231160,
+      "sha": "b9f8b3191f882f7681e74fec5e27754b64381f9162cb0386c78694c49371986d",
+      "iconFile": "Zinogre_Icon.png",
+      "iconSize": 175703,
+      "iconSha": "ee2444f6a8d041a643b20b066eec7ef5d1e2d2d705489c2c90fce0c3c2705823",
+      "cameraAnchor": "MhBone_000",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 55000,
+      "fillLux": 24000,
+      "ambientLux": 38000,
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [],
+      "hiddenNodes": []
+    },
+    {
+      "id": "em057_01",
+      "em": "em057",
+      "title": "狱狼龙",
+      "nameEn": "Stygian Zinogre",
+      "nameJa": "ジンオウガ亜種",
+      "game": "怪物猎人：世界 冰原",
+      "games": [
+        "怪物猎人：世界 冰原"
+      ],
+      "species": "牙龙种",
+      "detail": "423 个原版动作 · 完整体",
+      "releaseTag": "zinogre-world-2026-12-22",
+      "file": "StygianZinogre_All_Actions.glb",
+      "size": 97143840,
+      "sha": "ad6c8e177534a1c0dc867bbdd94116496821a92f882beb2b04f6fd27c844917a",
+      "iconFile": "StygianZinogre_Icon.png",
+      "iconSize": 188234,
+      "iconSha": "76aadec9bd5c5c06fa32a73aaeca8255f04b2f34fac892e654c906051299ef65",
+      "cameraAnchor": "MhBone_000",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 55000,
+      "fillLux": 24000,
+      "ambientLux": 38000,
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [],
+      "hiddenNodes": [],
+      "variantOf": "em057_00",
+      "defaultAnimation": "MAIN | em057_00 | 0003"
+    },
+    {
+      "id": "em082_00",
+      "em": "em082",
+      "title": "泡狐龙",
+      "nameEn": "Mizutsune",
+      "nameJa": "タマミツネ",
+      "game": "怪物猎人：荒野",
+      "games": [
+        "怪物猎人：荒野"
+      ],
+      "species": "海龙种",
+      "detail": "完整体 · 554 段源动作（含事件动作）",
+      "releaseTag": "mizutsune-wilds-v1",
+      "file": "Mizutsune_All_Actions.glb",
+      "size": 138501728,
+      "sha": "fb3fdabec0720ee34a0ef76517adc7d8251b1ac90411c9d7a5b0724547024406",
+      "iconFile": "Mizutsune_Icon.png",
+      "iconSize": 103655,
+      "iconSha": "b55a6277f5f47249ebaa6b83bc93df0c3e435acdd5e476a938217ef5293a6ca6",
+      "hiddenNodes": [],
+      "defaultAnimation": "em0082_00_003_Loop",
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": []
+    },
+    {
+      "id": "em082_tengen",
+      "em": "em082",
+      "title": "天眼状态（骨骼）",
+      "nameEn": "Mizutsune",
+      "nameJa": "タマミツネ",
+      "game": "怪物猎人：荒野",
+      "games": [
+        "怪物猎人：荒野"
+      ],
+      "species": "海龙种",
+      "detail": "原版头鳍、背鳍和触须姿态组合 · 无特效",
+      "releaseTag": "mizutsune-tengen-bone-v1",
+      "file": "Mizutsune_Tengen_BonePose.glb",
+      "size": 155951548,
+      "sha": "479149608935b650fbf720d4bdba0e179de5ee73dd343612c705d6ab70230773",
+      "iconFile": "Mizutsune_Tengen_Icon.png",
+      "iconSize": 103655,
+      "iconSha": "b55a6277f5f47249ebaa6b83bc93df0c3e435acdd5e476a938217ef5293a6ca6",
+      "hiddenNodes": [],
+      "defaultAnimation": "em0082_00_003_Loop",
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [],
+      "variantOf": "em082_00"
+    },
+    {
+      "id": "em086_05",
+      "em": "em086",
+      "title": "神秘红光天彗龙",
+      "detail": "烧彗彗",
+      "icon": "monster_em086",
+      "file": "Crimson_Glow_Valstrax_Complete.glb",
+      "size": 46406244,
+      "sha": "64172c20df6e5ed79ea2d9b354e4b2fd5bf136dfdcf4f95e58e4ffff861570d5",
+      "hiddenNodes": [
+        "LOD_0_Group_90_Sub_0__body_00"
+      ],
+      "nameEn": "Crimson Glow Valstrax",
+      "nameJa": "奇しき赫耀のバルファルク",
+      "releaseTag": "valstrax-blender-2026-12-21",
+      "cameraAnchor": "Cog",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 55000,
+      "fillLux": 24000,
+      "ambientLux": 38000,
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [
+        {
+          "id": "dragon_energy",
+          "title": "龙气活性",
+          "kind": "mesh",
+          "baseSha": "64172c20df6e5ed79ea2d9b354e4b2fd5bf136dfdcf4f95e58e4ffff861570d5",
+          "releaseTag": "valstrax-blender-2026-12-21",
+          "file": "Crimson_Glow_Valstrax_DragonEnergy.glb",
+          "size": 27484512,
+          "sha": "aff8bbe714b55501d7b5fca318cebfe9d59de08c7f87719e29e2130e7956ae3c",
+          "jointCount": 111,
+          "showNodes": [
+            "DragonEnergy__LOD_0_Group_0_Sub_1__film_00",
+            "DragonEnergy__LOD_0_Group_0_Sub_2__body_00",
+            "DragonEnergy__LOD_0_Group_0_Sub_3__jet_00",
+            "DragonEnergy__LOD_0_Group_100_Sub_0__body_00",
+            "DragonEnergy__LOD_0_Group_102_Sub_0__body_00",
+            "DragonEnergy__LOD_0_Group_103_Sub_0__jet_00",
+            "DragonEnergy__LOD_0_Group_104_Sub_0__jet_00",
+            "DragonEnergy__LOD_0_Group_104_Sub_1__body_00",
+            "DragonEnergy__LOD_0_Group_105_Sub_0__body_00",
+            "DragonEnergy__LOD_0_Group_106_Sub_0__body_00",
+            "DragonEnergy__LOD_0_Group_107_Sub_0__body_00"
+          ],
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_1__film_00",
+            "LOD_0_Group_0_Sub_2__body_00",
+            "LOD_0_Group_0_Sub_3__jet_00",
+            "LOD_0_Group_100_Sub_0__body_00",
+            "LOD_0_Group_102_Sub_0__body_00",
+            "LOD_0_Group_103_Sub_0__jet_00",
+            "LOD_0_Group_104_Sub_0__jet_00",
+            "LOD_0_Group_104_Sub_1__body_00",
+            "LOD_0_Group_105_Sub_0__body_00",
+            "LOD_0_Group_106_Sub_0__body_00",
+            "LOD_0_Group_107_Sub_0__body_00"
+          ],
+          "refraction": false,
+          "defaultEnabled": false
+        }
+      ],
+      "game": "怪物猎人：崛起",
+      "games": [
+        "怪物猎人：崛起"
+      ],
+      "species": "古龙种"
+    },
+    {
+      "id": "em103_00",
+      "em": "em103",
+      "title": "灭尽龙",
+      "nameEn": "Nergigante",
+      "nameJa": "ネルギガンテ",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "古龙种",
+      "detail": "咩咩",
+      "releaseTag": "nergigante-world-2026-12-22",
+      "file": "Nergigante_All_Actions_FilamentFix.glb",
+      "size": 107152844,
+      "sha": "f43ec6e4fa5dcad2e09b6d428f637a7214de59b9355c7562fc8078c135d34162",
+      "iconFile": "Nergigante_Icon.png",
+      "iconSize": 141639,
+      "iconSha": "fe92a76db4389d44d238a1065150ca81e28b2346fae7c7f20c9d01b7e8e04592",
+      "cameraAnchor": "MhBone_000",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 55000,
+      "fillLux": 24000,
+      "ambientLux": 38000,
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [],
+      "hiddenNodes": []
+    },
+    {
+      "id": "em103_05",
+      "em": "em103",
+      "title": "歼世灭尽龙",
+      "nameEn": "Ruiner Nergigante",
+      "nameJa": "悉くを殲ぼすネルギガンテ",
+      "game": "怪物猎人：世界 冰原",
+      "games": [
+        "怪物猎人：世界 冰原"
+      ],
+      "species": "古龙种",
+      "detail": "完整体 · 原版动作",
+      "releaseTag": "ruinernergigante-mesh-rig-2026-12-22",
+      "iconFile": "RuinerNergigante_Icon.png",
+      "iconSize": 102092,
+      "iconSha": "036471ed301763c16fd4e45e62c2bca88f865c9a6eae6d6fbb301cba2e252dc4",
+      "hiddenNodes": [],
+      "mods": [
+        {
+          "id": "desktop-mesh",
+          "title": "龙缝模式",
+          "kind": "mesh",
+          "baseSha": "f61a13f6fd67791d1ec9eef3a8e3ae664d688a23ab884b9d6b9181cfdd58b59b",
+          "releaseTag": "ruinernergigante-mesh-rig-2026-12-22",
+          "jointCount": 187,
+          "showNodes": [
+            "RuinerNergigante_DesktopMesh_01",
+            "RuinerNergigante_DesktopMesh_02",
+            "RuinerNergigante_DesktopMesh_03",
+            "RuinerNergigante_DesktopMesh_04",
+            "RuinerNergigante_DesktopMesh_05",
+            "RuinerNergigante_DesktopMesh_06"
+          ],
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_51__Ch_EM103_Mt__body",
+            "LOD_0_Group_0_Sub_52__Ch_EM103_Mt__body",
+            "LOD_0_Group_0_Sub_53__Ch_EM103_Mt__body"
+          ],
+          "refraction": true,
+          "defaultEnabled": false,
+          "file": "RuinerNergigante_Desktop_Mesh.glb",
+          "size": 46649220,
+          "sha": "1b0b03a102318d84180c47a97165db9775b6058be560f640374488748e38f423"
+        }
+      ],
+      "variantOf": "em103_00",
+      "file": "RuinerNergigante_All_Actions_ModRig.glb",
+      "size": 132559776,
+      "sha": "f61a13f6fd67791d1ec9eef3a8e3ae664d688a23ab884b9d6b9181cfdd58b59b",
+      "defaultAnimation": "MAIN | em103_00 | 0003"
+    },
+    {
+      "id": "em104_00",
+      "em": "em104",
+      "title": "冥赤龙",
+      "nameEn": "Safi'jiiva",
+      "nameJa": "ムフェト・ジーヴァ",
+      "game": "怪物猎人：世界 冰原",
+      "games": [
+        "怪物猎人：世界 冰原"
+      ],
+      "species": "古龙种",
+      "detail": "吸多了",
+      "releaseTag": "safijiiva-mesh-rig-2026-12-22",
+      "file": "SafiJiiva_All_Actions_ModRig.glb",
+      "size": 162508836,
+      "sha": "cc684af76a257dfed8ba21e7e180d0360a1aa22b77e53e4796a336228b62f73e",
+      "iconFile": "SafiJiiva_Icon.png",
+      "iconSize": 177699,
+      "iconSha": "9dde42b6dc590382a97b745db734eaeeca0c456d333cb50740c5f80868ae68f8",
+      "cameraAnchor": "MhBone_000",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 55000,
+      "fillLux": 24000,
+      "ambientLux": 38000,
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [
+        {
+          "id": "supercritical",
+          "title": "超临界形态",
+          "kind": "mesh",
+          "baseSha": "cc684af76a257dfed8ba21e7e180d0360a1aa22b77e53e4796a336228b62f73e",
+          "jointCount": 252,
+          "file": "SafiJiiva_Supercritical_ModRig.glb",
+          "size": 45563268,
+          "sha": "ad977fc5b0d53c95464382dd05241137908b0085358085d5d23f34ebf6d14743",
+          "showNodes": [
+            "Supercritical__LOD_0_Group_0_Sub_0__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_0_Sub_123__Ch_EM104_Mt__3",
+            "Supercritical__LOD_0_Group_0_Sub_1__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_0_Sub_2__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_0_Sub_3__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_0_Sub_4__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_0_Sub_5__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_100_Sub_7__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_101_Sub_8__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_101_Sub_9__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_102_Sub_10__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_103_Sub_11__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_104_Sub_124__Ch_EM104_Mt__3",
+            "Supercritical__LOD_0_Group_105_Sub_125__Ch_EM104_Mt__3",
+            "Supercritical__LOD_0_Group_106_Sub_12__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_107_Sub_13__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_108_Sub_14__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_109_Sub_15__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_111_Sub_16__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_111_Sub_17__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_111_Sub_18__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_2_Sub_149__Ch_FakeEye_Mt__2",
+            "Supercritical__LOD_0_Group_2_Sub_161__Ch_FakeEye_Mt__3"
+          ],
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_0__Ch_EM105_Mt__2",
+            "LOD_0_Group_0_Sub_123__Ch_EM104_Mt__3",
+            "LOD_0_Group_0_Sub_1__Ch_EM105_Mt__2",
+            "LOD_0_Group_0_Sub_2__Ch_EM105_Mt__2",
+            "LOD_0_Group_0_Sub_3__Ch_EM105_Mt__2",
+            "LOD_0_Group_0_Sub_4__Ch_EM105_Mt__2",
+            "LOD_0_Group_0_Sub_5__Ch_EM105_Mt__2",
+            "LOD_0_Group_100_Sub_7__Ch_EM105_Mt__2",
+            "LOD_0_Group_101_Sub_8__Ch_EM105_Mt__2",
+            "LOD_0_Group_101_Sub_9__Ch_EM105_Mt__2",
+            "LOD_0_Group_102_Sub_10__Ch_EM105_Mt__2",
+            "LOD_0_Group_103_Sub_11__Ch_EM105_Mt__2",
+            "LOD_0_Group_104_Sub_124__Ch_EM104_Mt__3",
+            "LOD_0_Group_105_Sub_125__Ch_EM104_Mt__3",
+            "LOD_0_Group_106_Sub_12__Ch_EM105_Mt__2",
+            "LOD_0_Group_107_Sub_13__Ch_EM105_Mt__2",
+            "LOD_0_Group_108_Sub_14__Ch_EM105_Mt__2",
+            "LOD_0_Group_109_Sub_15__Ch_EM105_Mt__2",
+            "LOD_0_Group_111_Sub_16__Ch_EM105_Mt__2",
+            "LOD_0_Group_111_Sub_17__Ch_EM105_Mt__2",
+            "LOD_0_Group_111_Sub_18__Ch_EM105_Mt__2",
+            "LOD_0_Group_2_Sub_149__Ch_FakeEye_Mt__2",
+            "LOD_0_Group_2_Sub_161__Ch_FakeEye_Mt__3"
+          ],
+          "releaseTag": "safijiiva-mesh-rig-2026-12-22",
+          "meshPriority": 10,
+          "meshReplacements": [
+            {
+              "base": "LOD_0_Group_0_Sub_0__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_0_Sub_0__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_123__Ch_EM104_Mt__3",
+              "show": [
+                "Supercritical__LOD_0_Group_0_Sub_123__Ch_EM104_Mt__3"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_1__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_0_Sub_1__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_2__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_0_Sub_2__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_3__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_0_Sub_3__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_4__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_0_Sub_4__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_5__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_0_Sub_5__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_100_Sub_7__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_100_Sub_7__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_101_Sub_8__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_101_Sub_8__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_101_Sub_9__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_101_Sub_9__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_102_Sub_10__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_102_Sub_10__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_103_Sub_11__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_103_Sub_11__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_104_Sub_124__Ch_EM104_Mt__3",
+              "show": [
+                "Supercritical__LOD_0_Group_104_Sub_124__Ch_EM104_Mt__3"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_105_Sub_125__Ch_EM104_Mt__3",
+              "show": [
+                "Supercritical__LOD_0_Group_105_Sub_125__Ch_EM104_Mt__3"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_106_Sub_12__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_106_Sub_12__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_107_Sub_13__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_107_Sub_13__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_108_Sub_14__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_108_Sub_14__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_109_Sub_15__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_109_Sub_15__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_111_Sub_16__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_111_Sub_16__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_111_Sub_17__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_111_Sub_17__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_111_Sub_18__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_111_Sub_18__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_2_Sub_149__Ch_FakeEye_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_2_Sub_149__Ch_FakeEye_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_2_Sub_161__Ch_FakeEye_Mt__3",
+              "show": [
+                "Supercritical__LOD_0_Group_2_Sub_161__Ch_FakeEye_Mt__3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "desktop-mesh",
+          "title": "龙缝模式",
+          "kind": "mesh",
+          "baseSha": "cc684af76a257dfed8ba21e7e180d0360a1aa22b77e53e4796a336228b62f73e",
+          "releaseTag": "safijiiva-mesh-rig-2026-12-22",
+          "jointCount": 252,
+          "showNodes": [
+            "SafiJiiva_DesktopMesh_01",
+            "SafiJiiva_DesktopMesh_02",
+            "SafiJiiva_DesktopMesh_03",
+            "SafiJiiva_DesktopMesh_04",
+            "SafiJiiva_DesktopMesh_05",
+            "SafiJiiva_DesktopMesh_06",
+            "SafiJiiva_DesktopMesh_07",
+            "SafiJiiva_DesktopMesh_08",
+            "SafiJiiva_DesktopMesh_09",
+            "SafiJiiva_DesktopMesh_10",
+            "SafiJiiva_DesktopMesh_11",
+            "SafiJiiva_DesktopMesh_12",
+            "SafiJiiva_DesktopMesh_13",
+            "SafiJiiva_DesktopMesh_14",
+            "SafiJiiva_DesktopMesh_15",
+            "SafiJiiva_DesktopMesh_16",
+            "SafiJiiva_DesktopMesh_17",
+            "SafiJiiva_DesktopMesh_18",
+            "SafiJiiva_DesktopMesh_19",
+            "SafiJiiva_DesktopMesh_20",
+            "SafiJiiva_DesktopMesh_21"
+          ],
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_0__Ch_EM105_Mt__2",
+            "LOD_0_Group_0_Sub_1__Ch_EM105_Mt__2",
+            "LOD_0_Group_0_Sub_2__Ch_EM105_Mt__2",
+            "LOD_0_Group_0_Sub_3__Ch_EM105_Mt__2",
+            "LOD_0_Group_0_Sub_4__Ch_EM105_Mt__2",
+            "LOD_0_Group_0_Sub_5__Ch_EM105_Mt__2",
+            "LOD_0_Group_0_Sub_123__Ch_EM104_Mt__3",
+            "LOD_0_Group_100_Sub_7__Ch_EM105_Mt__2",
+            "LOD_0_Group_101_Sub_8__Ch_EM105_Mt__2",
+            "LOD_0_Group_101_Sub_9__Ch_EM105_Mt__2",
+            "LOD_0_Group_102_Sub_10__Ch_EM105_Mt__2",
+            "LOD_0_Group_103_Sub_11__Ch_EM105_Mt__2",
+            "LOD_0_Group_106_Sub_12__Ch_EM105_Mt__2",
+            "LOD_0_Group_107_Sub_13__Ch_EM105_Mt__2",
+            "LOD_0_Group_108_Sub_14__Ch_EM105_Mt__2",
+            "LOD_0_Group_109_Sub_15__Ch_EM105_Mt__2",
+            "LOD_0_Group_111_Sub_16__Ch_EM105_Mt__2",
+            "LOD_0_Group_111_Sub_17__Ch_EM105_Mt__2",
+            "LOD_0_Group_111_Sub_18__Ch_EM105_Mt__2"
+          ],
+          "refraction": true,
+          "defaultEnabled": false,
+          "file": "SafiJiiva_Desktop_Mesh.glb",
+          "size": 60600888,
+          "sha": "5bcf2bf032cc31ff61d7cd9fbc3d4911bf3b426ad012d856dc61a1c8b8ec4419",
+          "meshPriority": 100,
+          "meshReplacements": [
+            {
+              "base": "LOD_0_Group_0_Sub_0__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_01"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_1__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_02"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_2__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_03"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_3__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_04"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_4__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_05"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_5__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_06",
+                "SafiJiiva_DesktopMesh_08",
+                "SafiJiiva_DesktopMesh_09"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_123__Ch_EM104_Mt__3",
+              "show": [
+                "SafiJiiva_DesktopMesh_07"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_100_Sub_7__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_10"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_101_Sub_8__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_11"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_101_Sub_9__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_12"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_102_Sub_10__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_13"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_103_Sub_11__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_14"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_106_Sub_12__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_15"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_107_Sub_13__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_16"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_108_Sub_14__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_17"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_109_Sub_15__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_18"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_111_Sub_16__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_19"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_111_Sub_17__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_20"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_111_Sub_18__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_21"
+              ]
+            }
+          ]
+        }
+      ],
+      "hiddenNodes": [],
+      "defaultAnimation": "MAIN | em104_00 | 0001"
+    },
+    {
+      "id": "em105_00",
+      "em": "em105",
+      "title": "冥灯龙",
+      "nameEn": "Xeno'jiiva",
+      "nameJa": "ゼノ・ジーヴァ",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "古龙种",
+      "detail": "该电",
+      "releaseTag": "xenojiiva-mesh-rig-2026-12-22",
+      "file": "Xenojiiva_Ordinary_SourceTint.glb",
+      "size": 97665060,
+      "sha": "51c41052c4c3f7639b9431e1783ee105c2adab5162fc17cd32af6b8d96092dd7",
+      "iconFile": "Xenojiiva_Icon.png",
+      "iconSize": 96162,
+      "iconSha": "92ebd833c67acc8d687877ce89da204b14797c520dde60bd121dd95cb8c9bcd9",
+      "cameraAnchor": "MhBone_000",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 41000,
+      "fillLux": 14500,
+      "ambientLux": 26000,
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [
+        {
+          "id": "critical_glow",
+          "title": "地脉能量 · 临界发光",
+          "kind": "mesh",
+          "baseSha": "51c41052c4c3f7639b9431e1783ee105c2adab5162fc17cd32af6b8d96092dd7",
+          "releaseTag": "xenojiiva-mesh-rig-2026-12-22",
+          "file": "Xenojiiva_CriticalGlow_V4.glb",
+          "size": 42396804,
+          "sha": "e950cc0c2c7de3c2118f39d0e87e59814d43c089f7d7b3a583e3ccb90785fdc2",
+          "jointCount": 226,
+          "showNodes": [
+            "Critical_LOD_0_Group_0_Sub_22__Ch_EM105_Mt__body",
+            "Critical_LOD_0_Group_0_Sub_23__Ch_EM105_Mt__body",
+            "Critical_LOD_0_Group_0_Sub_91__Ch_EM105_Mt__wing",
+            "Critical_LOD_0_Group_100_Sub_24__Ch_EM105_Mt__body",
+            "Critical_LOD_0_Group_101_Sub_109__Ch_EM105_Mt__wing",
+            "Critical_LOD_0_Group_10_Sub_103__Ch_EM105_Mt__wing",
+            "Critical_LOD_0_Group_10_Sub_104__Ch_EM105_Mt__wing",
+            "Critical_LOD_0_Group_110_Sub_25__Ch_EM105_Mt__body",
+            "Critical_LOD_0_Group_111_Sub_26__Ch_EM105_Mt__body",
+            "Critical_LOD_0_Group_112_Sub_27__Ch_EM105_Mt__body",
+            "Critical_LOD_0_Group_113_Sub_28__Ch_EM105_Mt__body",
+            "Critical_LOD_0_Group_19_Sub_105__Ch_EM105_Mt__wing",
+            "Critical_LOD_0_Group_19_Sub_106__Ch_EM105_Mt__wing",
+            "Critical_LOD_0_Group_1_Sub_92__Ch_EM105_Mt__wing",
+            "Critical_LOD_0_Group_3_Sub_94__Ch_EM105_Mt__wing",
+            "Critical_LOD_0_Group_3_Sub_95__Ch_EM105_Mt__wing",
+            "Critical_LOD_0_Group_5_Sub_98__Ch_EM105_Mt__wing",
+            "Critical_LOD_0_Group_7_Sub_100__Ch_EM105_Mt__wing"
+          ],
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_22__Ch_EM105_Mt__body",
+            "LOD_0_Group_0_Sub_23__Ch_EM105_Mt__body",
+            "LOD_0_Group_0_Sub_91__Ch_EM105_Mt__wing",
+            "LOD_0_Group_100_Sub_24__Ch_EM105_Mt__body",
+            "LOD_0_Group_101_Sub_109__Ch_EM105_Mt__wing",
+            "LOD_0_Group_10_Sub_103__Ch_EM105_Mt__wing",
+            "LOD_0_Group_10_Sub_104__Ch_EM105_Mt__wing",
+            "LOD_0_Group_110_Sub_25__Ch_EM105_Mt__body",
+            "LOD_0_Group_111_Sub_26__Ch_EM105_Mt__body",
+            "LOD_0_Group_112_Sub_27__Ch_EM105_Mt__body",
+            "LOD_0_Group_113_Sub_28__Ch_EM105_Mt__body",
+            "LOD_0_Group_19_Sub_105__Ch_EM105_Mt__wing",
+            "LOD_0_Group_19_Sub_106__Ch_EM105_Mt__wing",
+            "LOD_0_Group_1_Sub_92__Ch_EM105_Mt__wing",
+            "LOD_0_Group_3_Sub_94__Ch_EM105_Mt__wing",
+            "LOD_0_Group_3_Sub_95__Ch_EM105_Mt__wing",
+            "LOD_0_Group_5_Sub_98__Ch_EM105_Mt__wing",
+            "LOD_0_Group_7_Sub_100__Ch_EM105_Mt__wing"
+          ],
+          "refraction": true,
+          "defaultEnabled": false,
+          "meshPriority": 10,
+          "meshReplacements": [
+            {
+              "base": "LOD_0_Group_0_Sub_22__Ch_EM105_Mt__body",
+              "show": [
+                "Critical_LOD_0_Group_0_Sub_22__Ch_EM105_Mt__body"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_23__Ch_EM105_Mt__body",
+              "show": [
+                "Critical_LOD_0_Group_0_Sub_23__Ch_EM105_Mt__body"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_91__Ch_EM105_Mt__wing",
+              "show": [
+                "Critical_LOD_0_Group_0_Sub_91__Ch_EM105_Mt__wing"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_100_Sub_24__Ch_EM105_Mt__body",
+              "show": [
+                "Critical_LOD_0_Group_100_Sub_24__Ch_EM105_Mt__body"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_101_Sub_109__Ch_EM105_Mt__wing",
+              "show": [
+                "Critical_LOD_0_Group_101_Sub_109__Ch_EM105_Mt__wing"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_10_Sub_103__Ch_EM105_Mt__wing",
+              "show": [
+                "Critical_LOD_0_Group_10_Sub_103__Ch_EM105_Mt__wing"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_10_Sub_104__Ch_EM105_Mt__wing",
+              "show": [
+                "Critical_LOD_0_Group_10_Sub_104__Ch_EM105_Mt__wing"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_110_Sub_25__Ch_EM105_Mt__body",
+              "show": [
+                "Critical_LOD_0_Group_110_Sub_25__Ch_EM105_Mt__body"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_111_Sub_26__Ch_EM105_Mt__body",
+              "show": [
+                "Critical_LOD_0_Group_111_Sub_26__Ch_EM105_Mt__body"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_112_Sub_27__Ch_EM105_Mt__body",
+              "show": [
+                "Critical_LOD_0_Group_112_Sub_27__Ch_EM105_Mt__body"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_113_Sub_28__Ch_EM105_Mt__body",
+              "show": [
+                "Critical_LOD_0_Group_113_Sub_28__Ch_EM105_Mt__body"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_19_Sub_105__Ch_EM105_Mt__wing",
+              "show": [
+                "Critical_LOD_0_Group_19_Sub_105__Ch_EM105_Mt__wing"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_19_Sub_106__Ch_EM105_Mt__wing",
+              "show": [
+                "Critical_LOD_0_Group_19_Sub_106__Ch_EM105_Mt__wing"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_1_Sub_92__Ch_EM105_Mt__wing",
+              "show": [
+                "Critical_LOD_0_Group_1_Sub_92__Ch_EM105_Mt__wing"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_3_Sub_94__Ch_EM105_Mt__wing",
+              "show": [
+                "Critical_LOD_0_Group_3_Sub_94__Ch_EM105_Mt__wing"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_3_Sub_95__Ch_EM105_Mt__wing",
+              "show": [
+                "Critical_LOD_0_Group_3_Sub_95__Ch_EM105_Mt__wing"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_5_Sub_98__Ch_EM105_Mt__wing",
+              "show": [
+                "Critical_LOD_0_Group_5_Sub_98__Ch_EM105_Mt__wing"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_7_Sub_100__Ch_EM105_Mt__wing",
+              "show": [
+                "Critical_LOD_0_Group_7_Sub_100__Ch_EM105_Mt__wing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "desktop-mesh",
+          "title": "龙缝模式",
+          "kind": "mesh",
+          "baseSha": "51c41052c4c3f7639b9431e1783ee105c2adab5162fc17cd32af6b8d96092dd7",
+          "releaseTag": "xenojiiva-mesh-rig-2026-12-22",
+          "jointCount": 226,
+          "showNodes": [
+            "Xenojiiva_DesktopMesh_01",
+            "Xenojiiva_DesktopMesh_02",
+            "Xenojiiva_DesktopMesh_03",
+            "Xenojiiva_DesktopMesh_04",
+            "Xenojiiva_DesktopMesh_05",
+            "Xenojiiva_DesktopMesh_06",
+            "Xenojiiva_DesktopMesh_07"
+          ],
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_0__Ch_EM105_Mt__nakami",
+            "LOD_0_Group_0_Sub_6__Ch_EM105_Mt__kekkan",
+            "LOD_0_Group_0_Sub_22__Ch_EM105_Mt__body",
+            "LOD_0_Group_0_Sub_23__Ch_EM105_Mt__body",
+            "LOD_0_Group_0_Sub_91__Ch_EM105_Mt__wing"
+          ],
+          "refraction": true,
+          "defaultEnabled": false,
+          "file": "Xenojiiva_Desktop_Mesh.glb",
+          "size": 43119552,
+          "sha": "72f60f22c0cc39955edb069b3a82c120cfe965d8698a23f2bccb03e1683d4f20",
+          "meshPriority": 100,
+          "meshReplacements": [
+            {
+              "base": "LOD_0_Group_0_Sub_0__Ch_EM105_Mt__nakami",
+              "show": [
+                "Xenojiiva_DesktopMesh_01"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_6__Ch_EM105_Mt__kekkan",
+              "show": [
+                "Xenojiiva_DesktopMesh_02"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_22__Ch_EM105_Mt__body",
+              "show": [
+                "Xenojiiva_DesktopMesh_03"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_23__Ch_EM105_Mt__body",
+              "show": [
+                "Xenojiiva_DesktopMesh_04",
+                "Xenojiiva_DesktopMesh_06",
+                "Xenojiiva_DesktopMesh_07"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_91__Ch_EM105_Mt__wing",
+              "show": [
+                "Xenojiiva_DesktopMesh_05"
+              ]
+            }
+          ]
+        }
+      ],
+      "hiddenNodes": []
+    },
+    {
+      "id": "em111_00",
+      "em": "em111",
+      "title": "风漂龙",
+      "nameEn": "Legiana",
+      "nameJa": "レイギエナ",
+      "game": "怪物猎人：世界 冰原",
+      "games": [
+        "怪物猎人：世界 冰原"
+      ],
+      "species": "飞龙种",
+      "detail": "385 个原版动作 · 完整体",
+      "releaseTag": "legiana-world-2026-12-22",
+      "file": "Legiana_All_Actions.glb",
+      "size": 98181300,
+      "sha": "1e53c3147f886eb6d2229dfc4963e153d9d7819251d545bbc0789cb6c8dbfc87",
+      "iconFile": "Legiana_Icon.png",
+      "iconSize": 89478,
+      "iconSha": "40ec1ead7d6e54c0cf1ac20e56eea83b93aecefc0abc099750952740d9a15f0b",
+      "cameraAnchor": "MhBone_000",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 55000,
+      "fillLux": 24000,
+      "ambientLux": 38000,
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [
+        {
+          "id": "desktop-mesh",
+          "title": "龙缝模式",
+          "kind": "mesh",
+          "baseSha": "1e53c3147f886eb6d2229dfc4963e153d9d7819251d545bbc0789cb6c8dbfc87",
+          "releaseTag": "legiana-mesh-2026-12-22",
+          "jointCount": 201,
+          "showNodes": [
+            "Legiana_Desktop_BodyDetail",
+            "Legiana_Desktop_Body",
+            "Legiana_Desktop_AddedDetail",
+            "Legiana_Desktop_AddedFur"
+          ],
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_0__Ch_EM111_Mt__3",
+            "LOD_0_Group_0_Sub_1__Ch_EM111_Mt__3"
+          ],
+          "refraction": false,
+          "defaultEnabled": false,
+          "file": "Legiana_Desktop_Mesh.glb",
+          "size": 21450620,
+          "sha": "274bb575f69010dc218e85370661bb64bb8a106bb8c94201e00652790b44c347"
+        }
+      ],
+      "hiddenNodes": [],
+      "defaultAnimation": "MAIN | em111_00 | 0003"
+    },
+    {
+      "id": "em111_05",
+      "em": "em111",
+      "title": "霜翼风漂龙",
+      "nameEn": "Shrieking Legiana",
+      "nameJa": "凍て刺すレイギエナ",
+      "game": "怪物猎人：世界 冰原",
+      "games": [
+        "怪物猎人：世界 冰原"
+      ],
+      "species": "飞龙种",
+      "detail": "430 个原版动作 · 完整体",
+      "releaseTag": "legiana-world-2026-12-22",
+      "file": "ShriekingLegiana_All_Actions.glb",
+      "size": 130684112,
+      "sha": "d624aa8a0a7645299d896c1d8903b91b7eb2136459882c8a4ff1d04862eea216",
+      "iconFile": "ShriekingLegiana_Icon.png",
+      "iconSize": 90403,
+      "iconSha": "d37d933a6695a36b83da3a529f5cdc23c7f27c986472588f499f8a9d71aba7c7",
+      "cameraAnchor": "MhBone_000",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 55000,
+      "fillLux": 24000,
+      "ambientLux": 38000,
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [
+        {
+          "id": "desktop-mesh",
+          "title": "龙缝模式",
+          "kind": "mesh",
+          "baseSha": "d624aa8a0a7645299d896c1d8903b91b7eb2136459882c8a4ff1d04862eea216",
+          "releaseTag": "shrieking-legiana-mesh-2026-12-22",
+          "file": "ShriekingLegiana_Desktop_Mesh.glb",
+          "size": 44348152,
+          "sha": "222dce22cf363813d6b9ea805187d08e14fb11519a56582162b4beb7a8d3c5c0",
+          "jointCount": 201,
+          "showNodes": [
+            "ShriekingLegiana_Desktop_BodyDetail",
+            "ShriekingLegiana_Desktop_Body",
+            "ShriekingLegiana_Desktop_FurTail",
+            "ShriekingLegiana_Desktop_FurLegs",
+            "ShriekingLegiana_Desktop_FurBack",
+            "ShriekingLegiana_Desktop_FurWings",
+            "ShriekingLegiana_Desktop_AddedFur",
+            "ShriekingLegiana_Desktop_AddedDetail"
+          ],
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_0__Ch_EM111_Mt__3",
+            "LOD_0_Group_0_Sub_1__Ch_EM111_Mt__3",
+            "LOD_0_Group_0_Sub_181__Ch_Fur_Mt__5",
+            "LOD_0_Group_0_Sub_182__Ch_Fur_Mt__5",
+            "LOD_0_Group_0_Sub_208__Ch_Fur_Mt__3",
+            "LOD_0_Group_0_Sub_209__Ch_Fur_Mt__3"
+          ],
+          "refraction": false,
+          "defaultEnabled": false
+        }
+      ],
+      "hiddenNodes": [],
+      "variantOf": "em111_00",
+      "defaultAnimation": "MAIN | em111_00 | 0003"
+    },
+    {
+      "id": "em124_00",
+      "em": "em124",
+      "title": "冰呪龙",
+      "nameEn": "Velkhana",
+      "nameJa": "イヴェルカーナ",
+      "game": "怪物猎人：世界 冰原",
+      "games": [
+        "怪物猎人：世界 冰原"
+      ],
+      "species": "古龙种",
+      "detail": "烧冰冰",
+      "releaseTag": "elder-models-2026-12-22",
+      "file": "Velkhana_All_Actions_Intact.glb",
+      "size": 148366420,
+      "sha": "285529f1fb0c86bd6fb4889254d3a8b29e78db5b2808e8243f5762b4964434d4",
+      "iconFile": "Velkhana_Icon.png",
+      "iconSize": 200089,
+      "iconSha": "97433582589948415f5fbbc46b500207b3622ea2e01ce7da575f0b1f9296c72e",
+      "cameraAnchor": "MhBone_000",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 55000,
+      "fillLux": 24000,
+      "ambientLux": 38000,
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [
+        {
+          "id": "mesh",
+          "title": "龙缝模式",
+          "kind": "mesh",
+          "baseSha": "285529f1fb0c86bd6fb4889254d3a8b29e78db5b2808e8243f5762b4964434d4",
+          "releaseTag": "velkhana-mesh-v2",
+          "file": "Velkhana_Mesh_Mode_V2.glb",
+          "size": 67009640,
+          "sha": "0a44d8ecdcf83fb85812f91b1f4cd2d7c83c232ee59523393056a1aac5e2f900",
+          "jointCount": 157,
+          "showNodes": [
+            "Velkhana_MeshV2_Body",
+            "Velkhana_MeshV2_Part"
+          ],
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_4__Ch_EM024_Mt__2_body"
+          ],
+          "defaultEnabled": false
+        },
+        {
+          "id": "ice",
+          "title": "冰铠",
+          "kind": "mesh",
+          "baseSha": "285529f1fb0c86bd6fb4889254d3a8b29e78db5b2808e8243f5762b4964434d4",
+          "releaseTag": "elder-models-2026-12-22",
+          "file": "Velkhana_IceArmor_User.glb",
+          "size": 8417928,
+          "sha": "e5d0a5e3b027eb85d1c1e038134d8c380f2522aefbf1dc4cea7d0df50ac7fa09",
+          "jointCount": 157,
+          "showNodes": [
+            "P009_Ch_EM124_ice",
+            "P010_Ch_EM124_ice",
+            "P011_Ch_EM124_ice",
+            "P012_Ch_EM124_ice",
+            "P013_Ch_EM124_ice",
+            "P014_Ch_EM124_ice",
+            "P015_Ch_EM124_ice",
+            "P016_Ch_EM124_ice",
+            "P017_Ch_EM124_ice",
+            "P018_Ch_EM124_ice",
+            "P019_Ch_EM124_ice",
+            "P020_Ch_EM124_ice",
+            "P021_Ch_EM124_ice",
+            "P022_Ch_EM124_ice",
+            "P023_Ch_EM124_ice",
+            "P024_Ch_EM124_ice",
+            "P025_Ch_EM124_ice",
+            "P026_Ch_EM124_ice",
+            "P027_Ch_EM124_ice",
+            "P028_Ch_EM124_ice",
+            "P029_Ch_EM124_ice",
+            "P030_Ch_EM124_ice",
+            "P031_Ch_EM124_ice",
+            "P032_Ch_EM124_ice",
+            "P033_Ch_EM124_ice",
+            "P034_Ch_EM124_ice",
+            "P035_Ch_EM124_ice",
+            "P036_Ch_EM124_ice",
+            "P037_Ch_EM124_ice",
+            "P038_Ch_EM124_ice",
+            "P039_Ch_EM124_ice"
+          ],
+          "hideNodes": [],
+          "refraction": true,
+          "defaultEnabled": false
+        }
+      ],
+      "hiddenNodes": [
+        "LOD_0_Group_1_Sub_0__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_1__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_2__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_3__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_4__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_5__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_6__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_7__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_8__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_9__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_10__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_11__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_12__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_13__Ch_EM124_ice"
+      ]
+    },
+    {
+      "id": "em125_00",
+      "em": "em125",
+      "title": "溟波龙",
+      "nameEn": "Namielle",
+      "nameJa": "ネロミェール",
+      "game": "怪物猎人：世界 冰原",
+      "games": [
+        "怪物猎人：世界 冰原"
+      ],
+      "species": "古龙种",
+      "detail": "抽水马桶",
+      "releaseTag": "namielle-mesh-rig-2026-12-22",
+      "file": "Namielle_All_Actions_ModRig.glb",
+      "size": 121994680,
+      "sha": "192741d864ee2ec822889849c1c20fdb293f0bc8d1eaad5a260132d0e8dae1cf",
+      "iconFile": "Namielle_Icon.png",
+      "iconSize": 125541,
+      "iconSha": "7d23df9fd06285ff46b04ced801f536c5ba513a548df4c4751a4998208f0d840",
+      "cameraAnchor": "MhBone_000",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 55000,
+      "fillLux": 24000,
+      "ambientLux": 38000,
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [
+        {
+          "id": "desktop-mesh",
+          "title": "龙缝模式",
+          "kind": "mesh",
+          "baseSha": "192741d864ee2ec822889849c1c20fdb293f0bc8d1eaad5a260132d0e8dae1cf",
+          "releaseTag": "namielle-mesh-rig-2026-12-22",
+          "jointCount": 219,
+          "showNodes": [
+            "Namielle_DesktopMesh_01",
+            "Namielle_DesktopMesh_02",
+            "Namielle_DesktopMesh_03",
+            "Namielle_DesktopMesh_04",
+            "Namielle_DesktopMesh_05",
+            "Namielle_DesktopMesh_06",
+            "Namielle_DesktopMesh_07",
+            "Namielle_DesktopMesh_08",
+            "Namielle_DesktopMesh_09",
+            "Namielle_DesktopMesh_10",
+            "Namielle_DesktopMesh_11",
+            "Namielle_DesktopMesh_12",
+            "Namielle_DesktopMesh_13",
+            "Namielle_DesktopMesh_14",
+            "Namielle_DesktopMesh_15",
+            "Namielle_DesktopMesh_16",
+            "Namielle_DesktopMesh_17"
+          ],
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_2__Ch_EM125_Mt__body",
+            "LOD_0_Group_0_Sub_3__Ch_EM125_Mt__body",
+            "LOD_0_Group_0_Sub_4__Ch_EM125_Mt__body",
+            "LOD_0_Group_0_Sub_65__Ch_EM125_Mt__toge",
+            "LOD_0_Group_100_Sub_7__Ch_EM125_Mt__body",
+            "LOD_0_Group_100_Sub_8__Ch_EM125_Mt__body",
+            "LOD_0_Group_101_Sub_10__Ch_EM125_Mt__body",
+            "LOD_0_Group_101_Sub_11__Ch_EM125_Mt__body",
+            "LOD_0_Group_101_Sub_9__Ch_EM125_Mt__body",
+            "LOD_0_Group_102_Sub_12__Ch_EM125_Mt__body",
+            "LOD_0_Group_102_Sub_13__Ch_EM125_Mt__body",
+            "LOD_0_Group_102_Sub_14__Ch_EM125_Mt__body",
+            "LOD_0_Group_102_Sub_15__Ch_EM125_Mt__body",
+            "LOD_0_Group_102_Sub_16__Ch_EM125_Mt__body",
+            "LOD_0_Group_10_Sub_5__Ch_EM125_Mt__body"
+          ],
+          "refraction": true,
+          "defaultEnabled": false,
+          "file": "Namielle_Desktop_Mesh.glb",
+          "size": 59814800,
+          "sha": "ee305e892972652807bf1d23e9c6b425e7e73c044e301b0648a5c4cce633e974",
+          "disableEmissive": true
+        }
+      ],
+      "hiddenNodes": [],
+      "defaultAnimation": "MAIN | em125_00 | 0001"
+    },
+    {
+      "id": "em132_05",
+      "em": "em132",
+      "title": "原初爵银龙",
+      "nameEn": "Primordial Malzeno",
+      "nameJa": "原初を刻むメル・ゼナ",
+      "game": "怪物猎人：崛起 曙光",
+      "games": [
+        "怪物猎人：崛起 曙光"
+      ],
+      "species": "古龙种",
+      "detail": "烧爵",
+      "releaseTag": "elder-models-2026-12-22",
+      "file": "Primordial_Malzeno_All_Compat_Unpowered.glb",
+      "size": 215841808,
+      "sha": "5895c3e8a9f6151e0fda73896a3b87f6b146ee62d6e8885a059c712541ba80d9",
+      "iconFile": "Primordial_Malzeno_Icon.png",
+      "iconSize": 102658,
+      "iconSha": "0c44f9340324656e829f696cf0e42978b3255f819cfe29ff3f870f73f2a407de",
+      "hiddenNodes": [],
+      "cameraAnchor": "Cog",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 55000,
+      "fillLux": 24000,
+      "ambientLux": 38000,
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [
+        {
+          "id": "bloodlust",
+          "title": "血气蚀烈形态",
+          "kind": "mesh",
+          "baseSha": "5895c3e8a9f6151e0fda73896a3b87f6b146ee62d6e8885a059c712541ba80d9",
+          "releaseTag": "elder-models-2026-12-22",
+          "file": "Primordial_Malzeno_Bloodlust_EX3.glb",
+          "size": 41259616,
+          "sha": "3f3c3692a2f4b8ca70d2b8381dfc94ce4ce1cc5e9fc164b949d2c2f602c45a50",
+          "jointCount": 179,
+          "showNodes": [
+            "EX3_LOD_0_Group_0_Sub_0__em132_05_body_tex",
+            "EX3_LOD_0_Group_0_Sub_1__em132_05_body_alpha",
+            "EX3_LOD_0_Group_0_Sub_2__em132_05_eye_tex",
+            "EX3_LOD_0_Group_10_Sub_0__em132_05_wing_L_tex",
+            "EX3_LOD_0_Group_11_Sub_0__em132_05_wing_R_tex",
+            "EX3_LOD_0_Group_1_Sub_0__em132_05_hire_tex",
+            "EX3_LOD_0_Group_2_Sub_0__em132_05_body_tex",
+            "EX3_LOD_0_Group_2_Sub_1__em132_05_tigire",
+            "EX3_LOD_0_Group_2_Sub_2__em132_05_hire_tex"
+          ],
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_0__em132_05_body_tex",
+            "LOD_0_Group_0_Sub_1__em132_05_body_alpha",
+            "LOD_0_Group_0_Sub_2__em132_05_eye_tex",
+            "LOD_0_Group_10_Sub_0__em132_05_wing_L_tex",
+            "LOD_0_Group_11_Sub_0__em132_05_wing_R_tex"
+          ],
+          "refraction": false,
+          "defaultEnabled": false
+        }
+      ]
+    },
+    {
+      "id": "em156_00",
+      "em": "em156",
+      "title": "煌雷龙",
+      "nameEn": "Rey Dau",
+      "nameJa": "レ・ダウ",
+      "game": "怪物猎人：荒野",
+      "games": [
+        "怪物猎人：荒野"
+      ],
+      "species": "飞龙种",
+      "detail": "烧煌雷",
+      "releaseTag": "rey-dau-wilds-2026-12-22",
+      "file": "ReyDau_All_Actions_Intact.glb",
+      "size": 149850948,
+      "sha": "c94a924b70eda5aa55409704dab1cb08516f586b4a7bcc94719c11e7c9e2f6d2",
+      "iconFile": "ReyDau_Icon_Transparent.png",
+      "iconSize": 238688,
+      "iconSha": "e8dfcd82607c5eaf2f5cc1c5f96722480c09ab13dd4ea942f9ba8215a3bc9db8",
+      "cameraAnchor": "Hip",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 55000,
+      "fillLux": 24000,
+      "ambientLux": 38000,
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [],
+      "hiddenNodes": [],
+      "defaultAnimation": "MAIN | em0156_00 | 0001 | em0156_00_001_Loop",
+      "rootMotion": {
+        "releaseTag": "rey-dau-wilds-2026-12-22",
+        "file": "ReyDau_RootMotion_Intact.vfm",
+        "size": 693101,
+        "sha": "48604f8d66d59e4efaa69bb4fca6eac69c1192444dee8b099d9ad9b279c31c58",
+        "baseSha": "c94a924b70eda5aa55409704dab1cb08516f586b4a7bcc94719c11e7c9e2f6d2"
+      }
+    },
+    {
+      "id": "em160_00",
+      "em": "em160",
+      "title": "锁刃龙",
+      "nameEn": "Arkveld",
+      "nameJa": "アルシュベルド",
+      "game": "怪物猎人：荒野",
+      "games": [
+        "怪物猎人：荒野"
+      ],
+      "species": "飞龙种",
+      "detail": "烧锁刃",
+      "releaseTag": "arkveld-wilds-2026-12-22",
+      "file": "Arkveld_All_Actions_HairMaterial.glb",
+      "size": 379070176,
+      "sha": "1363cf09f5f5ca75bebe00ec561ee6d78901cf025ec7926e3111c9207c64dcfd",
+      "iconFile": "Arkveld_Icon_Transparent.png",
+      "iconSize": 247702,
+      "iconSha": "dbaa60c1c1cf86892091f07071a3257061aadff2c98f77bc7ba230aa81231a2d",
+      "cameraAnchor": "Hip",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 55000,
+      "fillLux": 24000,
+      "ambientLux": 38000,
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [],
+      "hiddenNodes": [],
+      "defaultAnimation": "MAIN | em0160_00 | 0001 | em0160_00_001_Loop",
+      "rootMotion": {
+        "releaseTag": "arkveld-wilds-2026-12-22",
+        "file": "Arkveld_RootMotion_HairMaterial.vfm",
+        "size": 983725,
+        "sha": "2e73aae816f88127da602c6bdfd4e7258bffea53e1b5347160a6180326b48151",
+        "baseSha": "1363cf09f5f5ca75bebe00ec561ee6d78901cf025ec7926e3111c9207c64dcfd"
+      }
+    },
+    {
+      "id": "em160_50",
+      "em": "em160",
+      "title": "护锁刃龙",
+      "nameEn": "Guardian Arkveld",
+      "nameJa": "護竜アルシュベルド",
+      "game": "怪物猎人：荒野",
+      "games": [
+        "怪物猎人：荒野"
+      ],
+      "species": "造龙种",
+      "detail": "吸吸爆",
+      "releaseTag": "arkveld-wilds-2026-12-22",
+      "file": "GuardianArkveld_All_Actions_HairMaterial.glb",
+      "size": 379347768,
+      "sha": "0a79ee0e5c405f2572f8aed60573c64257d6842b9b0d97b6e5742b253617a786",
+      "iconFile": "GuardianArkveld_Icon_Transparent.png",
+      "iconSize": 236437,
+      "iconSha": "c6b09f479549c70ec35cf1ecd41186e03f98bf8815ae110d673b39fa8d434e85",
+      "cameraAnchor": "Hip",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 55000,
+      "fillLux": 24000,
+      "ambientLux": 38000,
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [],
+      "hiddenNodes": [],
+      "defaultAnimation": "MAIN | em0160_50_00 | 0001 | em0160_00_001_Loop",
+      "rootMotion": {
+        "releaseTag": "arkveld-wilds-2026-12-22",
+        "file": "GuardianArkveld_RootMotion_HairMaterial.vfm",
+        "size": 985579,
+        "sha": "6eb58b6abdc3cce5c1c00f8d2648196e345dc1470154aec1189a6a0c91f18e77",
+        "baseSha": "0a79ee0e5c405f2572f8aed60573c64257d6842b9b0d97b6e5742b253617a786"
+      },
+      "variantOf": "em160_00"
+    }
+  ]
+}
