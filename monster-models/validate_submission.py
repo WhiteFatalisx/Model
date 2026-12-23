@@ -113,6 +113,18 @@ def validate_mode_pairs(modes):
 def validate_emission_inheritance(modes):
     by_id={m["id"]:m for m in modes}
     for receiver in modes:
+        surfaces=receiver.get("inheritSurfaceNodes",[])
+        if "inheritSurfaceNodes" in receiver:
+            require(receiver.get("kind")=="mesh" and isinstance(surfaces,list) and 1<=len(surfaces)<=128 and len(set(surfaces))==len(surfaces) and set(surfaces)<=set(receiver.get("showNodes",[])),"invalid surface node selection")
+            rm=replacement_map(receiver)
+            require(rm is not None and "inheritEmissiveFrom" not in receiver and not receiver.get("inheritSharedAtlas"),"surface inheritance requires explicit replacements and no emission inheritance")
+        if "surfaceStateFrom" in receiver:
+            key=receiver["surfaceStateFrom"]
+            require(bool(surfaces) and isinstance(key,str) and re.fullmatch(r"[a-z0-9][a-z0-9_-]{0,31}",key),"invalid surface state")
+            state=by_id.get(key)
+            require(state is not None and state.get("kind")=="mesh" and not state.get("inheritSurfaceNodes") and not state.get("disableEmissive") and "inheritEmissiveFrom" not in state,"invalid surface state donor")
+            dm=replacement_map(state)
+            require(dm is not None and bool(rm[0]&dm[0]) and state["meshPriority"]<receiver["meshPriority"] and (not receiver.get("exclusiveGroup") or receiver.get("exclusiveGroup")!=state.get("exclusiveGroup")),"surface state requires overlapping ordered compatible replacement maps")
         if "inheritSharedAtlas" in receiver:
             require(receiver.get("kind")=="mesh" and type(receiver["inheritSharedAtlas"]) is bool,"inheritSharedAtlas must be a boolean on mesh modes")
             if receiver["inheritSharedAtlas"]:require("inheritEmissiveFrom" in receiver,"shared atlas requires emission donor")
