@@ -1,4 +1,15 @@
 {
   "schema": 1,
-  "actions": []
+  "actions": [
+    {
+      "id": "sample_head_turn",
+      "monsterId": "em058_00",
+      "title": "示例：岚龙转头定格",
+      "author": "Valstrax 示例",
+      "file": "em058_00/sample_head_turn.vma",
+      "size": 315,
+      "sha256": "f58f1701d2b64279b2b37ecf77850ff8c97475bcd55fa418a05fe2e8577a1604",
+      "rigSha256": "6e6107d797f43a3661c56d5252eb4ce1249b503872dfa9768456e94dbb54f669"
+    }
+  ]
 }
