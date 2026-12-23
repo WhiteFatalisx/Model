@@ -1,0 +1,165 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Valstrax VMA 1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "monsterId",
+    "rigSha256",
+    "title",
+    "duration",
+    "loop",
+    "tracks"
+  ],
+  "properties": {
+    "schema": {
+      "const": 1
+    },
+    "monsterId": {
+      "type": "string",
+      "pattern": "^em[0-9]{3,5}_[a-z0-9]{1,20}$"
+    },
+    "rigSha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "author": {
+      "type": "string",
+      "maxLength": 128
+    },
+    "duration": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 600
+    },
+    "loop": {
+      "type": "boolean"
+    },
+    "tracks": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 1024,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "bone"
+        ],
+        "anyOf": [
+          {
+            "required": [
+              "translation"
+            ]
+          },
+          {
+            "required": [
+              "rotation"
+            ]
+          },
+          {
+            "required": [
+              "scale"
+            ]
+          }
+        ],
+        "properties": {
+          "bone": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512
+          },
+          "translation": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "times",
+              "values"
+            ],
+            "properties": {
+              "times": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 200000,
+                "items": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 600
+                }
+              },
+              "values": {
+                "type": "array",
+                "minItems": 3,
+                "maxItems": 600000,
+                "items": {
+                  "type": "number"
+                }
+              }
+            }
+          },
+          "rotation": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "times",
+              "values"
+            ],
+            "properties": {
+              "times": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 200000,
+                "items": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 600
+                }
+              },
+              "values": {
+                "type": "array",
+                "minItems": 4,
+                "maxItems": 800000,
+                "items": {
+                  "type": "number"
+                }
+              }
+            }
+          },
+          "scale": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "times",
+              "values"
+            ],
+            "properties": {
+              "times": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 200000,
+                "items": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 600
+                }
+              },
+              "values": {
+                "type": "array",
+                "minItems": 3,
+                "maxItems": 600000,
+                "items": {
+                  "type": "number"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

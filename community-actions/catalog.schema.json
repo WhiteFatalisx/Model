@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Valstrax Community Action Catalog 1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "actions"
+  ],
+  "properties": {
+    "schema": {
+      "const": 1
+    },
+    "actions": {
+      "type": "array",
+      "maxItems": 4096,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "monsterId",
+          "title",
+          "file",
+          "size",
+          "sha256",
+          "rigSha256"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{1,80}$"
+          },
+          "monsterId": {
+            "type": "string",
+            "pattern": "^em[0-9]{3,5}_[a-z0-9]{1,20}$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "author": {
+            "type": "string",
+            "maxLength": 128
+          },
+          "file": {
+            "type": "string",
+            "pattern": "^em[0-9]{3,5}_[a-z0-9]{1,20}/[A-Za-z0-9_-]{1,80}\\.vma$"
+          },
+          "size": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 16777216
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "rigSha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    }
+  }
+}
