@@ -2,6 +2,8 @@
 """Offline preflight for the public Valstrax catalog; no network or credentials."""
 import argparse, hashlib, json, mmap, struct, re, math
 from pathlib import Path
+from validate_appearance import validate_appearance
+from validate_attachments import validate_attachments
 
 def require(ok, msg):
     if not ok: raise ValueError(msg)
@@ -238,9 +240,39 @@ def validate_camera_targets(r, bones=None):
         if bones is not None:require(node in bones,"unknown camera follow skin joint: "+node)
         seen.add(node)
 
+EM_ID=r"em[0-9]{3,5}_[a-z0-9]{1,20}"
+SOURCE_ID=r"ch[0-9]{2,5}(?:_[a-z0-9]{1,20}){0,2}"
+def expanded_forms(models):
+    flat=[]; ids=set(); files=set()
+    for anchor in models:
+        require(isinstance(anchor,dict) and re.fullmatch(EM_ID,anchor.get("id","")),"top-level catalog row must be EM")
+        flat.append(anchor)
+        if "sourceForms" not in anchor and "sourceFormPrimary" not in anchor:continue
+        require("variantOf" not in anchor,"sourceForms are rooted in a standalone legacy anchor")
+        rows=anchor.get("sourceForms")
+        require(isinstance(rows,list) and 1<=len(rows)<=8,"source form count")
+        group={anchor["id"]}
+        for r in rows:
+            require(isinstance(r,dict) and not {"sourceForms","sourceFormPrimary","variantOf"}&r.keys(),"nested source form")
+            ident=r.get("id","")
+            require(isinstance(ident,str) and ident not in group,"duplicate source form")
+            if re.fullmatch(SOURCE_ID,ident):
+                require(r.get("sourceId")==ident and "em" not in r,"true non-EM sourceId required")
+            else:
+                require(re.fullmatch(EM_ID,ident) and r.get("em")==ident.split("_",1)[0] and "sourceId" not in r,"invalid source form id")
+            group.add(ident);flat.append(r)
+        require(anchor.get("sourceFormPrimary") in group,"representative must be a source family member")
+    require(len(flat)<=256,"too many model entries")
+    for r in flat:
+        require(r.get("id") not in ids and r.get("file") not in files,"duplicate model id or full-model filename")
+        ids.add(r.get("id"));files.add(r.get("file"))
+    return flat
+
 def validate_forms(models, full_catalog=False):
     by_id={}
     for r in models:
+        validate_appearance(r)
+        validate_attachments(r)
         validate_gaze(r)
         validate_camera_targets(r)
         validate_preview_layers(r)
@@ -269,6 +301,8 @@ def validate_forms(models, full_catalog=False):
         require(parent["file"]!=r["file"],"full variants need distinct GLB filenames")
 
 def row(root,r):
+    validate_appearance(r,root,asset)
+    validate_attachments(r,root,asset,glb)
     validate_camera_targets(r)
     p=asset(root,r);j,m,names,clips=glb(p,allow_palettes=not r.get("mods"),camera_targets=r.get("cameraFollowTargets",{}).values());print(r["id"],"bones",len(j),"animations",len(clips),"meshes",len(names))
     if "iconFile" in r:asset(root,r,"iconFile","iconSize","iconSha",256*1024)
@@ -302,6 +336,11 @@ def row(root,r):
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("entry");p.add_argument("assets",nargs="?");p.add_argument("--catalog-only",action="store_true");a=p.parse_args()
     obj=json.loads(Path(a.entry).read_text(encoding="utf8"));models=obj.get("models",[obj])
+    if "models" in obj or not re.fullmatch(SOURCE_ID,obj.get("id","")):
+        models=expanded_forms(models)
+    else:
+        require(obj.get("sourceId")==obj.get("id") and not {"em","variantOf","sourceForms","sourceFormPrimary"}&obj.keys(),"standalone source validation requires real non-EM sourceId")
+        require(not a.catalog_only,"standalone non-EM validation needs actual asset bytes")
     validate_forms(models, full_catalog="models" in obj)
     if a.catalog_only:print("PASS catalog model relationships",len(models))
     else:
