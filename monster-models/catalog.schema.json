@@ -780,6 +780,125 @@
                 "yaw"
               ]
             }
+          },
+          "gazeNeck": {
+            "type": "array",
+            "maxItems": 4,
+            "items": {
+              "type": "object",
+              "required": [
+                "node",
+                "forward",
+                "neutralForward",
+                "neutralUp",
+                "yaw",
+                "pitch"
+              ],
+              "properties": {
+                "node": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120
+                },
+                "forward": {
+                  "type": "array",
+                  "minItems": 3,
+                  "maxItems": 3,
+                  "items": {
+                    "type": "number",
+                    "minimum": -1,
+                    "maximum": 1
+                  }
+                },
+                "maxDegrees": {
+                  "type": "number",
+                  "minimum": 1,
+                  "maximum": 179
+                },
+                "neutralForward": {
+                  "type": "array",
+                  "minItems": 3,
+                  "maxItems": 3,
+                  "items": {
+                    "type": "number",
+                    "minimum": -1,
+                    "maximum": 1
+                  }
+                },
+                "neutralUp": {
+                  "type": "array",
+                  "minItems": 3,
+                  "maxItems": 3,
+                  "items": {
+                    "type": "number",
+                    "minimum": -1,
+                    "maximum": 1
+                  }
+                },
+                "yaw": {
+                  "type": "array",
+                  "minItems": 2,
+                  "maxItems": 2,
+                  "prefixItems": [
+                    {
+                      "type": "number",
+                      "minimum": -179,
+                      "maximum": 0
+                    },
+                    {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 179
+                    }
+                  ]
+                },
+                "pitch": {
+                  "type": "array",
+                  "minItems": 2,
+                  "maxItems": 2,
+                  "prefixItems": [
+                    {
+                      "type": "number",
+                      "minimum": -89.9,
+                      "maximum": 0
+                    },
+                    {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 89.9
+                    }
+                  ]
+                },
+                "share": {
+                  "type": "number",
+                  "minimum": 0.05,
+                  "maximum": 0.5
+                }
+              },
+              "additionalProperties": false,
+              "dependentRequired": {
+                "neutralForward": [
+                  "neutralUp",
+                  "yaw",
+                  "pitch"
+                ],
+                "neutralUp": [
+                  "neutralForward",
+                  "yaw",
+                  "pitch"
+                ],
+                "yaw": [
+                  "neutralForward",
+                  "neutralUp",
+                  "pitch"
+                ],
+                "pitch": [
+                  "neutralForward",
+                  "neutralUp",
+                  "yaw"
+                ]
+              }
+            }
           }
         }
       }
