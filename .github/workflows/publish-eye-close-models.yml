@@ -1,0 +1,934 @@
+name: Restore verified original monster eye-close events
+on:
+  push:
+    paths:
+      - '.github/workflows/publish-eye-close-models.yml'
+permissions:
+  contents: write
+jobs:
+  publish-model:
+    if: github.event.head_commit.message == 'One-time approved publish of eight eye-close models'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include: [{"id":"em058_00","tag":"amatsu-sunbreak-v2","oldfile":"Amatsu_All_Actions_GravityBeard.glb","oldsha":"79597c5f1b6ec1033c2fdd8f3d8efdf9aae6c9ee3024fff76df712e8652a4978","newfile":"Amatsu_All_Actions_GravityBeard_EyeClose.glb","newsha":"4e61fa9951544572dc30eb66104a8df122786c9b78218e86f8b339fc04d56f4d","newsize":"36386164","family":"rise","vfmin":"","vfmtag":"","vfmold":"","vfmout":"","vfmsize":"0","vfmnew":""},{"id":"em086_05","tag":"valstrax-soft-reflection-v1","oldfile":"Crimson_Glow_Valstrax_SoftReflection.glb","oldsha":"0fcb1d6025f2c9e406a343b0f902e113c358c254b83bff68d64ac291aed81b78","newfile":"Crimson_Glow_Valstrax_SoftReflection_EyeClose.glb","newsha":"6e1a74622f3493d3ebbeb6f99452205ed9f2434637e621c3d30ca9e742485063","newsize":"46471568","family":"rise","vfmin":"","vfmtag":"","vfmold":"","vfmout":"","vfmsize":"0","vfmnew":""},{"id":"em086_08","tag":"risen-valstrax-sunbreak-v1","oldfile":"Risen_Crimson_Glow_Valstrax_All_Actions.glb","oldsha":"1780e3970ba0e034ce39b0944313a32f0100fdf472f70c503a48b1d9529d4642","newfile":"Risen_Crimson_Glow_Valstrax_All_Actions_EyeClose.glb","newsha":"bd23bc9ac514b27f699e04e6500c1d1d9e44676d79971163818769ea861e1879","newsize":"51865960","family":"rise","vfmin":"","vfmtag":"","vfmold":"","vfmout":"","vfmsize":"0","vfmnew":""},{"id":"em082_00","tag":"mizutsune-wilds-v1","oldfile":"Mizutsune_All_Actions_FurRootV2.glb","oldsha":"c947bcc2cb9382891d444f04958fce2cbf31e57232a5b802fd7f990d634823e1","newfile":"Mizutsune_All_Actions_FurRootV2_EyeClose.glb","newsha":"6a85292c83a293ce5e935451e4c1cfdfc8d52cdbc740275f0a1a9ba4d7c7223e","newsize":"174131052","family":"wilds","vfmin":"","vfmtag":"","vfmold":"","vfmout":"","vfmsize":"0","vfmnew":""},{"id":"em160_00","tag":"arkveld-wilds-2026-12-22","oldfile":"Arkveld_All_Actions_HairMaterial.glb","oldsha":"1363cf09f5f5ca75bebe00ec561ee6d78901cf025ec7926e3111c9207c64dcfd","newfile":"Arkveld_All_Actions_HairMaterial_EyeClose.glb","newsha":"64d2d51cc8a218c243c740b4e7f4635da85997ffcf53ff2110bebfdf3ac61807","newsize":"379088816","family":"wilds","vfmin":"Arkveld_RootMotion_HairMaterial.vfm","vfmtag":"arkveld-wilds-2026-12-22","vfmold":"2e73aae816f88127da602c6bdfd4e7258bffea53e1b5347160a6180326b48151","vfmout":"Arkveld_RootMotion_HairMaterial_EyeClose.vfm","vfmsize":"983725","vfmnew":"82a37e57b9e5554479a6bd787d1d1d5ea10b65ec6f2f5fc3e737861167272817"},{"id":"em046_00","tag":"lagiacrus-wilds-2026-12-23","oldfile":"Lagiacrus_All_Actions.glb","oldsha":"e6ed73f1945fdb981114ca751bd87417342ec49caa16aa29bd2ebcb42816b178","newfile":"Lagiacrus_All_Actions_EyeClose.glb","newsha":"91ec88aa07ab07f85ecb93be06b3455a603d64d3bd36f3425b015effe3339253","newsize":"129596644","family":"wilds","vfmin":"Lagiacrus_RootMotion.vfm","vfmtag":"lagiacrus-wilds-2026-12-23","vfmold":"c9e5c8db3bf5de4c7dc217d70d464841228659764ee74a024569ab682174e7ca","vfmout":"Lagiacrus_RootMotion_EyeClose.vfm","vfmsize":"791691","vfmnew":"bf5d817d2ebb84c4abee29f984f1daceeadcd4698b87d421b8979259265f6d97"},{"id":"em160_50","tag":"arkveld-wilds-2026-12-22","oldfile":"GuardianArkveld_All_Actions_HairMaterial.glb","oldsha":"0a79ee0e5c405f2572f8aed60573c64257d6842b9b0d97b6e5742b253617a786","newfile":"GuardianArkveld_All_Actions_HairMaterial_EyeClose.glb","newsha":"8d2d1d39a79a6a4c45541b6e75fcdc80ecdb99a8628469b068523b4a030bbf27","newsize":"379351624","family":"wilds","vfmin":"GuardianArkveld_RootMotion_HairMaterial.vfm","vfmtag":"arkveld-wilds-2026-12-22","vfmold":"6eb58b6abdc3cce5c1c00f8d2648196e345dc1470154aec1189a6a0c91f18e77","vfmout":"GuardianArkveld_RootMotion_HairMaterial_EyeClose.vfm","vfmsize":"985579","vfmnew":"e6cd4083fcaf5b6c0d0d2320cee2f548ee415e27039d72d68462d0242438c699"},{"id":"em156_00","tag":"rey-dau-wilds-2026-12-22","oldfile":"ReyDau_All_Actions_Intact.glb","oldsha":"c94a924b70eda5aa55409704dab1cb08516f586b4a7bcc94719c11e7c9e2f6d2","newfile":"ReyDau_All_Actions_Intact_EyeClose.glb","newsha":"4ad6844dcab3f5ad92ba47f801b5d8733476cb44a659d3d993039c12e6da8980","newsize":"149869152","family":"wilds","vfmin":"ReyDau_RootMotion_Intact.vfm","vfmtag":"rey-dau-wilds-2026-12-22","vfmold":"48604f8d66d59e4efaa69bb4fca6eac69c1192444dee8b099d9ad9b279c31c58","vfmout":"ReyDau_RootMotion_Intact_EyeClose.vfm","vfmsize":"693101","vfmnew":"df8f73edc7f9fee97e42831c7f575ad9cbb80d61e615b31de22fb81a7e6f6297"}]
+    env:
+      MODEL: ${{ matrix.id }}
+      TAG: ${{ matrix.tag }}
+      OLD_FILE: ${{ matrix.oldfile }}
+      OLD_SHA: ${{ matrix.oldsha }}
+      NEW_FILE: ${{ matrix.newfile }}
+      NEW_SHA: ${{ matrix.newsha }}
+      NEW_SIZE: ${{ matrix.newsize }}
+      FAMILY: ${{ matrix.family }}
+      VFM_IN: ${{ matrix.vfmin }}
+      VFM_TAG: ${{ matrix.vfmtag }}
+      VFM_OLD: ${{ matrix.vfmold }}
+      VFM_OUT: ${{ matrix.vfmout }}
+      VFM_SIZE: ${{ matrix.vfmsize }}
+      VFM_NEW: ${{ matrix.vfmnew }}
+    steps:
+      - name: Rebuild verified model from existing release asset
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p eye_patch
+          cat > eye_patch/rise.py <<'PY_OR_JSON'
+          import sys,struct,json,re,hashlib
+          from pathlib import Path
+          src,dst,id,config=sys.argv[1:5]
+          src=Path(src);dst=Path(dst)
+          config=json.loads(Path(config).read_text())[id]
+          with src.open('rb') as f:
+           magic,version,total,jlen,jtype=struct.unpack('<4sIIII',f.read(20))
+           assert magic==b'glTF' and version==2 and total==src.stat().st_size and jtype==0x4E4F534A
+           j=json.loads(f.read(jlen));blen,btype=struct.unpack('<II',f.read(8));assert btype==0x004E4942
+           raw=bytearray(f.read(blen));assert len(raw)==blen
+          original_buffer_len=j['buffers'][0]['byteLength'];assert original_buffer_len<=len(raw)
+          del raw[original_buffer_len:]
+          # Morph only the original FakeEye overlays; their underlying original body skin/lid surface remains untouched.
+          def readpos(index):
+           a=j['accessors'][index];v=j['bufferViews'][a['bufferView']];assert a['componentType']==5126 and a['type']=='VEC3' and v['buffer']==0
+           off=v.get('byteOffset',0)+a.get('byteOffset',0)
+           stride=v.get('byteStride',12)
+           return [struct.unpack_from('<3f',raw,off+i*stride) for i in range(a['count'])]
+          def add_values(vals,typ,minmax=False):
+           assert vals
+           while len(raw)%4:raw.append(0)
+           off=len(raw)
+           if typ=='VEC3':
+            flat=[x for xyz in vals for x in xyz];d=struct.pack('<%df'%len(flat),*flat)
+           else:d=struct.pack('<%df'%len(vals),*vals)
+           raw.extend(d); vi=len(j['bufferViews']);j['bufferViews'].append({'buffer':0,'byteOffset':off,'byteLength':len(d)})
+           ai=len(j['accessors']);a={'bufferView':vi,'componentType':5126,'count':len(vals),'type':typ}
+           if minmax:
+            if typ=='VEC3':
+             a['min']=[min(v[k] for v in vals) for k in range(3)];a['max']=[max(v[k] for v in vals) for k in range(3)]
+            else:a['min']=[min(vals)];a['max']=[max(vals)]
+           j['accessors'].append(a);return ai
+          eyenames={'em058_00':'G000_01_em058_eye','em086_05':'LOD_0_Group_0_Sub_0__eye_00','em086_08':'LOD_0_Group_0_Sub_0__eye_00'}
+          nodes=[(i,n) for i,n in enumerate(j['nodes']) if n.get('name')==eyenames[id] and 'mesh' in n]
+          assert len(nodes)==1
+          nid,node=nodes[0];mesh=j['meshes'][node['mesh']]
+          assert not mesh.get('weights') and not node.get('weights') and all(not x.get('targets') for x in mesh['primitives'])
+          assert sum(1 for n in j['nodes'] if n.get('mesh')==node['mesh'])==1
+          for p in mesh['primitives']:
+           pos=readpos(p['attributes']['POSITION']);deltas=[]
+           # Decals retract beneath the head until their geometry collapses centrally. On intermediate frames the real head
+           # geometry occludes the eye surface, while the original body and its eyelid skin never move or change material.
+           for x,y,z in pos:
+            side=[v for v in pos if v[0]*x>0];assert len(side)>=3
+            cy=sum(v[1] for v in side)/len(side);cz=sum(v[2] for v in side)/len(side)
+            deltas.append((-x,cy-y,cz-z))
+           p['targets']=[{'POSITION':add_values(deltas,'VEC3',minmax=True)}]
+          mesh['weights']=[0.0];mesh.setdefault('extras',{})['targetNames']=['OriginalEyeClose']
+          node['weights']=[0.0]
+          j['buffers'][0]['byteLength']=len(raw)
+          cache={}
+          def sampler(frames,values):
+           key=tuple(frames),tuple(values)
+           if key not in cache:cache[key]=(add_values(frames,'SCALAR',True),add_values(values,'SCALAR'))
+           return cache[key]
+          countmatches={}
+          for a in j['animations']:
+           duration=max((j['accessors'][s['input']].get('max',[0.0])[0] for s in a['samplers']),default=0.0)
+           match=[num for num in config if re.search(r'(?<!\d)'+num+r'(?!\d)',a['name'])]
+           assert len(match)<=1
+           keys={0.0:0.0,duration:0.0}
+           if match:
+            num=match[0];countmatches[num]=countmatches.get(num,0)+1
+            for lo,hi in config[num]:
+             lo=max(0.0,min(duration,lo/60.0));hi=max(lo,min(duration,hi/60.0))
+             if abs(hi-duration)<1e-5:hi=duration
+             if abs(lo)<1e-5:lo=0.0
+             if hi<=0 and lo>=duration:continue
+             before=max(0.0,lo-2/60);after=min(duration,hi+2/60)
+             if before<lo:keys[before]=0.0
+             keys[lo]=1.0;keys[hi]=1.0
+             if after-hi>1e-5:keys[after]=0.0
+           keytimes=sorted(keys)
+           # Float32 rounding of the final native time can coincide with a clamped key. Coalesce to maintain strict monotonicity.
+           fkeys={}
+           for t in keytimes:fkeys[struct.unpack('<f',struct.pack('<f',t))[0]]=keys[t]
+           fs=sorted(fkeys);vals=[fkeys[t] for t in fs]
+           ia,oa=sampler(fs,vals)
+           si=len(a['samplers']);a['samplers'].append({'input':ia,'output':oa,'interpolation':'LINEAR'})
+           a['channels'].append({'sampler':si,'target':{'node':nid,'path':'weights'}})
+          assert countmatches=={k:1 for k in config},(id,countmatches,config)
+          j['buffers'][0]['byteLength']=len(raw)
+          while len(raw)%4:raw.append(0)
+          payload=json.dumps(j,separators=(',',':'),ensure_ascii=False).encode();payload+=b' '*((-len(payload))%4)
+          size=20+len(payload)+8+len(raw)
+          with dst.open('wb') as o:
+           o.write(struct.pack('<4sIIII',b'glTF',2,size,len(payload),0x4E4F534A));o.write(payload);o.write(struct.pack('<II',len(raw),0x004E4942));o.write(raw)
+          print(id,'animated close clips',len(countmatches),'open reset on',len(j['animations'])-len(countmatches),'all animations',len(j['animations']),'sha256',hashlib.sha256(dst.read_bytes()).hexdigest(),'size',size)
+          PY_OR_JSON
+          cat > eye_patch/rise.json <<'PY_OR_JSON'
+          {
+            "em086_05": {
+              "03018": [
+                [
+                  213,
+                  220
+                ]
+              ],
+              "03023": [
+                [
+                  517,
+                  602
+                ]
+              ],
+              "03027": [
+                [
+                  282,
+                  292
+                ]
+              ],
+              "03078": [
+                [
+                  525,
+                  612
+                ]
+              ],
+              "03080": [
+                [
+                  236,
+                  239
+                ]
+              ],
+              "03118": [
+                [
+                  517,
+                  602
+                ]
+              ],
+              "03125": [
+                [
+                  300,
+                  322
+                ]
+              ],
+              "04007": [
+                [
+                  288,
+                  322
+                ]
+              ],
+              "04008": [
+                [
+                  0,
+                  498
+                ]
+              ],
+              "04009": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            "em086_08": {
+              "03018": [
+                [
+                  213.0,
+                  220.0
+                ]
+              ],
+              "03023": [
+                [
+                  517.0,
+                  602.0
+                ]
+              ],
+              "03027": [
+                [
+                  282.0,
+                  292.0
+                ]
+              ],
+              "03078": [
+                [
+                  525.0,
+                  612.0
+                ]
+              ],
+              "03080": [
+                [
+                  236.0,
+                  239.0
+                ]
+              ],
+              "03118": [
+                [
+                  517.0,
+                  602.0
+                ]
+              ],
+              "03125": [
+                [
+                  300.0,
+                  322.0
+                ]
+              ],
+              "04007": [
+                [
+                  288.0,
+                  322.0
+                ]
+              ],
+              "04008": [
+                [
+                  0.0,
+                  498.0
+                ]
+              ],
+              "04009": [
+                [
+                  0.0,
+                  1.0
+                ]
+              ]
+            },
+            "em058_00": {
+              "03014": [
+                [
+                  149.0,
+                  290.0
+                ]
+              ],
+              "03015": [
+                [
+                  0.0,
+                  272.0
+                ]
+              ],
+              "03022": [
+                [
+                  121.0,
+                  249.0
+                ]
+              ],
+              "03023": [
+                [
+                  0.0,
+                  182.0
+                ]
+              ],
+              "03025": [
+                [
+                  354.0,
+                  610.0
+                ]
+              ]
+            }
+          }
+          PY_OR_JSON
+          cat > eye_patch/wilds.py <<'PY_OR_JSON'
+          """Reproducible native EyeClose reconstruction. Python 3 standard library only.
+          Usage: python patch_wilds.py MODEL INPUT.glb OUTPUT.glb profiles.json
+          The profiles are derived from original CLIP v85 _IsInRange BoolKeys, and donor
+          animations are already present in the verified original glTF. No source ZIPs needed.
+          """
+          import argparse,copy,hashlib,json,math,shutil,struct
+          from pathlib import Path
+          D={'em046_00':('em0046_06_002','em0046_06_003_Loop','em0046_06_004'),
+             'em082_00':('em0082_06_031','em0082_06_032_Loop','em0082_06_033'),
+             'em156_00':('em0156_06_002','em0156_06_003_Loop','em0156_06_004'),
+             'em160_00':('em0160_06_201','em0160_06_202_Loop','em0160_06_203'),
+             'em160_50':('em0160_06_201','em0160_06_202_Loop','em0160_06_203')}
+          LIDS={'L_EyelidU','L_EyelidL','L_Membrane','R_EyelidU','R_EyelidL','R_Membrane'}
+          def sha(path):
+           with open(path,'rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+          def read_glb(path):
+           f=open(path,'rb');magic,v,total,jlen,jtyp=struct.unpack('<4sIIII',f.read(20))
+           assert (magic,v,jtyp)==(b'glTF',2,0x4e4f534a)
+           j=json.loads(f.read(jlen));bl,bt=struct.unpack('<II',f.read(8));b=f.tell()
+           assert bt==0x004e4942 and total==b+bl==Path(path).stat().st_size
+           return f,j,b,bl
+          def acc(f,j,b,i):
+           a=j['accessors'][i];v=j['bufferViews'][a['bufferView']];n={'SCALAR':1,'VEC4':4}[a['type']]
+           assert a['componentType']==5126 and not a.get('sparse') and v.get('byteStride',4*n)==4*n
+           f.seek(b+v.get('byteOffset',0)+a.get('byteOffset',0))
+           return [x[0] if n==1 else x for x in struct.iter_unpack('<'+str(n)+'f',f.read(4*n*a['count']))]
+          def qangle(a,b):return math.degrees(2*math.acos(min(1,abs(sum(x*y for x,y in zip(a,b))))))
+          def norm(q):
+           l=math.sqrt(sum(x*x for x in q));assert l>0;return tuple(x/l for x in q)
+          def slerp(a,b,w):
+           a=norm(a);b=norm(b);d=sum(x*y for x,y in zip(a,b))
+           if d<0:b=tuple(-x for x in b);d=-d
+           if d>.9995:return norm(tuple(x+(y-x)*w for x,y in zip(a,b)))
+           t=math.acos(min(1,d));s=math.sin(t)
+           return tuple((math.sin((1-w)*t)*x+math.sin(w*t)*y)/s for x,y in zip(a,b))
+          def find(j,suffix):
+           a=[x for x in j['animations'] if x['name'].endswith(suffix)]
+           assert len(a)==1,(suffix,len(a))
+           return a[0]
+          def tracks(f,j,b,a,nodes):
+           r={}
+           for c in a['channels']:
+            n=c['target'].get('node')
+            if n not in nodes or c['target']['path']!='rotation':continue
+            s=a['samplers'][c['sampler']];assert s.get('interpolation','LINEAR')=='LINEAR'
+            ts=acc(f,j,b,s['input']);qs=acc(f,j,b,s['output']);assert len(ts)==len(qs)
+            r[n]=(ts,list(map(norm,qs)))
+           return r
+          def sample(t,ts,qs):
+           if t<=ts[0]:return qs[0]
+           if t>=ts[-1]:return qs[-1]
+           for i in range(1,len(ts)):
+            if t<=ts[i]:
+             return slerp(qs[i-1],qs[i],(t-ts[i-1])/(ts[i]-ts[i-1]))
+           raise AssertionError
+          def duration(j,a):return max(j['accessors'][s['input']]['max'][0] for s in a['samplers'])
+          def add_accessor(j,extra,bl,data,typ,n,extrema=False):
+           offset=bl+len(extra);assert offset%4==0
+           flat=[v for x in data for v in x] if n>1 else data
+           d=struct.pack('<'+'f'*len(flat),*flat);extra.extend(d)
+           vi=len(j['bufferViews']);j['bufferViews'].append(dict(buffer=0,byteOffset=offset,byteLength=len(d)))
+           ai=len(j['accessors']);a=dict(bufferView=vi,componentType=5126,count=len(data),type=typ)
+           if extrema:
+            vals=struct.unpack('<'+'f'*len(flat),d);a.update(min=[min(vals)],max=[max(vals)])
+           j['accessors'].append(a);return ai
+          def prepare_ranges(e,actual):
+           # source clip event duration can exceed the encoded motion clip. Keep original time.
+           ra=[(max(0,x/60),min(actual,y/60)) for x,y in e['ranges'] if x/60<actual+1e-6 and y>0]
+           ra=[(a,b) for a,b in ra if b-a>1e-6]
+           merged=[]
+           for a,b in ra:
+            if merged and a-merged[-1][1]<=1/60+1e-6:merged[-1]=(merged[-1][0],b)
+            else:merged.append((a,b))
+           return merged
+          def main(model,src,dst,profile):
+           cfg=profile[model];assert sha(src)==cfg['oldSha'],src
+           f,j,b,bl=read_glb(src);extra=bytearray();nodes={i:n['name'] for i,n in enumerate(j['nodes']) if n.get('name') in LIDS}
+           joints={i for s in j['skins'] for i in s['joints']}
+           assert len(nodes)==(4 if model.startswith('em160') else 6) and set(nodes)<=joints
+           c,hold,o=[find(j,a) for a in D[model]]
+           close=tracks(f,j,b,c,nodes);closed=tracks(f,j,b,hold,nodes);op=tracks(f,j,b,o,nodes)
+           assert set(close)==set(closed)==set(op)==set(nodes)
+           dd,od=duration(j,c),duration(j,o)
+           qclosed={n:v[1][0] for n,v in closed.items()}
+           print(model,'authored close/hold/open',c['name'],hold['name'],o['name'],'closed angles',{nodes[n]:round(qangle(j['nodes'][n].get('rotation',[0,0,0,1]),qclosed[n]),2) for n in nodes},flush=True)
+           results=[]
+           for e in cfg['events']:
+            a=find(j,e['clip']);actual=duration(j,a);ranges=prepare_ranges(e,actual);assert ranges,(model,e)
+            orig=tracks(f,j,b,a,nodes)
+            # verify old tracks for target eyelid/membrane are absent or effectively static rest;
+            # no preexisting expressive facial motion is discarded.
+            for n,(ts,qs) in orig.items():
+             rest=j['nodes'][n].get('rotation',[0,0,0,1])
+             assert max(qangle(rest,q) for q in qs)<.2,(model,a['name'],nodes[n])
+            before=len(a['channels']);old_nonlid=[copy.deepcopy(x) for x in a['channels'] if not (x['target'].get('node') in nodes and x['target']['path']=='rotation')]
+            a['channels'][:]=old_nonlid
+            for n in sorted(nodes):
+             rest=norm(j['nodes'][n].get('rotation',[0,0,0,1]))
+             baseline=lambda t:sample(t,*orig[n]) if n in orig else rest
+             kt={0.0:baseline(0),actual:baseline(actual)}
+             if n in orig:
+              kt.update((t,q) for t,q in zip(*orig[n]))
+             for idx,(s,end) in enumerate(ranges):
+              # Start and end faithfully from the event table. Use the complete authentic
+              # closing curve, time-compressed into a short event when needed. Keep a
+              # sustained hold after closure and use the actual opening curve after end.
+              holdstart=s if s<1e-6 else s+min(dd,(end-s)*.55)
+              next_start=ranges[idx+1][0] if idx+1<len(ranges) else actual
+              reopen_end=min(actual,next_start,end+od)
+              for t in list(kt):
+               if s<=t<=reopen_end:del kt[t]
+              if s>1e-6:
+               ts,qs=close[n]
+               for i,(t,q) in enumerate(zip(ts,qs)):
+                tt=s+(holdstart-s)*(t-ts[0])/(ts[-1]-ts[0])
+                kt[tt]=baseline(s) if i==0 else qclosed[n] if i==len(ts)-1 else q
+              else:kt[0.0]=qclosed[n]
+              kt[holdstart]=qclosed[n];kt[end]=qclosed[n]
+              if reopen_end>end+1e-6:
+               ts,qs=op[n]
+               for i,(t,q) in enumerate(zip(ts,qs)):
+                tt=end+(reopen_end-end)*(t-ts[0])/(ts[-1]-ts[0])
+                kt[tt]=qclosed[n] if i==0 else baseline(reopen_end) if i==len(ts)-1 else q
+             # Sort and collapse only float32-identical times. GLB accessor requires strictly increasing input.
+             times=[];values=[]
+             for t,q in sorted(kt.items()):
+              t=struct.unpack('<f',struct.pack('<f',t))[0]
+              if times and t==times[-1]:values[-1]=q;continue
+              times.append(t);values.append(q)
+             assert times[0]==0 and abs(times[-1]-actual)<1e-6 and all(x<y for x,y in zip(times,times[1:]))
+             for i in range(1,len(values)):
+              if sum(x*y for x,y in zip(values[i-1],values[i]))<0:values[i]=tuple(-x for x in values[i])
+             ia=add_accessor(j,extra,bl,times,'SCALAR',1,True);oa=add_accessor(j,extra,bl,values,'VEC4',4)
+             si=len(a['samplers']);a['samplers'].append(dict(input=ia,output=oa,interpolation='LINEAR'))
+             a['channels'].append(dict(sampler=si,target=dict(node=n,path='rotation')))
+            assert a['channels'][:len(old_nonlid)]==old_nonlid
+            results.append(dict(clip=a['name'],sourceFrames=e['duration'],actualFrames=round(actual*60),rangesFrames=[[round(x*60,5),round(y*60,5)] for x,y in ranges],nativeChannels=len(nodes),oldChannels=before,newChannels=len(a['channels'])))
+           j['buffers'][0]['byteLength']=bl+len(extra);js=json.dumps(j,separators=(',',':'),ensure_ascii=True).encode();js+=b' '*((-len(js))%4)
+           total=20+len(js)+8+bl+len(extra);Path(dst).parent.mkdir(parents=True,exist_ok=True)
+           with open(dst,'wb') as out:
+            out.write(struct.pack('<4sIIII',b'glTF',2,total,len(js),0x4e4f534a));out.write(js);out.write(struct.pack('<II',bl+len(extra),0x004e4942))
+            f.seek(b);remaining=bl
+            while remaining:
+             chunk=f.read(min(8<<20,remaining));assert chunk;out.write(chunk);remaining-=len(chunk)
+            out.write(extra)
+           f.close()
+           result=dict(model=model,oldSha=cfg['oldSha'],newSha=sha(dst),size=Path(dst).stat().st_size,animations=len(j['animations']),clips=results,rootMotion=cfg.get('rootMotion'))
+           print(json.dumps(result,ensure_ascii=False),flush=True)
+           if result['rootMotion']:
+            # VFM motion samples are unchanged; the compatibility baseSha in catalog
+            # must instead name the new GLB. Header is checked separately by validation.
+            result['rootMotion']['baseSha']=result['newSha']
+           return result
+          if __name__=='__main__':
+           arg=argparse.ArgumentParser();arg.add_argument('model');arg.add_argument('input');arg.add_argument('output');arg.add_argument('profiles');arg.add_argument('--report');a=arg.parse_args()
+           r=main(a.model,a.input,a.output,json.load(open(a.profiles)))
+           if a.report:Path(a.report).write_text(json.dumps(r,ensure_ascii=False,indent=2))
+          PY_OR_JSON
+          cat > eye_patch/wilds.json <<'PY_OR_JSON'
+          {
+            "em046_00": {
+              "oldSha": "e6ed73f1945fdb981114ca751bd87417342ec49caa16aa29bd2ebcb42816b178",
+              "oldSize": 129566180,
+              "releaseTag": "lagiacrus-wilds-2026-12-23",
+              "file": "Lagiacrus_All_Actions.glb",
+              "rootMotion": {
+                "releaseTag": "lagiacrus-wilds-2026-12-23",
+                "file": "Lagiacrus_RootMotion.vfm",
+                "size": 791691,
+                "sha": "c9e5c8db3bf5de4c7dc217d70d464841228659764ee74a024569ab682174e7ca",
+                "baseSha": "e6ed73f1945fdb981114ca751bd87417342ec49caa16aa29bd2ebcb42816b178"
+              },
+              "events": [
+                {
+                  "clip": "em0046_03_031",
+                  "duration": 314.0,
+                  "ranges": [
+                    [
+                      225.0,
+                      314.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0046_03_032_Loop",
+                  "duration": 272.0,
+                  "ranges": [
+                    [
+                      0.0,
+                      272.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0046_03_038",
+                  "duration": 420.0,
+                  "ranges": [
+                    [
+                      257.0,
+                      420.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0046_03_042",
+                  "duration": 313.0,
+                  "ranges": [
+                    [
+                      236.0,
+                      313.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0046_03_054",
+                  "duration": 308.0,
+                  "ranges": [
+                    [
+                      234.0,
+                      308.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0046_03_055",
+                  "duration": 226.0,
+                  "ranges": [
+                    [
+                      181.0,
+                      226.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0046_03_056_Loop",
+                  "duration": 173.0,
+                  "ranges": [
+                    [
+                      0.0,
+                      173.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0046_04_014",
+                  "duration": 400.0,
+                  "ranges": [
+                    [
+                      313.0,
+                      400.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0046_04_015_Loop",
+                  "duration": 272.0,
+                  "ranges": [
+                    [
+                      0.0,
+                      272.0
+                    ]
+                  ]
+                }
+              ]
+            },
+            "em082_00": {
+              "oldSha": "c947bcc2cb9382891d444f04958fce2cbf31e57232a5b802fd7f990d634823e1",
+              "oldSize": 174092416,
+              "releaseTag": "mizutsune-wilds-v1",
+              "file": "Mizutsune_All_Actions_FurRootV2.glb",
+              "rootMotion": null,
+              "events": [
+                {
+                  "clip": "em0082_03_018",
+                  "duration": 237.0,
+                  "ranges": [
+                    [
+                      193.0,
+                      237.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0082_03_023",
+                  "duration": 430.0,
+                  "ranges": [
+                    [
+                      361.0,
+                      430.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0082_03_025",
+                  "duration": 254.0,
+                  "ranges": [
+                    [
+                      179.0,
+                      254.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0082_03_026_Loop",
+                  "duration": 273.0,
+                  "ranges": [
+                    [
+                      0.0,
+                      273.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0082_03_043",
+                  "duration": 226.0,
+                  "ranges": [
+                    [
+                      145.0,
+                      226.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0082_03_044",
+                  "duration": 254.0,
+                  "ranges": [
+                    [
+                      145.0,
+                      254.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0082_03_045_Loop",
+                  "duration": 272.0,
+                  "ranges": [
+                    [
+                      0.0,
+                      272.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0082_03_078",
+                  "duration": 150.0,
+                  "ranges": [
+                    [
+                      99.0,
+                      150.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0082_03_080",
+                  "duration": 289.0,
+                  "ranges": [
+                    [
+                      234.0,
+                      289.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0082_04_007",
+                  "duration": 396.0,
+                  "ranges": [
+                    [
+                      359.0,
+                      396.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0082_04_008_Loop",
+                  "duration": 272.0,
+                  "ranges": [
+                    [
+                      0.0,
+                      272.0
+                    ]
+                  ]
+                }
+              ]
+            },
+            "em156_00": {
+              "oldSha": "c94a924b70eda5aa55409704dab1cb08516f586b4a7bcc94719c11e7c9e2f6d2",
+              "oldSize": 149850948,
+              "releaseTag": "rey-dau-wilds-2026-12-22",
+              "file": "ReyDau_All_Actions_Intact.glb",
+              "rootMotion": {
+                "releaseTag": "rey-dau-wilds-2026-12-22",
+                "file": "ReyDau_RootMotion_Intact.vfm",
+                "size": 693101,
+                "sha": "48604f8d66d59e4efaa69bb4fca6eac69c1192444dee8b099d9ad9b279c31c58",
+                "baseSha": "c94a924b70eda5aa55409704dab1cb08516f586b4a7bcc94719c11e7c9e2f6d2"
+              },
+              "events": [
+                {
+                  "clip": "em0156_04_040",
+                  "duration": 259.0,
+                  "ranges": [
+                    [
+                      238.0,
+                      259.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0156_04_041_Loop",
+                  "duration": 240.0,
+                  "ranges": [
+                    [
+                      0.0,
+                      240.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0156_03_027",
+                  "duration": 300.0,
+                  "ranges": [
+                    [
+                      279.0,
+                      300.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0156_03_056",
+                  "duration": 307.0,
+                  "ranges": [
+                    [
+                      215.0,
+                      307.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0156_03_057_Loop",
+                  "duration": 232.0,
+                  "ranges": [
+                    [
+                      0.0,
+                      232.0
+                    ]
+                  ]
+                }
+              ]
+            },
+            "em160_00": {
+              "oldSha": "1363cf09f5f5ca75bebe00ec561ee6d78901cf025ec7926e3111c9207c64dcfd",
+              "oldSize": 379070176,
+              "releaseTag": "arkveld-wilds-2026-12-22",
+              "file": "Arkveld_All_Actions_HairMaterial.glb",
+              "rootMotion": {
+                "releaseTag": "arkveld-wilds-2026-12-22",
+                "file": "Arkveld_RootMotion_HairMaterial.vfm",
+                "size": 983725,
+                "sha": "2e73aae816f88127da602c6bdfd4e7258bffea53e1b5347160a6180326b48151",
+                "baseSha": "1363cf09f5f5ca75bebe00ec561ee6d78901cf025ec7926e3111c9207c64dcfd"
+              },
+              "events": [
+                {
+                  "clip": "em0160_06_038",
+                  "duration": 300.0,
+                  "ranges": [
+                    [
+                      253.0,
+                      300.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0160_04_033",
+                  "duration": 456.0,
+                  "ranges": [
+                    [
+                      290.0,
+                      300.0
+                    ],
+                    [
+                      443.0,
+                      456.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0160_04_034_Loop",
+                  "duration": 242.0,
+                  "ranges": [
+                    [
+                      0.0,
+                      242.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0160_03_027",
+                  "duration": 554.0,
+                  "ranges": [
+                    [
+                      552.0,
+                      554.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0160_03_032",
+                  "duration": 300.0,
+                  "ranges": [
+                    [
+                      280.0,
+                      300.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0160_03_037",
+                  "duration": 456.0,
+                  "ranges": [
+                    [
+                      342.0,
+                      442.0
+                    ],
+                    [
+                      443.0,
+                      456.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0160_03_040",
+                  "duration": 180.0,
+                  "ranges": [
+                    [
+                      160.0,
+                      180.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0160_03_041",
+                  "duration": 131.0,
+                  "ranges": [
+                    [
+                      120.0,
+                      131.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0160_03_042_Loop",
+                  "duration": 456.0,
+                  "ranges": [
+                    [
+                      0.0,
+                      456.0
+                    ]
+                  ]
+                }
+              ]
+            },
+            "em160_50": {
+              "oldSha": "0a79ee0e5c405f2572f8aed60573c64257d6842b9b0d97b6e5742b253617a786",
+              "oldSize": 379347768,
+              "releaseTag": "arkveld-wilds-2026-12-22",
+              "file": "GuardianArkveld_All_Actions_HairMaterial.glb",
+              "rootMotion": {
+                "releaseTag": "arkveld-wilds-2026-12-22",
+                "file": "GuardianArkveld_RootMotion_HairMaterial.vfm",
+                "size": 985579,
+                "sha": "6eb58b6abdc3cce5c1c00f8d2648196e345dc1470154aec1189a6a0c91f18e77",
+                "baseSha": "0a79ee0e5c405f2572f8aed60573c64257d6842b9b0d97b6e5742b253617a786"
+              },
+              "events": [
+                {
+                  "clip": "em0160_04_033",
+                  "duration": 456.0,
+                  "ranges": [
+                    [
+                      290.0,
+                      300.0
+                    ],
+                    [
+                      443.0,
+                      456.0
+                    ]
+                  ]
+                },
+                {
+                  "clip": "em0160_04_034_Loop",
+                  "duration": 242.0,
+                  "ranges": [
+                    [
+                      0.0,
+                      242.0
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+          PY_OR_JSON
+          cat > eye_patch/vfm.py <<'PY_OR_JSON'
+          """Rebind root-motion VFM1 sidecar to patched GLB, preserving all samples."""
+          import json,hashlib,sys
+          from pathlib import Path
+          m,src,dst,profile,report=sys.argv[1:]
+          p=json.load(open(profile))[m];r=json.load(open(report));mdata=p['rootMotion']
+          assert mdata and r['model']==m
+          d=Path(src).read_bytes();assert hashlib.sha256(d).hexdigest()==mdata['sha']
+          assert d[:6]==b'VFM1\x00\x40' and d[6:70]==p['oldSha'].encode()
+          n=d[:6]+r['newSha'].encode()+d[70:]
+          assert len(n)==len(d) and n[70:]==d[70:]
+          Path(dst).write_bytes(n)
+          r['rootMotion']={**mdata,'baseSha':r['newSha'],'size':len(n),'sha':hashlib.sha256(n).hexdigest()}
+          Path(report).write_text(json.dumps(r,ensure_ascii=False,indent=2))
+          print(m,r['rootMotion'])
+          PY_OR_JSON
+          curl -fLsS --retry 3 --retry-delay 2 "https://github.com/WhiteFatalisx/Model/releases/download/$TAG/$OLD_FILE" -o eye_patch/original.glb
+          echo "$OLD_SHA  eye_patch/original.glb" | sha256sum -c -
+          if [ "$FAMILY" = "rise" ]; then
+            python3 eye_patch/rise.py eye_patch/original.glb "eye_patch/$NEW_FILE" "$MODEL" eye_patch/rise.json
+          else
+            python3 eye_patch/wilds.py "$MODEL" eye_patch/original.glb "eye_patch/$NEW_FILE" eye_patch/wilds.json --report eye_patch/report.json
+          fi
+          echo "$NEW_SHA  eye_patch/$NEW_FILE" | sha256sum -c -
+          test "$(wc -c < "eye_patch/$NEW_FILE" | tr -d ' ')" = "$NEW_SIZE"
+          if [ -n "$VFM_IN" ]; then
+            curl -fLsS --retry 3 "https://github.com/WhiteFatalisx/Model/releases/download/$VFM_TAG/$VFM_IN" -o eye_patch/original.vfm
+            echo "$VFM_OLD  eye_patch/original.vfm" | sha256sum -c -
+            python3 eye_patch/vfm.py "$MODEL" eye_patch/original.vfm "eye_patch/$VFM_OUT" eye_patch/wilds.json eye_patch/report.json
+            echo "$VFM_NEW  eye_patch/$VFM_OUT" | sha256sum -c -
+            test "$(wc -c < "eye_patch/$VFM_OUT" | tr -d ' ')" = "$VFM_SIZE"
+          fi
+      - name: Upload only the checked replacement files
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release upload "$TAG" "eye_patch/$NEW_FILE" --repo WhiteFatalisx/Model
+          if [ -n "$VFM_IN" ]; then
+            gh release upload "$VFM_TAG" "eye_patch/$VFM_OUT" --repo WhiteFatalisx/Model
+          fi
