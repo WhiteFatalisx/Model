@@ -138,9 +138,28 @@ def validate_emission_inheritance(modes):
         require(rm is not None and dm is not None and bool(rm[0]&dm[0]) and donor["meshPriority"]<receiver["meshPriority"],"emission inheritance requires overlapping ordered replacement maps")
         require(not receiver.get("exclusiveGroup") or receiver.get("exclusiveGroup")!=donor.get("exclusiveGroup"),"emission donor and receiver must be simultaneously selectable")
 
+def validate_preview_layers(r, bones=None, animations=None):
+    layers=r.get("previewLayers",[])
+    require(isinstance(layers,list) and len(layers)<=32,"invalid previewLayers")
+    seen=set(); bases=set()
+    def names(values,required=False):
+        require(isinstance(values,list) and (not required or values) and len(values)<=128 and all(isinstance(x,str) and 1<=len(x)<=120 for x in values) and len(set(values))==len(values),"invalid preview names")
+        return set(values)
+    for layer in layers:
+        require(isinstance(layer,dict),"invalid preview layer")
+        base=layer.get("baseAnimation")
+        require(isinstance(base,str) and 1<=len(base)<=120,"invalid preview base")
+        clips=names(layer.get("clips",[]),True);replace=names(layer.get("replaceNodes",[]));add=names(layer.get("additiveRotationNodes",[]))
+        require((replace or add) and not replace&add and not seen&clips,"invalid preview mask")
+        seen.update(clips);bases.add(base)
+        if bones is not None:require((replace|add)<=set(bones),"unknown preview bones")
+        if animations is not None:require((clips|{base})<=set(animations),"unknown preview animations")
+    require(not seen&bases,"preview base must be full-body")
+
 def validate_forms(models, full_catalog=False):
     by_id={}
     for r in models:
+        validate_preview_layers(r)
         validate_emission_inheritance(r.get("mods",[]))
         for mode in r.get("mods",[]):
             if "emissiveTint" in mode:
@@ -171,6 +190,7 @@ def row(root,r):
     hidden=set(r.get("hiddenNodes",[]));require(hidden<=names.keys(),"unknown hidden node")
     anchor=r.get("cameraAnchor","");require(not anchor or anchor in j,"unknown camera anchor")
     default=r.get("defaultAnimation","");require(not default or default in clips,"unknown default animation")
+    validate_preview_layers(r,j,clips)
     modes=set()
     for mode in r.get("mods",[]):
         key=mode["id"];require(re.fullmatch(r"[a-z0-9][a-z0-9_-]{0,31}",key) and key not in modes,"mode id");modes.add(key)
@@ -200,3 +220,4 @@ if __name__=="__main__":
     else:
         require(a.assets is not None,"assets directory required without --catalog-only")
         for r in models:row(Path(a.assets),r)
+
