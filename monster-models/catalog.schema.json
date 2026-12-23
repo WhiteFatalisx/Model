@@ -298,6 +298,17 @@
                 "surfaceStateFrom": {
                   "type": "string",
                   "pattern": "^[a-z0-9][a-z0-9_-]{0,31}$"
+                },
+                "emissiveTint": {
+                  "type": "array",
+                  "minItems": 3,
+                  "maxItems": 3,
+                  "items": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "description": "Optional sRGB hue remap of existing emissive texture, retaining its intensity mask. Mesh only; incompatible with disableEmissive and inheritance."
                 }
               },
               "allOf": [
