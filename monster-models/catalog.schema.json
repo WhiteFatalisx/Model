@@ -282,6 +282,22 @@
                 "inheritSharedAtlas": {
                   "type": "boolean",
                   "description": "Opt-in ordinary opaque shared-UV-atlas emission inheritance; requires inheritEmissiveFrom."
+                },
+                "inheritSurfaceNodes": {
+                  "type": "array",
+                  "uniqueItems": true,
+                  "maxItems": 128,
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 120
+                  },
+                  "minItems": 1,
+                  "description": "Explicit compatible ordinary renderable names that use base or selected state material."
+                },
+                "surfaceStateFrom": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9][a-z0-9_-]{0,31}$"
                 }
               },
               "allOf": [
@@ -386,6 +402,44 @@
                     },
                     "required": [
                       "inheritEmissiveFrom"
+                    ]
+                  }
+                },
+                {
+                  "if": {
+                    "required": [
+                      "inheritSurfaceNodes"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "kind": {
+                        "const": "mesh"
+                      },
+                      "inheritSharedAtlas": {
+                        "const": false
+                      }
+                    },
+                    "required": [
+                      "meshPriority",
+                      "meshReplacements"
+                    ],
+                    "not": {
+                      "required": [
+                        "inheritEmissiveFrom"
+                      ]
+                    }
+                  }
+                },
+                {
+                  "if": {
+                    "required": [
+                      "surfaceStateFrom"
+                    ]
+                  },
+                  "then": {
+                    "required": [
+                      "inheritSurfaceNodes"
                     ]
                   }
                 }
