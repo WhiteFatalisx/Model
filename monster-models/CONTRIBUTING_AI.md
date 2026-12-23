@@ -93,6 +93,8 @@
 
 最低客户端版本：26.12.23.2。旧客户端不会应用继承字段。
 
+可选 `inheritSharedAtlas: true`（最低版本 26.12.23.3）：当普通不透明网格重新蒙皮或轻度修改几何但沿用同一基础色 PNG 与 UV 图集时，允许按同一基础替换节点继承发光。双方须使用 UV0、至少 64 个不同 UV 坐标，且双向至少三分之一 UV 坐标重合。不同图集、非标准不透明表面、已有发光纹理以及不满足匹配条件的独立附件不参与。未配置时仍执行原有严格几何比对。发光强度随原版材质完整继承，其他材质参数保持接收者原值。
+
 ## 4. 目录字段
 
 文件：[`monster-models/catalog.json`](./catalog.json)，顶层必须为 `{"schema":1,"models":[...]}`。传给维护者的 `entry.json` 可以只含一个模型对象。
@@ -123,7 +125,7 @@
 
 每种完整形态使用自己的稳定 ID、GLB、图标、真实动作名称、默认动作及 `mods`，不继承主模型骨架或局部网格配置；原版与亚种允许不同骨骼和动作数量。各形态按 SHA 独立下载、校验和更新，切换先释放旧模型再载入新模型。若同一族有多个变种，均直接指向主模型（如 `em001_01`、`em001_02` 的 `variantOf` 均为 `em001_00`）。提交独立资产时执行原有 GLB 校验；合并目录时额外执行 `python validate_submission.py catalog.json --catalog-only`，拒绝缺父项、跨 EM、重复 ID、多级关系或重复的整模型文件名。
 
-MOD 对象：`id`（唯一，`[a-z0-9][a-z0-9_-]{0,31}`）、`title`（功能显示名，≤48 字符）、`kind`（mesh）、`baseSha`（基础 GLB 的 SHA-256）、`releaseTag/file/size/sha`（附件实际数据）、`jointCount`（1–256）、`showNodes`（1–128 项）、`hideNodes`（0–128 项）、`refraction`（默认 false）、`defaultEnabled`（默认 false）、`exclusiveGroup`（可选，同 ID 格式）、`meshPriority` 和 `meshReplacements`（可选，成对出现，见 3.4）、`disableEmissive`（可选，见 3.5）、`inheritEmissiveFrom`（可选，见 3.6）。节点名大小写敏感；每个 MOD 节点名 ≤120 字符。
+MOD 对象：`id`（唯一，`[a-z0-9][a-z0-9_-]{0,31}`）、`title`（功能显示名，≤48 字符）、`kind`（mesh）、`baseSha`（基础 GLB 的 SHA-256）、`releaseTag/file/size/sha`（附件实际数据）、`jointCount`（1–256）、`showNodes`（1–128 项）、`hideNodes`（0–128 项）、`refraction`（默认 false）、`defaultEnabled`（默认 false）、`exclusiveGroup`（可选，同 ID 格式）、`meshPriority` 和 `meshReplacements`（可选，成对出现，见 3.4）、`disableEmissive`（可选，见 3.5）、`inheritEmissiveFrom`、`inheritSharedAtlas`（可选，见 3.6）。节点名大小写敏感；每个 MOD 节点名 ≤120 字符。
 
 ### 条目模板
 
