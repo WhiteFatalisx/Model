@@ -3,6 +3,7 @@
   "models": [
     {
       "id": "em001_00",
+      "gazeLookUpDegrees": 17,
       "em": "em001",
       "title": "雌火龙",
       "nameEn": "Rathian",
@@ -194,6 +195,7 @@
     },
     {
       "id": "em001_01",
+      "gazeLookUpDegrees": 17,
       "em": "em001",
       "title": "樱火龙",
       "nameEn": "Pink Rathian",
@@ -578,6 +580,7 @@
     },
     {
       "id": "em002_00",
+      "gazeLookUpDegrees": 17,
       "em": "em002",
       "title": "火龙",
       "nameEn": "Rathalos",
@@ -1153,6 +1156,7 @@
     },
     {
       "id": "em013_00",
+      "gazeLookUpDegrees": 18,
       "em": "em013",
       "title": "黑龙",
       "nameEn": "Fatalis",
@@ -1521,6 +1525,7 @@
     },
     {
       "id": "em046_00",
+      "gazeLookUpDegrees": 13,
       "em": "em046",
       "title": "海龙",
       "nameEn": "Lagiacrus",
@@ -2434,6 +2439,7 @@
     },
     {
       "id": "em057_00",
+      "gazeLookUpDegrees": 20,
       "em": "em057",
       "title": "雷狼龙",
       "nameEn": "Zinogre",
@@ -2681,6 +2687,7 @@
     },
     {
       "id": "em057_01",
+      "gazeLookUpDegrees": 20,
       "em": "em057",
       "title": "狱狼龙",
       "nameEn": "Stygian Zinogre",
@@ -3107,6 +3114,7 @@
     },
     {
       "id": "em082_00",
+      "gazeLookUpDegrees": 20,
       "em": "em082",
       "title": "泡狐龙",
       "nameEn": "Mizutsune",
@@ -3375,6 +3383,7 @@
     },
     {
       "id": "em086_05",
+      "gazeLookUpDegrees": 20,
       "em": "em086",
       "title": "神秘红光天彗龙",
       "detail": "烧彗彗",
@@ -3563,6 +3572,7 @@
     },
     {
       "id": "em086_08",
+      "gazeLookUpDegrees": 20,
       "em": "em086",
       "title": "怪异克服天彗龙",
       "nameEn": "Risen Crimson Glow Valstrax",
@@ -5662,6 +5672,7 @@
     },
     {
       "id": "em124_00",
+      "gazeLookUpDegrees": 20,
       "em": "em124",
       "title": "冰呪龙",
       "nameEn": "Velkhana",
@@ -6180,6 +6191,7 @@
     },
     {
       "id": "em132_05",
+      "gazeLookUpDegrees": 20,
       "em": "em132",
       "title": "原初爵银龙",
       "nameEn": "Primordial Malzeno",
@@ -6388,6 +6400,7 @@
     },
     {
       "id": "em156_00",
+      "gazeLookUpDegrees": 13,
       "em": "em156",
       "title": "煌雷龙",
       "nameEn": "Rey Dau",
@@ -6629,6 +6642,7 @@
     },
     {
       "id": "em160_00",
+      "gazeLookUpDegrees": 20,
       "em": "em160",
       "title": "锁刃龙",
       "nameEn": "Arkveld",
@@ -6870,6 +6884,7 @@
     },
     {
       "id": "em160_50",
+      "gazeLookUpDegrees": 20,
       "em": "em160",
       "title": "护锁刃龙",
       "nameEn": "Guardian Arkveld",

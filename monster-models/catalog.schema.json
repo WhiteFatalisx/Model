@@ -24,6 +24,9 @@
           "size",
           "sha"
         ],
+        "dependentRequired": {
+          "gazeLookUpDegrees": ["gazeHead"]
+        },
         "properties": {
           "id": {
             "type": "string",
@@ -899,6 +902,11 @@
                 ]
               }
             }
+          },
+          "gazeLookUpDegrees": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 30
           },
           "gazeNeckChain": {
             "type": "array",

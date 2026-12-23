@@ -182,6 +182,9 @@ def validate_preview_layers(r, bones=None, animations=None):
     require(not seen&bases,"preview base must be full-body")
 
 def validate_gaze(r,bones=None):
+    if "gazeLookUpDegrees" in r:
+        n=r["gazeLookUpDegrees"]
+        require(type(n) is int and 0<=n<=30 and isinstance(r.get("gazeHead"),dict),"gaze lift requires head profile and integer degrees 0..30")
     # New clients prefer gazeNeckChain, old clients use gazeNeck. Validate
     # both independently so a shared joint name across versions is permitted
     # without admitting duplicates, eye/head aliases or malformed profiles.
