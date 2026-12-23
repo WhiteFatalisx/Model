@@ -298,6 +298,71 @@
       "hiddenNodes": []
     },
     {
+      "id": "em046_00",
+      "em": "em046",
+      "title": "海龙",
+      "nameEn": "Lagiacrus",
+      "nameJa": "ラギアクルス",
+      "game": "怪物猎人：荒野",
+      "games": [
+        "怪物猎人：荒野"
+      ],
+      "species": "海龙种",
+      "detail": "完整模型 · 452 个原版动作",
+      "releaseTag": "lagiacrus-wilds-2026-12-23",
+      "file": "Lagiacrus_All_Actions.glb",
+      "size": 129566180,
+      "sha": "e6ed73f1945fdb981114ca751bd87417342ec49caa16aa29bd2ebcb42816b178",
+      "iconFile": "Lagiacrus_Icon.png",
+      "iconSize": 107000,
+      "iconSha": "f905209b8748306cc796b128c7f1f0d0e1f0f582eeec930e7b48d7fa30f8ac59",
+      "cameraAnchor": "Hip",
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "keyLux": 55000,
+      "fillLux": 24000,
+      "ambientLux": 38000,
+      "loopDefault": true,
+      "displacementDefault": true,
+      "cameraFollowDefault": false,
+      "mods": [],
+      "hiddenNodes": [],
+      "defaultAnimation": "em0046_00_001_Loop",
+      "rootMotion": {
+        "releaseTag": "lagiacrus-wilds-2026-12-23",
+        "file": "Lagiacrus_RootMotion.vfm",
+        "size": 791691,
+        "sha": "c9e5c8db3bf5de4c7dc217d70d464841228659764ee74a024569ab682174e7ca",
+        "baseSha": "e6ed73f1945fdb981114ca751bd87417342ec49caa16aa29bd2ebcb42816b178"
+      },
+      "previewLayers": [
+        {
+          "baseAnimation": "em0046_00_001_Loop",
+          "clips": [
+            "em0046_06_001",
+            "em0046_06_002",
+            "em0046_06_003_Loop",
+            "em0046_06_004",
+            "em0046_06_005_Loop",
+            "em0046_06_006",
+            "em0046_06_007_Loop",
+            "em0046_06_008"
+          ],
+          "replaceNodes": [
+            "R_EyelidL",
+            "R_EyelidU",
+            "R_Membrane",
+            "L_EyelidL",
+            "L_EyelidU",
+            "L_Membrane"
+          ]
+        }
+      ]
+    },
+    {
       "id": "em050_00",
       "em": "em050",
       "title": "煌黑龙",
