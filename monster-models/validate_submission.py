@@ -15,7 +15,7 @@ def asset(root, obj, file_key="file", size_key="size", sha_key="sha", max_bytes=
     with p.open("rb") as f: require(hashlib.file_digest(f,"sha256").hexdigest()==sha,f"SHA mismatch {name}")
     return p
 
-def glb(path, allow_palettes=False, overlay=False):
+def glb(path, allow_palettes=False, overlay=False, camera_targets=()):
     with path.open("rb") as f, mmap.mmap(f.fileno(),0,access=mmap.ACCESS_READ) as b:
         magic,version,total,n,t=struct.unpack_from("<IIIII",b)
         require((magic,version,total,t)==(0x46546c67,2,len(b),0x4e4f534a),"GLB header")
@@ -25,6 +25,18 @@ def glb(path, allow_palettes=False, overlay=False):
         require(len(j["buffers"])==1 and not j["buffers"][0].get("uri"),"embedded buffer")
         require(all("uri" not in i for i in j.get("images",[])),"external images")
         skins=j["skins"];nodes=j["nodes"]
+        camera_desc={}
+        for name in camera_targets:
+            found=[i for i,node in enumerate(nodes) if node.get("name")==name]
+            require(len(found)==1,"camera follow node must be a unique transform: "+name)
+            q=found[:];desc=set()
+            while q:
+                i=q.pop()
+                if i in desc:continue
+                require(0<=i<len(nodes),"camera follow child outside source asset")
+                desc.add(i);q.extend(nodes[i].get("children",[]))
+            camera_desc[name]=desc
+        camera_weighted=set()
         require(n<=(8 if overlay else 64 if len(skins)==1 else 192)*1024*1024,"JSON chunk limit for single-skin assets")
         require(1<=len(skins)<=64 and (len(skins)==1 or allow_palettes),"one skin required for replacement models; base-only assets may use up to 64 palettes")
         joints=[];mats=[];joint_binds={};palette_sizes=[]
@@ -59,6 +71,19 @@ def glb(path, allow_palettes=False, overlay=False):
                 off=start+v.get("byteOffset",0)+a.get("byteOffset",0)
                 require(off>=start and off+max(0,a["count"]-1)*step+4*size<=len(b),"joint index bounds")
                 require(all(max(struct.unpack_from(fmt,b,off+k*step))<palette_sizes[skin] for k in range(a["count"])),"joint index outside assigned palette")
+                if camera_desc and not all(x&camera_weighted for x in camera_desc.values()):
+                    w=j["accessors"][attrs["WEIGHTS_0"]];wv=j["bufferViews"][w["bufferView"]]
+                    code={5121:"B",5123:"H",5126:"f"}.get(w["componentType"])
+                    require(code and w["type"]=="VEC4" and w["count"]==a["count"],"camera weight accessor")
+                    wf="<4"+code;wsize=struct.calcsize(wf);ws=wv.get("byteStride",wsize)
+                    wo=start+wv.get("byteOffset",0)+w.get("byteOffset",0)
+                    require(wo>=start and wo+max(0,w["count"]-1)*ws+wsize<=len(b),"camera weight bounds")
+                    palette=skins[skin]["joints"]
+                    for k in range(a["count"]):
+                        ji=struct.unpack_from(fmt,b,off+k*step);ww=struct.unpack_from(wf,b,wo+k*ws)
+                        camera_weighted.update(palette[g] for g,weight in zip(ji,ww) if weight>0 and math.isfinite(weight))
+        for target,desc in camera_desc.items():
+            require(desc&camera_weighted,"camera follow joint/descendants do not drive base skin geometry: "+target)
         names=[a.get("name","") for a in j.get("animations",[])]
         require(all(names) and len(set(names))==len(names),"animation names missing/duplicated")
         checked=set()
@@ -199,10 +224,22 @@ def _validate_gaze_chain(r,bones,key):
         if bones is not None:require(node in bones,"unknown gaze joint")
         seen.add(node)
 
+def validate_camera_targets(r, bones=None):
+    targets=r.get("cameraFollowTargets",{})
+    keys=set(['head', 'neck', 'body', 'waist', 'hip', 'tail', 'leftWing', 'rightWing', 'leftArm', 'rightArm', 'leftLeg', 'rightLeg', 'leftFoot', 'rightFoot', 'leftClaw', 'rightClaw'])
+    require(isinstance(targets,dict) and targets.keys()<=keys,"unknown or invalid cameraFollowTargets")
+    seen=set()
+    for part,node in targets.items():
+        require(isinstance(node,str) and re.fullmatch(r"[A-Za-z0-9_.:| /-]{1,120}",node) and node.strip(),"bad camera follow node: "+part)
+        require(node not in seen,"duplicate camera follow node: "+node)
+        if bones is not None:require(node in bones,"unknown camera follow skin joint: "+node)
+        seen.add(node)
+
 def validate_forms(models, full_catalog=False):
     by_id={}
     for r in models:
         validate_gaze(r)
+        validate_camera_targets(r)
         validate_preview_layers(r)
         validate_emission_inheritance(r.get("mods",[]))
         for mode in r.get("mods",[]):
@@ -229,12 +266,14 @@ def validate_forms(models, full_catalog=False):
         require(parent["file"]!=r["file"],"full variants need distinct GLB filenames")
 
 def row(root,r):
-    p=asset(root,r);j,m,names,clips=glb(p,allow_palettes=not r.get("mods"));print(r["id"],"bones",len(j),"animations",len(clips),"meshes",len(names))
+    validate_camera_targets(r)
+    p=asset(root,r);j,m,names,clips=glb(p,allow_palettes=not r.get("mods"),camera_targets=r.get("cameraFollowTargets",{}).values());print(r["id"],"bones",len(j),"animations",len(clips),"meshes",len(names))
     if "iconFile" in r:asset(root,r,"iconFile","iconSize","iconSha",256*1024)
     hidden=set(r.get("hiddenNodes",[]));require(hidden<=names.keys(),"unknown hidden node")
     anchor=r.get("cameraAnchor","");require(not anchor or anchor in j,"unknown camera anchor")
     default=r.get("defaultAnimation","");require(not default or default in clips,"unknown default animation")
     validate_gaze(r,j)
+    validate_camera_targets(r,j)
     validate_preview_layers(r,j,clips)
     modes=set()
     for mode in r.get("mods",[]):

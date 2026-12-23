@@ -1018,6 +1018,109 @@
                 ]
               }
             }
+          },
+          "cameraFollowTargets": {
+            "type": "object",
+            "maxProperties": 16,
+            "additionalProperties": false,
+            "properties": {
+              "head": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "pattern": "^[A-Za-z0-9_.:| /-]+$"
+              },
+              "neck": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "pattern": "^[A-Za-z0-9_.:| /-]+$"
+              },
+              "body": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "pattern": "^[A-Za-z0-9_.:| /-]+$"
+              },
+              "waist": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "pattern": "^[A-Za-z0-9_.:| /-]+$"
+              },
+              "hip": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "pattern": "^[A-Za-z0-9_.:| /-]+$"
+              },
+              "tail": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "pattern": "^[A-Za-z0-9_.:| /-]+$"
+              },
+              "leftWing": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "pattern": "^[A-Za-z0-9_.:| /-]+$"
+              },
+              "rightWing": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "pattern": "^[A-Za-z0-9_.:| /-]+$"
+              },
+              "leftArm": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "pattern": "^[A-Za-z0-9_.:| /-]+$"
+              },
+              "rightArm": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "pattern": "^[A-Za-z0-9_.:| /-]+$"
+              },
+              "leftLeg": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "pattern": "^[A-Za-z0-9_.:| /-]+$"
+              },
+              "rightLeg": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "pattern": "^[A-Za-z0-9_.:| /-]+$"
+              },
+              "leftFoot": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "pattern": "^[A-Za-z0-9_.:| /-]+$"
+              },
+              "rightFoot": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "pattern": "^[A-Za-z0-9_.:| /-]+$"
+              },
+              "leftClaw": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "pattern": "^[A-Za-z0-9_.:| /-]+$"
+              },
+              "rightClaw": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "pattern": "^[A-Za-z0-9_.:| /-]+$"
+              }
+            }
           }
         }
       }

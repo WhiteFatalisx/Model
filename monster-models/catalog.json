@@ -176,7 +176,21 @@
           ],
           "share": 0.25
         }
-      ]
+      ],
+      "cameraFollowTargets": {
+        "head": "MhBone_003",
+        "neck": "MhBone_101",
+        "leftWing": "MhBone_023",
+        "rightWing": "MhBone_027",
+        "leftLeg": "MhBone_014",
+        "rightLeg": "MhBone_018",
+        "leftFoot": "MhBone_080",
+        "rightFoot": "MhBone_090",
+        "leftClaw": "MhBone_084",
+        "rightClaw": "MhBone_094",
+        "tail": "MhBone_143",
+        "body": "MhBone_002"
+      }
     },
     {
       "id": "em001_01",
@@ -354,7 +368,21 @@
           ],
           "share": 0.25
         }
-      ]
+      ],
+      "cameraFollowTargets": {
+        "head": "MhBone_003",
+        "neck": "MhBone_101",
+        "leftWing": "MhBone_023",
+        "rightWing": "MhBone_027",
+        "leftLeg": "MhBone_014",
+        "rightLeg": "MhBone_018",
+        "leftFoot": "MhBone_080",
+        "rightFoot": "MhBone_090",
+        "leftClaw": "MhBone_084",
+        "rightClaw": "MhBone_094",
+        "tail": "MhBone_143",
+        "body": "MhBone_002"
+      }
     },
     {
       "id": "em001_02",
@@ -709,7 +737,21 @@
           ],
           "share": 0.25
         }
-      ]
+      ],
+      "cameraFollowTargets": {
+        "head": "MhBone_003",
+        "neck": "MhBone_101",
+        "leftWing": "MhBone_023",
+        "rightWing": "MhBone_027",
+        "leftLeg": "MhBone_014",
+        "rightLeg": "MhBone_018",
+        "leftFoot": "MhBone_080",
+        "rightFoot": "MhBone_090",
+        "leftClaw": "MhBone_084",
+        "rightClaw": "MhBone_094",
+        "tail": "MhBone_143",
+        "body": "MhBone_002"
+      }
     },
     {
       "id": "em002_01",
@@ -887,7 +929,21 @@
           ],
           "share": 0.25
         }
-      ]
+      ],
+      "cameraFollowTargets": {
+        "head": "MhBone_003",
+        "neck": "MhBone_101",
+        "leftWing": "MhBone_023",
+        "rightWing": "MhBone_027",
+        "leftLeg": "MhBone_014",
+        "rightLeg": "MhBone_018",
+        "leftFoot": "MhBone_080",
+        "rightFoot": "MhBone_090",
+        "leftClaw": "MhBone_084",
+        "rightClaw": "MhBone_094",
+        "tail": "MhBone_143",
+        "body": "MhBone_002"
+      }
     },
     {
       "id": "em002_02",
@@ -1065,7 +1121,21 @@
           ],
           "share": 0.25
         }
-      ]
+      ],
+      "cameraFollowTargets": {
+        "head": "MhBone_003",
+        "neck": "MhBone_101",
+        "leftWing": "MhBone_023",
+        "rightWing": "MhBone_027",
+        "leftLeg": "MhBone_014",
+        "rightLeg": "MhBone_018",
+        "leftFoot": "MhBone_080",
+        "rightFoot": "MhBone_090",
+        "leftClaw": "MhBone_084",
+        "rightClaw": "MhBone_094",
+        "tail": "MhBone_143",
+        "body": "MhBone_002"
+      }
     },
     {
       "id": "em013_00",
@@ -1255,7 +1325,23 @@
           ],
           "share": 0.25
         }
-      ]
+      ],
+      "cameraFollowTargets": {
+        "head": "MhBone_003",
+        "neck": "MhBone_103",
+        "leftWing": "MhBone_023",
+        "rightWing": "MhBone_027",
+        "leftArm": "MhBone_007",
+        "rightArm": "MhBone_011",
+        "leftLeg": "MhBone_014",
+        "rightLeg": "MhBone_018",
+        "leftFoot": "MhBone_080",
+        "rightFoot": "MhBone_090",
+        "leftClaw": "MhBone_084",
+        "rightClaw": "MhBone_094",
+        "tail": "MhBone_143",
+        "body": "MhBone_002"
+      }
     },
     {
       "id": "em037_00",
@@ -1403,7 +1489,21 @@
           ],
           "share": 0.25
         }
-      ]
+      ],
+      "cameraFollowTargets": {
+        "head": "MhBone_003",
+        "neck": "MhBone_101",
+        "leftWing": "MhBone_023",
+        "rightWing": "MhBone_027",
+        "leftLeg": "MhBone_014",
+        "rightLeg": "MhBone_018",
+        "leftFoot": "MhBone_080",
+        "rightFoot": "MhBone_090",
+        "leftClaw": "MhBone_084",
+        "rightClaw": "MhBone_094",
+        "tail": "MhBone_143",
+        "body": "MhBone_002"
+      }
     },
     {
       "id": "em046_00",
@@ -2300,7 +2400,23 @@
           ],
           "share": 0.25
         }
-      ]
+      ],
+      "cameraFollowTargets": {
+        "head": "MhBone_003",
+        "neck": "MhBone_101",
+        "leftWing": "MhBone_023",
+        "rightWing": "MhBone_027",
+        "leftArm": "MhBone_007",
+        "rightArm": "MhBone_011",
+        "leftLeg": "MhBone_014",
+        "rightLeg": "MhBone_018",
+        "leftFoot": "MhBone_080",
+        "rightFoot": "MhBone_090",
+        "leftClaw": "MhBone_084",
+        "rightClaw": "MhBone_094",
+        "tail": "MhBone_143",
+        "body": "MhBone_002"
+      }
     },
     {
       "id": "em057_00",
@@ -2339,8 +2455,8 @@
         {
           "node": "MhBone_030",
           "forward": [
-            0.000084,
-            -0.000051,
+            8.4e-05,
+            -5.1e-05,
             1
           ],
           "maxDegrees": 35,
@@ -2366,8 +2482,8 @@
         {
           "node": "MhBone_031",
           "forward": [
-            -0.000084,
-            -0.000051,
+            -8.4e-05,
+            -5.1e-05,
             1
           ],
           "maxDegrees": 35,
@@ -2533,7 +2649,21 @@
           ],
           "share": 0.22
         }
-      ]
+      ],
+      "cameraFollowTargets": {
+        "head": "MhBone_003",
+        "neck": "MhBone_100",
+        "leftArm": "MhBone_007",
+        "rightArm": "MhBone_011",
+        "leftLeg": "MhBone_014",
+        "rightLeg": "MhBone_018",
+        "leftFoot": "MhBone_080",
+        "rightFoot": "MhBone_090",
+        "leftClaw": "MhBone_084",
+        "rightClaw": "MhBone_094",
+        "tail": "MhBone_143",
+        "body": "MhBone_002"
+      }
     },
     {
       "id": "em057_01",
@@ -2574,8 +2704,8 @@
         {
           "node": "MhBone_030",
           "forward": [
-            0.000084,
-            -0.000051,
+            8.4e-05,
+            -5.1e-05,
             1
           ],
           "maxDegrees": 35,
@@ -2601,8 +2731,8 @@
         {
           "node": "MhBone_031",
           "forward": [
-            -0.000084,
-            -0.000051,
+            -8.4e-05,
+            -5.1e-05,
             1
           ],
           "maxDegrees": 35,
@@ -2768,7 +2898,21 @@
           ],
           "share": 0.22
         }
-      ]
+      ],
+      "cameraFollowTargets": {
+        "head": "MhBone_003",
+        "neck": "MhBone_100",
+        "leftArm": "MhBone_007",
+        "rightArm": "MhBone_011",
+        "leftLeg": "MhBone_014",
+        "rightLeg": "MhBone_018",
+        "leftFoot": "MhBone_080",
+        "rightFoot": "MhBone_090",
+        "leftClaw": "MhBone_084",
+        "rightClaw": "MhBone_094",
+        "tail": "MhBone_143",
+        "body": "MhBone_002"
+      }
     },
     {
       "id": "em058_00",
@@ -3888,7 +4032,23 @@
           ],
           "share": 0.25
         }
-      ]
+      ],
+      "cameraFollowTargets": {
+        "head": "MhBone_003",
+        "neck": "MhBone_100",
+        "leftWing": "MhBone_023",
+        "rightWing": "MhBone_027",
+        "leftArm": "MhBone_007",
+        "rightArm": "MhBone_011",
+        "leftLeg": "MhBone_014",
+        "rightLeg": "MhBone_018",
+        "leftFoot": "MhBone_080",
+        "rightFoot": "MhBone_090",
+        "leftClaw": "MhBone_084",
+        "rightClaw": "MhBone_094",
+        "tail": "MhBone_143",
+        "body": "MhBone_002"
+      }
     },
     {
       "id": "em103_05",
@@ -4025,7 +4185,23 @@
           ],
           "share": 0.25
         }
-      ]
+      ],
+      "cameraFollowTargets": {
+        "head": "MhBone_003",
+        "neck": "MhBone_100",
+        "leftWing": "MhBone_023",
+        "rightWing": "MhBone_027",
+        "leftArm": "MhBone_007",
+        "rightArm": "MhBone_011",
+        "leftLeg": "MhBone_014",
+        "rightLeg": "MhBone_018",
+        "leftFoot": "MhBone_080",
+        "rightFoot": "MhBone_090",
+        "leftClaw": "MhBone_084",
+        "rightClaw": "MhBone_094",
+        "tail": "MhBone_143",
+        "body": "MhBone_002"
+      }
     },
     {
       "id": "em104_00",
@@ -4583,7 +4759,23 @@
           ],
           "share": 0.25
         }
-      ]
+      ],
+      "cameraFollowTargets": {
+        "head": "MhBone_003",
+        "neck": "MhBone_101",
+        "leftWing": "MhBone_023",
+        "rightWing": "MhBone_027",
+        "leftArm": "MhBone_007",
+        "rightArm": "MhBone_011",
+        "leftLeg": "MhBone_014",
+        "rightLeg": "MhBone_018",
+        "leftFoot": "MhBone_080",
+        "rightFoot": "MhBone_090",
+        "leftClaw": "MhBone_084",
+        "rightClaw": "MhBone_094",
+        "tail": "MhBone_143",
+        "body": "MhBone_002"
+      }
     },
     {
       "id": "em105_00",
@@ -4997,7 +5189,23 @@
           ],
           "share": 0.25
         }
-      ]
+      ],
+      "cameraFollowTargets": {
+        "head": "MhBone_003",
+        "neck": "MhBone_101",
+        "leftWing": "MhBone_023",
+        "rightWing": "MhBone_027",
+        "leftArm": "MhBone_007",
+        "rightArm": "MhBone_011",
+        "leftLeg": "MhBone_014",
+        "rightLeg": "MhBone_018",
+        "leftFoot": "MhBone_080",
+        "rightFoot": "MhBone_090",
+        "leftClaw": "MhBone_084",
+        "rightClaw": "MhBone_094",
+        "tail": "MhBone_143",
+        "body": "MhBone_002"
+      }
     },
     {
       "id": "em111_00",
@@ -5198,7 +5406,21 @@
           ],
           "share": 0.25
         }
-      ]
+      ],
+      "cameraFollowTargets": {
+        "head": "MhBone_003",
+        "neck": "MhBone_101",
+        "leftWing": "MhBone_023",
+        "rightWing": "MhBone_027",
+        "leftLeg": "MhBone_014",
+        "rightLeg": "MhBone_018",
+        "leftFoot": "MhBone_080",
+        "rightFoot": "MhBone_090",
+        "leftClaw": "MhBone_084",
+        "rightClaw": "MhBone_094",
+        "tail": "MhBone_143",
+        "body": "MhBone_002"
+      }
     },
     {
       "id": "em111_05",
@@ -5408,7 +5630,21 @@
           ],
           "share": 0.25
         }
-      ]
+      ],
+      "cameraFollowTargets": {
+        "head": "MhBone_003",
+        "neck": "MhBone_101",
+        "leftWing": "MhBone_023",
+        "rightWing": "MhBone_027",
+        "leftLeg": "MhBone_014",
+        "rightLeg": "MhBone_018",
+        "leftFoot": "MhBone_080",
+        "rightFoot": "MhBone_090",
+        "leftClaw": "MhBone_084",
+        "rightClaw": "MhBone_094",
+        "tail": "MhBone_143",
+        "body": "MhBone_002"
+      }
     },
     {
       "id": "em124_00",
@@ -5666,7 +5902,23 @@
           ],
           "share": 0.25
         }
-      ]
+      ],
+      "cameraFollowTargets": {
+        "head": "MhBone_003",
+        "neck": "MhBone_101",
+        "leftWing": "MhBone_023",
+        "rightWing": "MhBone_027",
+        "leftArm": "MhBone_007",
+        "rightArm": "MhBone_011",
+        "leftLeg": "MhBone_014",
+        "rightLeg": "MhBone_018",
+        "leftFoot": "MhBone_080",
+        "rightFoot": "MhBone_090",
+        "leftClaw": "MhBone_084",
+        "rightClaw": "MhBone_094",
+        "tail": "MhBone_143",
+        "body": "MhBone_002"
+      }
     },
     {
       "id": "em125_00",
@@ -5894,7 +6146,23 @@
           ],
           "share": 0.25
         }
-      ]
+      ],
+      "cameraFollowTargets": {
+        "head": "MhBone_003",
+        "neck": "MhBone_101",
+        "leftWing": "MhBone_023",
+        "rightWing": "MhBone_027",
+        "leftArm": "MhBone_007",
+        "rightArm": "MhBone_011",
+        "leftLeg": "MhBone_014",
+        "rightLeg": "MhBone_018",
+        "leftFoot": "MhBone_080",
+        "rightFoot": "MhBone_090",
+        "leftClaw": "MhBone_084",
+        "rightClaw": "MhBone_094",
+        "tail": "MhBone_143",
+        "body": "MhBone_002"
+      }
     },
     {
       "id": "em132_05",
