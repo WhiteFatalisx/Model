@@ -143,6 +143,10 @@ def validate_forms(models, full_catalog=False):
     for r in models:
         validate_emission_inheritance(r.get("mods",[]))
         for mode in r.get("mods",[]):
+            if "emissiveTint" in mode:
+                rgb=mode["emissiveTint"]
+                require(mode.get("kind")=="mesh" and isinstance(rgb,list) and len(rgb)==3 and all(type(x) in (int,float) and 0<=x<=1 for x in rgb) and max(rgb)>0,"invalid emissiveTint")
+                require(not mode.get("disableEmissive") and "inheritEmissiveFrom" not in mode and not mode.get("inheritSurfaceNodes"),"emissiveTint material control conflict")
             if "disableEmissive" in mode:
                 require(mode.get("kind")=="mesh" and type(mode["disableEmissive"]) is bool,"disableEmissive must be a boolean on mesh modes")
         ident=r["id"]
