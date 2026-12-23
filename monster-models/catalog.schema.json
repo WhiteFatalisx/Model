@@ -278,6 +278,10 @@
                 "inheritEmissiveFrom": {
                   "type": "string",
                   "pattern": "^[a-z0-9][a-z0-9_-]{0,31}$"
+                },
+                "inheritSharedAtlas": {
+                  "type": "boolean",
+                  "description": "Opt-in ordinary opaque shared-UV-atlas emission inheritance; requires inheritEmissiveFrom."
                 }
               },
               "allOf": [
@@ -361,6 +365,28 @@
                         "const": "mesh"
                       }
                     }
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "inheritSharedAtlas": {
+                        "const": true
+                      }
+                    },
+                    "required": [
+                      "inheritSharedAtlas"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "kind": {
+                        "const": "mesh"
+                      }
+                    },
+                    "required": [
+                      "inheritEmissiveFrom"
+                    ]
                   }
                 }
               ],
