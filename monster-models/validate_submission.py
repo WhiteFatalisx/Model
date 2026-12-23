@@ -156,9 +156,25 @@ def validate_preview_layers(r, bones=None, animations=None):
         if animations is not None:require((clips|{base})<=set(animations),"unknown preview animations")
     require(not seen&bases,"preview base must be full-body")
 
+def validate_gaze(r,bones=None):
+    if "gazeEyes" not in r:return
+    eyes=r["gazeEyes"]
+    require(isinstance(eyes,list) and len(eyes)<=4,"invalid gazeEyes")
+    seen=set()
+    for eye in eyes:
+        require(isinstance(eye,dict),"invalid gaze eye")
+        node=eye.get("node");axis=eye.get("forward")
+        require(isinstance(node,str) and 1<=len(node)<=120 and node not in seen,"invalid or duplicate eye joint")
+        require(isinstance(axis,list) and len(axis)==3 and all(type(x) in (int,float) and -1<=x<=1 for x in axis) and .25<=sum(x*x for x in axis)<=1.21,"invalid gaze forward axis")
+        degrees=eye.get("maxDegrees",22)
+        require(type(degrees) in (int,float) and 1<=degrees<=35,"invalid gaze maxDegrees")
+        if bones is not None:require(node in bones,"unknown gaze eye joint")
+        seen.add(node)
+
 def validate_forms(models, full_catalog=False):
     by_id={}
     for r in models:
+        validate_gaze(r)
         validate_preview_layers(r)
         validate_emission_inheritance(r.get("mods",[]))
         for mode in r.get("mods",[]):
@@ -190,6 +206,7 @@ def row(root,r):
     hidden=set(r.get("hiddenNodes",[]));require(hidden<=names.keys(),"unknown hidden node")
     anchor=r.get("cameraAnchor","");require(not anchor or anchor in j,"unknown camera anchor")
     default=r.get("defaultAnimation","");require(not default or default in clips,"unknown default animation")
+    validate_gaze(r,j)
     validate_preview_layers(r,j,clips)
     modes=set()
     for mode in r.get("mods",[]):
