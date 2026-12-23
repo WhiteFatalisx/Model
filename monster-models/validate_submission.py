@@ -157,18 +157,20 @@ def validate_preview_layers(r, bones=None, animations=None):
     require(not seen&bases,"preview base must be full-body")
 
 def validate_gaze(r,bones=None):
-    if "gazeEyes" not in r:return
-    eyes=r["gazeEyes"]
+    eyes=r.get("gazeEyes",[])
     require(isinstance(eyes,list) and len(eyes)<=4,"invalid gazeEyes")
+    head=r.get("gazeHead")
+    require("gazeHead" not in r or isinstance(head,dict),"invalid gazeHead")
+    joints=eyes+([head] if head is not None else [])
     seen=set()
-    for eye in eyes:
-        require(isinstance(eye,dict),"invalid gaze eye")
-        node=eye.get("node");axis=eye.get("forward")
-        require(isinstance(node,str) and 1<=len(node)<=120 and node not in seen,"invalid or duplicate eye joint")
+    for joint in joints:
+        require(isinstance(joint,dict),"invalid gaze joint")
+        node=joint.get("node");axis=joint.get("forward")
+        require(isinstance(node,str) and 1<=len(node)<=120 and node not in seen,"invalid or duplicate gaze joint")
         require(isinstance(axis,list) and len(axis)==3 and all(type(x) in (int,float) and -1<=x<=1 for x in axis) and .25<=sum(x*x for x in axis)<=1.21,"invalid gaze forward axis")
-        degrees=eye.get("maxDegrees",22)
+        degrees=joint.get("maxDegrees",35 if joint is head else 30)
         require(type(degrees) in (int,float) and 1<=degrees<=35,"invalid gaze maxDegrees")
-        if bones is not None:require(node in bones,"unknown gaze eye joint")
+        if bones is not None:require(node in bones,"unknown gaze joint")
         seen.add(node)
 
 def validate_forms(models, full_catalog=False):
