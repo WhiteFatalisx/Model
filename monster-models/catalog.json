@@ -534,9 +534,9 @@
       "species": "海龙种",
       "detail": "烧海龙",
       "releaseTag": "lagiacrus-wilds-2026-12-23",
-      "file": "Lagiacrus_All_Actions.glb",
-      "size": 129566180,
-      "sha": "e6ed73f1945fdb981114ca751bd87417342ec49caa16aa29bd2ebcb42816b178",
+      "file": "Lagiacrus_All_Actions_EyeClose.glb",
+      "size": 129596644,
+      "sha": "91ec88aa07ab07f85ecb93be06b3455a603d64d3bd36f3425b015effe3339253",
       "iconFile": "Lagiacrus_Icon.png",
       "iconSize": 107000,
       "iconSha": "f905209b8748306cc796b128c7f1f0d0e1f0f582eeec930e7b48d7fa30f8ac59",
@@ -557,10 +557,10 @@
       "defaultAnimation": "em0046_00_001_Loop",
       "rootMotion": {
         "releaseTag": "lagiacrus-wilds-2026-12-23",
-        "file": "Lagiacrus_RootMotion.vfm",
+        "file": "Lagiacrus_RootMotion_EyeClose.vfm",
         "size": 791691,
-        "sha": "c9e5c8db3bf5de4c7dc217d70d464841228659764ee74a024569ab682174e7ca",
-        "baseSha": "e6ed73f1945fdb981114ca751bd87417342ec49caa16aa29bd2ebcb42816b178"
+        "sha": "bf5d817d2ebb84c4abee29f984f1daceeadcd4698b87d421b8979259265f6d97",
+        "baseSha": "91ec88aa07ab07f85ecb93be06b3455a603d64d3bd36f3425b015effe3339253"
       },
       "previewLayers": [
         {
@@ -1611,9 +1611,9 @@
       "species": "古龙种",
       "detail": "飞天大水饺",
       "releaseTag": "amatsu-sunbreak-v2",
-      "file": "Amatsu_All_Actions_GravityBeard.glb",
-      "size": 36330352,
-      "sha": "79597c5f1b6ec1033c2fdd8f3d8efdf9aae6c9ee3024fff76df712e8652a4978",
+      "file": "Amatsu_All_Actions_GravityBeard_EyeClose.glb",
+      "size": 36386164,
+      "sha": "4e61fa9951544572dc30eb66104a8df122786c9b78218e86f8b339fc04d56f4d",
       "iconFile": "Amatsu_Icon.png",
       "iconSize": 118602,
       "iconSha": "8e5052bef9cf2220b3660d7d3ff9a387b4eaa7f4920dea771a93a2a2534e4785",
@@ -1674,9 +1674,9 @@
       "species": "海龙种",
       "detail": "烧泡狐",
       "releaseTag": "mizutsune-wilds-v1",
-      "file": "Mizutsune_All_Actions_FurRootV2.glb",
-      "size": 174092416,
-      "sha": "c947bcc2cb9382891d444f04958fce2cbf31e57232a5b802fd7f990d634823e1",
+      "file": "Mizutsune_All_Actions_FurRootV2_EyeClose.glb",
+      "size": 174131052,
+      "sha": "6a85292c83a293ce5e935451e4c1cfdfc8d52cdbc740275f0a1a9ba4d7c7223e",
       "iconFile": "Mizutsune_Icon.png",
       "iconSize": 103655,
       "iconSha": "b55a6277f5f47249ebaa6b83bc93df0c3e435acdd5e476a938217ef5293a6ca6",
@@ -1877,9 +1877,9 @@
       "title": "神秘红光天彗龙",
       "detail": "烧彗彗",
       "icon": "monster_em086",
-      "file": "Crimson_Glow_Valstrax_SoftReflection.glb",
-      "size": 46406156,
-      "sha": "0fcb1d6025f2c9e406a343b0f902e113c358c254b83bff68d64ac291aed81b78",
+      "file": "Crimson_Glow_Valstrax_SoftReflection_EyeClose.glb",
+      "size": 46471568,
+      "sha": "6e1a74622f3493d3ebbeb6f99452205ed9f2434637e621c3d30ca9e742485063",
       "hiddenNodes": [
         "LOD_0_Group_90_Sub_0__body_00"
       ],
@@ -1903,7 +1903,7 @@
           "id": "dragon_energy",
           "title": "龙气活性",
           "kind": "mesh",
-          "baseSha": "0fcb1d6025f2c9e406a343b0f902e113c358c254b83bff68d64ac291aed81b78",
+          "baseSha": "6e1a74622f3493d3ebbeb6f99452205ed9f2434637e621c3d30ca9e742485063",
           "releaseTag": "valstrax-soft-reflection-v1",
           "file": "Crimson_Glow_Valstrax_DragonEnergy_Patterned.glb",
           "size": 29354408,
@@ -1987,9 +1987,9 @@
       "detail": "完整体 · 398 段原版动作",
       "variantOf": "em086_05",
       "releaseTag": "risen-valstrax-sunbreak-v1",
-      "file": "Risen_Crimson_Glow_Valstrax_All_Actions.glb",
-      "size": 51779472,
-      "sha": "1780e3970ba0e034ce39b0944313a32f0100fdf472f70c503a48b1d9529d4642",
+      "file": "Risen_Crimson_Glow_Valstrax_All_Actions_EyeClose.glb",
+      "size": 51865960,
+      "sha": "bd23bc9ac514b27f699e04e6500c1d1d9e44676d79971163818769ea861e1879",
       "cameraAnchor": "Cog",
       "cameraHome": [
         2.7,
@@ -2009,7 +2009,7 @@
           "id": "energy",
           "title": "龙气活性",
           "kind": "mesh",
-          "baseSha": "1780e3970ba0e034ce39b0944313a32f0100fdf472f70c503a48b1d9529d4642",
+          "baseSha": "bd23bc9ac514b27f699e04e6500c1d1d9e44676d79971163818769ea861e1879",
           "releaseTag": "risen-valstrax-sunbreak-v1",
           "file": "Risen_Valstrax_DragonEnergy.glb",
           "size": 8007544,
@@ -2117,7 +2117,7 @@
           "id": "overcome",
           "title": "怪异克服活性",
           "kind": "mesh",
-          "baseSha": "1780e3970ba0e034ce39b0944313a32f0100fdf472f70c503a48b1d9529d4642",
+          "baseSha": "bd23bc9ac514b27f699e04e6500c1d1d9e44676d79971163818769ea861e1879",
           "releaseTag": "risen-valstrax-sunbreak-v1",
           "file": "Risen_Valstrax_Overcome.glb",
           "size": 8136568,
@@ -3687,9 +3687,9 @@
       "species": "飞龙种",
       "detail": "烧煌雷",
       "releaseTag": "rey-dau-wilds-2026-12-22",
-      "file": "ReyDau_All_Actions_Intact.glb",
-      "size": 149850948,
-      "sha": "c94a924b70eda5aa55409704dab1cb08516f586b4a7bcc94719c11e7c9e2f6d2",
+      "file": "ReyDau_All_Actions_Intact_EyeClose.glb",
+      "size": 149869152,
+      "sha": "4ad6844dcab3f5ad92ba47f801b5d8733476cb44a659d3d993039c12e6da8980",
       "iconFile": "ReyDau_Icon_Transparent.png",
       "iconSize": 238688,
       "iconSha": "e8dfcd82607c5eaf2f5cc1c5f96722480c09ab13dd4ea942f9ba8215a3bc9db8",
@@ -3710,10 +3710,10 @@
       "defaultAnimation": "MAIN | em0156_00 | 0001 | em0156_00_001_Loop",
       "rootMotion": {
         "releaseTag": "rey-dau-wilds-2026-12-22",
-        "file": "ReyDau_RootMotion_Intact.vfm",
+        "file": "ReyDau_RootMotion_Intact_EyeClose.vfm",
         "size": 693101,
-        "sha": "48604f8d66d59e4efaa69bb4fca6eac69c1192444dee8b099d9ad9b279c31c58",
-        "baseSha": "c94a924b70eda5aa55409704dab1cb08516f586b4a7bcc94719c11e7c9e2f6d2"
+        "sha": "df8f73edc7f9fee97e42831c7f575ad9cbb80d61e615b31de22fb81a7e6f6297",
+        "baseSha": "4ad6844dcab3f5ad92ba47f801b5d8733476cb44a659d3d993039c12e6da8980"
       },
       "gazeEyes": [
         {
@@ -3870,9 +3870,9 @@
       "species": "飞龙种",
       "detail": "烧锁刃",
       "releaseTag": "arkveld-wilds-2026-12-22",
-      "file": "Arkveld_All_Actions_HairMaterial.glb",
-      "size": 379070176,
-      "sha": "1363cf09f5f5ca75bebe00ec561ee6d78901cf025ec7926e3111c9207c64dcfd",
+      "file": "Arkveld_All_Actions_HairMaterial_EyeClose.glb",
+      "size": 379088816,
+      "sha": "64d2d51cc8a218c243c740b4e7f4635da85997ffcf53ff2110bebfdf3ac61807",
       "iconFile": "Arkveld_Icon_Transparent.png",
       "iconSize": 247702,
       "iconSha": "dbaa60c1c1cf86892091f07071a3257061aadff2c98f77bc7ba230aa81231a2d",
@@ -3893,10 +3893,10 @@
       "defaultAnimation": "MAIN | em0160_00 | 0001 | em0160_00_001_Loop",
       "rootMotion": {
         "releaseTag": "arkveld-wilds-2026-12-22",
-        "file": "Arkveld_RootMotion_HairMaterial.vfm",
+        "file": "Arkveld_RootMotion_HairMaterial_EyeClose.vfm",
         "size": 983725,
-        "sha": "2e73aae816f88127da602c6bdfd4e7258bffea53e1b5347160a6180326b48151",
-        "baseSha": "1363cf09f5f5ca75bebe00ec561ee6d78901cf025ec7926e3111c9207c64dcfd"
+        "sha": "82a37e57b9e5554479a6bd787d1d1d5ea10b65ec6f2f5fc3e737861167272817",
+        "baseSha": "64d2d51cc8a218c243c740b4e7f4635da85997ffcf53ff2110bebfdf3ac61807"
       },
       "gazeEyes": [
         {
@@ -4053,9 +4053,9 @@
       "species": "造龙种",
       "detail": "吸吸爆",
       "releaseTag": "arkveld-wilds-2026-12-22",
-      "file": "GuardianArkveld_All_Actions_HairMaterial.glb",
-      "size": 379347768,
-      "sha": "0a79ee0e5c405f2572f8aed60573c64257d6842b9b0d97b6e5742b253617a786",
+      "file": "GuardianArkveld_All_Actions_HairMaterial_EyeClose.glb",
+      "size": 379351624,
+      "sha": "8d2d1d39a79a6a4c45541b6e75fcdc80ecdb99a8628469b068523b4a030bbf27",
       "iconFile": "GuardianArkveld_Icon_Transparent.png",
       "iconSize": 236437,
       "iconSha": "c6b09f479549c70ec35cf1ecd41186e03f98bf8815ae110d673b39fa8d434e85",
@@ -4076,10 +4076,10 @@
       "defaultAnimation": "MAIN | em0160_50_00 | 0001 | em0160_00_001_Loop",
       "rootMotion": {
         "releaseTag": "arkveld-wilds-2026-12-22",
-        "file": "GuardianArkveld_RootMotion_HairMaterial.vfm",
+        "file": "GuardianArkveld_RootMotion_HairMaterial_EyeClose.vfm",
         "size": 985579,
-        "sha": "6eb58b6abdc3cce5c1c00f8d2648196e345dc1470154aec1189a6a0c91f18e77",
-        "baseSha": "0a79ee0e5c405f2572f8aed60573c64257d6842b9b0d97b6e5742b253617a786"
+        "sha": "e6cd4083fcaf5b6c0d0d2320cee2f548ee415e27039d72d68462d0242438c699",
+        "baseSha": "8d2d1d39a79a6a4c45541b6e75fcdc80ecdb99a8628469b068523b4a030bbf27"
       },
       "variantOf": "em160_00",
       "gazeEyes": [
