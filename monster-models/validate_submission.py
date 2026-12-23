@@ -157,13 +157,21 @@ def validate_preview_layers(r, bones=None, animations=None):
     require(not seen&bases,"preview base must be full-body")
 
 def validate_gaze(r,bones=None):
+    # New clients prefer gazeNeckChain, old clients use gazeNeck. Validate
+    # both independently so a shared joint name across versions is permitted
+    # without admitting duplicates, eye/head aliases or malformed profiles.
+    _validate_gaze_chain(r,bones,"gazeNeck")
+    if "gazeNeckChain" in r:
+        _validate_gaze_chain(r,bones,"gazeNeckChain")
+
+def _validate_gaze_chain(r,bones,key):
     eyes=r.get("gazeEyes",[])
     require(isinstance(eyes,list) and len(eyes)<=4,"invalid gazeEyes")
     head=r.get("gazeHead")
     require("gazeHead" not in r or isinstance(head,dict),"invalid gazeHead")
-    necks=r.get("gazeNeck",[])
-    require(isinstance(necks,list) and len(necks)<=4,"invalid gazeNeck")
-    require(not necks or (head is not None and eyes),"gazeNeck requires head and eye profiles")
+    necks=r.get(key,[])
+    require(isinstance(necks,list) and len(necks)<=4,"invalid "+key)
+    require(not necks or (head is not None and (key=="gazeNeckChain" or eyes)),key+" requires head"+(" and eye profiles" if key=="gazeNeck" else " profile"))
     joints=eyes+([head] if head is not None else [])+necks
     seen=set()
     for joint in joints:
