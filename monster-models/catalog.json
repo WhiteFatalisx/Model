@@ -2001,7 +2001,15 @@
               ]
             }
           ],
-          "disableEmissive": true
+          "disableEmissive": true,
+          "inheritSurfaceNodes": [
+            "Xenojiiva_DesktopMesh_01",
+            "Xenojiiva_DesktopMesh_02",
+            "Xenojiiva_DesktopMesh_03",
+            "Xenojiiva_DesktopMesh_04",
+            "Xenojiiva_DesktopMesh_05"
+          ],
+          "surfaceStateFrom": "critical_glow"
         }
       ],
       "hiddenNodes": []
