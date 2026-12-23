@@ -1345,7 +1345,7 @@
           "id": "desktop-mesh",
           "title": "龙缝模式",
           "kind": "mesh",
-          "baseSha": "f61a13f6fd67791d1ec9eef3a8e3ae664d688a23ab884b9d6b9181cfdd58b59b",
+          "baseSha": "2d4393eb68d6adaff69f7ed1d1f37c6cf1a961e7ab1880a8d98ea48ccd7d9007",
           "releaseTag": "ruinernergigante-mesh-rig-2026-12-22",
           "jointCount": 187,
           "showNodes": [
@@ -1369,9 +1369,9 @@
         }
       ],
       "variantOf": "em103_00",
-      "file": "RuinerNergigante_All_Actions_ModRig.glb",
-      "size": 132559776,
-      "sha": "f61a13f6fd67791d1ec9eef3a8e3ae664d688a23ab884b9d6b9181cfdd58b59b",
+      "file": "RuinerNergigante_All_Actions_SteelSpikes.glb",
+      "size": 144095512,
+      "sha": "2d4393eb68d6adaff69f7ed1d1f37c6cf1a961e7ab1880a8d98ea48ccd7d9007",
       "defaultAnimation": "MAIN | em103_00 | 0003"
     },
     {
