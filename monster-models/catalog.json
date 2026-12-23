@@ -779,6 +779,11 @@
                 "ElementMesh_14"
               ]
             }
+          ],
+          "emissiveTint": [
+            0.72,
+            0.18,
+            1
           ]
         }
       ]
@@ -912,7 +917,50 @@
       "loopDefault": true,
       "displacementDefault": true,
       "cameraFollowDefault": false,
-      "mods": []
+      "mods": [],
+      "previewLayers": [
+        {
+          "baseAnimation": "em0082_00_003_Loop",
+          "clips": [
+            "em0082_06_001_Loop",
+            "em0082_06_002_Loop",
+            "em0082_06_003_Loop"
+          ],
+          "replaceNodes": [
+            "R_EyelidU",
+            "R_EyelidL",
+            "R_Membrane",
+            "L_EyelidU",
+            "L_EyelidL",
+            "L_Membrane"
+          ],
+          "additiveRotationNodes": [
+            "Neck0",
+            "Neck1",
+            "Neck2",
+            "Neck3",
+            "Neck4",
+            "Head"
+          ]
+        },
+        {
+          "baseAnimation": "em0082_00_003_Loop",
+          "clips": [
+            "em0082_06_030",
+            "em0082_06_031",
+            "em0082_06_032_Loop",
+            "em0082_06_033"
+          ],
+          "replaceNodes": [
+            "R_EyelidU",
+            "R_EyelidL",
+            "R_Membrane",
+            "L_EyelidU",
+            "L_EyelidL",
+            "L_Membrane"
+          ]
+        }
+      ]
     },
     {
       "id": "em086_05",
