@@ -598,10 +598,39 @@
                 }
               ]
             }
+          },
+          "gazeHead": {
+            "type": "object",
+            "required": [
+              "node",
+              "forward"
+            ],
+            "properties": {
+              "node": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              },
+              "forward": {
+                "type": "array",
+                "minItems": 3,
+                "maxItems": 3,
+                "items": {
+                  "type": "number",
+                  "minimum": -1,
+                  "maximum": 1
+                }
+              },
+              "maxDegrees": {
+                "type": "number",
+                "minimum": 1,
+                "maximum": 35
+              }
+            },
+            "additionalProperties": false
           }
         }
       }
     }
   }
 }
-
