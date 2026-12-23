@@ -169,7 +169,17 @@ def validate_gaze(r,bones=None):
         require(isinstance(node,str) and 1<=len(node)<=120 and node not in seen,"invalid or duplicate gaze joint")
         require(isinstance(axis,list) and len(axis)==3 and all(type(x) in (int,float) and -1<=x<=1 for x in axis) and .25<=sum(x*x for x in axis)<=1.21,"invalid gaze forward axis")
         degrees=joint.get("maxDegrees",35 if joint is head else 30)
-        require(type(degrees) in (int,float) and 1<=degrees<=35,"invalid gaze maxDegrees")
+        require(type(degrees) in (int,float) and 1<=degrees<=(179 if joint is head else 35),"invalid gaze maxDegrees")
+        fields={"neutralForward","neutralUp","yaw","pitch"}
+        if fields&joint.keys():
+            require(fields<=joint.keys(),"incomplete directional gaze profile")
+            f,u=joint["neutralForward"],joint["neutralUp"]
+            axis_valid=lambda a:isinstance(a,list) and len(a)==3 and all(type(x) in (int,float) and -1<=x<=1 for x in a) and .81<=sum(x*x for x in a)<=1.21
+            require(axis_valid(f) and axis_valid(u),"invalid gaze neutral axes")
+            require(abs(sum(a*b for a,b in zip(f,u)))/(sum(x*x for x in f)*sum(x*x for x in u))**.5<=.10,"gaze neutral axes must be orthogonal")
+            for key,limit in [("yaw",179 if joint is head else 35),("pitch",89.9 if joint is head else 35)]:
+                bounds=joint[key]
+                require(isinstance(bounds,list) and len(bounds)==2 and all(type(x) in (int,float) for x in bounds) and -limit<=bounds[0]<=0<=bounds[1]<=limit,"invalid gaze directional range")
         if bones is not None:require(node in bones,"unknown gaze joint")
         seen.add(node)
 
