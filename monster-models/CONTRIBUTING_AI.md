@@ -54,7 +54,7 @@
 
 - 附加外观（如冰铠）：`showNodes` 填写附件内需要显示的网格节点；`hideNodes: []`。
 - 替换外观或材质：新网格和纹理写入 MOD GLB；`showNodes` 填写新网格，`hideNodes` 填写要暂时隐藏的基础网格。关闭开关即可恢复原版。
-- 多件外观：需要同时出现的多个网格可放在同一个 MOD GLB。互斥开关使用相同的 `exclusiveGroup`。属性或状态互不兼容时必须设置同一组，并建议所有模式 `defaultEnabled: false`，确保基础状态随时可恢复；不同组若替换相同基础节点，默认仍视为冲突；只有双方都提供完整的显式替换映射与不同优先级时才允许叠加。
+- 多件外观：需要同时出现的多个网格可放在同一个 MOD GLB。互斥开关使用相同的 `exclusiveGroup`。从 26.12.23.5 起，开启组内任意模式自动关闭其余同组模式；下载或启用失败时保留原状态。属性或状态互不兼容时必须设置同一组，并建议所有模式 `defaultEnabled: false`，确保基础状态随时可恢复；不同组若替换相同基础节点，默认仍视为冲突；只有双方都提供完整的显式替换映射与不同优先级时才允许叠加。
 - 默认永久隐藏的重复网格写入模型级 `hiddenNodes`；不得再将这些节点写入 MOD 的 `hideNodes`。
 - 仅单 skin 基础模型支持局部 mesh MOD。MOD 必须与基础模型的单一骨架完全一致：关节数量、名称、顺序、逆绑定矩阵一致；逆绑定矩阵数值误差 ≤1e-5。保留相同根节点、单位、骨骼姿态及网格相对骨架坐标。不要导出 MOD 独立动画。
 - 仅限维护者兼容既有黑龙资源使用 `legacyFatalisEye` / `legacyFatalisMesh`。新资源不得使用这两种类型。
@@ -129,7 +129,12 @@
 
 每种完整形态使用自己的稳定 ID、GLB、图标、真实动作名称、默认动作及 `mods`，不继承主模型骨架或局部网格配置；原版与亚种允许不同骨骼和动作数量。各形态按 SHA 独立下载、校验和更新，切换先释放旧模型再载入新模型。若同一族有多个变种，均直接指向主模型（如 `em001_01`、`em001_02` 的 `variantOf` 均为 `em001_00`）。提交独立资产时执行原有 GLB 校验；合并目录时额外执行 `python validate_submission.py catalog.json --catalog-only`，拒绝缺父项、跨 EM、重复 ID、多级关系或重复的整模型文件名。
 
-MOD 对象：`id`（唯一，`[a-z0-9][a-z0-9_-]{0,31}`）、`title`（功能显示名，≤48 字符）、`kind`（mesh）、`baseSha`（基础 GLB 的 SHA-256）、`releaseTag/file/size/sha`（附件实际数据）、`jointCount`（1–256）、`showNodes`（1–128 项）、`hideNodes`（0–128 项）、`refraction`（默认 false）、`defaultEnabled`（默认 false）、`exclusiveGroup`（可选，同 ID 格式）、`meshPriority` 和 `meshReplacements`（可选，成对出现，见 3.4）、`disableEmissive`（可选，见 3.5）、`inheritEmissiveFrom`、`inheritSharedAtlas`（可选，见 3.6）、`inheritSurfaceNodes`、`surfaceStateFrom`（可选，见 3.7）。节点名大小写敏感；每个 MOD 节点名 ≤120 字符。
+MOD 对象：`id`（唯一，`[a-z0-9][a-z0-9_-]{0,31}`）、`title`（功能显示名，≤48 字符）、`kind`（mesh）、`baseSha`（基础 GLB 的 SHA-256）、`releaseTag/file/size/sha`（附件实际数据）、`jointCount`（1–256）、`showNodes`（1–128 项）、`hideNodes`（0–128 项）、`refraction`（默认 false）、`defaultEnabled`（默认 false）、`exclusiveGroup`（可选，同 ID 格式）、`meshPriority` 和 `meshReplacements`（可选，成对出现，见 3.4）、`disableEmissive`（可选，见 3.5）、`inheritEmissiveFrom`、`inheritSharedAtlas`（可选，见 3.6）、`inheritSurfaceNodes`、`surfaceStateFrom`（可选，见 3.7）、`emissiveTint`（可选，见 3.8）。节点名大小写敏感；每个 MOD 节点名 ≤120 字符。
+
+
+### 3.8 自发光颜色映射
+
+`emissiveTint` 为三个 0–1 的 sRGB 数值，例如 `[0.72, 0.18, 1.0]` 为紫色。仅适用于 mesh 模式已有 UV0 的 PNG 自发光贴图；取原贴图每像素最大 RGB 通道作为强度蒙版，再乘指定颜色。保留发光纹路、纯黑区域、原材质发光强度和基础色。不得与 `disableEmissive: true`、`inheritEmissiveFrom` 或 `inheritSurfaceNodes` 同时配置；不改变网格或模型文件。最低客户端版本：26.12.23.5。
 
 ### 条目模板
 
@@ -221,3 +226,8 @@ MOD 对象：`id`（唯一，`[a-z0-9][a-z0-9_-]{0,31}`）、`title`（功能显
 - 模型 `.mesh`、材质 `.mdf2`、贴图 `.tex`、流式网格和贴图应配套。动作 `.motlist` 可能包含独立 `.mot` 引用及基础动作库继承。解析引用、继承和覆盖后逐个导出真实骨骼动作，不将 motion tree、事件或材质曲线计为独立完整动作；不可仅凭动作容器数量推算动作数。原生 `.jcns` 关节约束、`.chain2` 物理链与其他辅助骨骼驱动应按实际版本判断是否需要烘焙。原始骨骼约束能解析时，按真实骨哈希和父子关系进行评价、烘焙并核对最终姿态；未复刻的实时物理链、碰撞、粒子须单独声明。
 - 大骨架按实际顶点使用的骨骼划分渲染调色板，再核验每个 JOINTS_0 数据及绑定矩阵；同一关节变换应驱动所有共享该关节的调色板。Filament 1.56 按各 skin 分别更新骨矩阵；客户端局部 mesh MOD 骨架校验仍要求单 skin，故多调色板仅用于无局部 MOD 的基础/完整变种模型。
 - 控制体积时优先去重完全相同的动画时间/值缓冲区、重复引用与无引用资源；必要时对连续曲线做有误差上界的关键帧缩减，核对压缩前后多个采样时点的位移、四元数与骨骼缩放。保留材质透明通道和原始贴图分辨率，不用删除有效动作或网格来满足 384 MiB 限制。VFM1 位移侧车绑定最终压缩 GLB 的 SHA-256，并逐动作检查可还原的水平位移。
+
+
+## 局部动作的完整体预览（客户端 26.12.23.5 起）
+
+`previewLayers` 是模型级可选数组，每项声明 `baseAnimation`（完整静止站姿的动作原名）、`clips`（精确局部动作原名列表）、`replaceNodes`（仅覆盖列出的骨骼局部矩阵）及可选 `additiveRotationNodes`（相对绑定姿态旋转，叠加至基础动作）。两类节点不得重叠，局部动作只允许归入一个组，基础动作不得属于任何局部组。用原 GLB 的真实骨骼名和动作名，不得猜测或使用整骨架掩码。适用于眨眼、面部、颈部等局部动作，不应修改四肢等无关通道。预览保留源动作名称、时长、循环控制，未指定动作按原样完整播放。发布前对照源动画检查掩码范围和全身姿势。
