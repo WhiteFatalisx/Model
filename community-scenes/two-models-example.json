@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "two-models-example",
+  "title": "原初爵银龙与岚龙",
+  "actors": [
+    {
+      "id": "malzeno",
+      "modelId": "em132_05",
+      "modelSha256": "4d986222c4f38db4e020fed110fbcbce5f7a35931d9d55241891f814f7eb22e2",
+      "translation": [-1.5, 0, 0],
+      "rotation": [0, 0, 0, 1],
+      "scale": [1, 1, 1],
+      "actionIndex": 0,
+      "time": 0,
+      "speed": 1,
+      "playing": false,
+      "loop": true
+    },
+    {
+      "id": "amatsu",
+      "modelId": "em058_00",
+      "modelSha256": "4e61fa9951544572dc30eb66104a8df122786c9b78218e86f8b339fc04d56f4d",
+      "translation": [1.5, 0, 0],
+      "rotation": [0, 0, 0, 1],
+      "scale": [1, 1, 1],
+      "actionIndex": 0,
+      "time": 0,
+      "speed": 1,
+      "playing": false,
+      "loop": true
+    }
+  ]
+}
