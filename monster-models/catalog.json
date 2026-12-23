@@ -34,7 +34,17 @@
       "cameraFollowDefault": false,
       "mods": [],
       "hiddenNodes": [],
-      "defaultAnimation": "MAIN | em001_00 | 0001"
+      "defaultAnimation": "MAIN | em001_00 | 0001",
+      "gazeEyes": [],
+      "gazeHead": {
+        "node": "MhBone_003",
+        "forward": [
+          0.002028,
+          0.114941,
+          0.99337
+        ],
+        "maxDegrees": 35
+      }
     },
     {
       "id": "em001_01",
@@ -70,7 +80,17 @@
       "mods": [],
       "hiddenNodes": [],
       "variantOf": "em001_00",
-      "defaultAnimation": "MAIN | em001_00 | 0001"
+      "defaultAnimation": "MAIN | em001_00 | 0001",
+      "gazeEyes": [],
+      "gazeHead": {
+        "node": "MhBone_003",
+        "forward": [
+          0.002028,
+          0.114941,
+          0.99337
+        ],
+        "maxDegrees": 35
+      }
     },
     {
       "id": "em001_02",
@@ -106,7 +126,17 @@
       "mods": [],
       "hiddenNodes": [],
       "variantOf": "em001_00",
-      "defaultAnimation": "MAIN | em001_00 | 0001"
+      "defaultAnimation": "MAIN | em001_00 | 0001",
+      "gazeEyes": [],
+      "gazeHead": {
+        "node": "MhBone_003",
+        "forward": [
+          0.002028,
+          0.114941,
+          0.99337
+        ],
+        "maxDegrees": 35
+      }
     },
     {
       "id": "em002_00",
@@ -141,7 +171,17 @@
       "defaultAnimation": "MAIN | em002_00 | 0001",
       "iconFile": "Rathalos_Icon.png",
       "iconSize": 107986,
-      "iconSha": "11d17d8559b0c8e93487aa7dd07e7dc55938cd4259a6467638841cad4b124092"
+      "iconSha": "11d17d8559b0c8e93487aa7dd07e7dc55938cd4259a6467638841cad4b124092",
+      "gazeEyes": [],
+      "gazeHead": {
+        "node": "MhBone_003",
+        "forward": [
+          0.002028,
+          0.114941,
+          0.99337
+        ],
+        "maxDegrees": 35
+      }
     },
     {
       "id": "em002_01",
@@ -177,7 +217,17 @@
       "mods": [],
       "hiddenNodes": [],
       "variantOf": "em002_00",
-      "defaultAnimation": "MAIN | em002_00 | 0001"
+      "defaultAnimation": "MAIN | em002_00 | 0001",
+      "gazeEyes": [],
+      "gazeHead": {
+        "node": "MhBone_003",
+        "forward": [
+          0.002028,
+          0.114941,
+          0.99337
+        ],
+        "maxDegrees": 35
+      }
     },
     {
       "id": "em002_02",
@@ -213,7 +263,17 @@
       "mods": [],
       "hiddenNodes": [],
       "variantOf": "em002_00",
-      "defaultAnimation": "MAIN | em002_00 | 0001"
+      "defaultAnimation": "MAIN | em002_00 | 0001",
+      "gazeEyes": [],
+      "gazeHead": {
+        "node": "MhBone_003",
+        "forward": [
+          0.002028,
+          0.114941,
+          0.99337
+        ],
+        "maxDegrees": 35
+      }
     },
     {
       "id": "em013_00",
@@ -261,7 +321,17 @@
           "baseSha": "b194ac8d6d2b4572dd7ef3508211549a925594d6884e0e0b8348b84c300a2989",
           "defaultEnabled": false
         }
-      ]
+      ],
+      "gazeEyes": [],
+      "gazeHead": {
+        "node": "MhBone_003",
+        "forward": [
+          0,
+          0.2599,
+          0.965636
+        ],
+        "maxDegrees": 35
+      }
     },
     {
       "id": "em037_00",
@@ -295,7 +365,17 @@
       "displacementDefault": true,
       "cameraFollowDefault": false,
       "mods": [],
-      "hiddenNodes": []
+      "hiddenNodes": [],
+      "gazeEyes": [],
+      "gazeHead": {
+        "node": "MhBone_003",
+        "forward": [
+          0,
+          0.230265,
+          0.973128
+        ],
+        "maxDegrees": 35
+      }
     },
     {
       "id": "em046_00",
@@ -359,6 +439,26 @@
             "L_EyelidU",
             "L_Membrane"
           ]
+        }
+      ],
+      "gazeEyes": [
+        {
+          "node": "L_EyeBall",
+          "forward": [
+            0.02955,
+            0.024494,
+            0.999263
+          ],
+          "maxDegrees": 35
+        },
+        {
+          "node": "R_EyeBall",
+          "forward": [
+            -0.02955,
+            0.024494,
+            0.999263
+          ],
+          "maxDegrees": 35
         }
       ]
     },
@@ -851,7 +951,17 @@
             1
           ]
         }
-      ]
+      ],
+      "gazeEyes": [],
+      "gazeHead": {
+        "node": "MhBone_003",
+        "forward": [
+          -0.00056,
+          0.433415,
+          0.901194
+        ],
+        "maxDegrees": 35
+      }
     },
     {
       "id": "em057_00",
@@ -885,7 +995,27 @@
       "displacementDefault": true,
       "cameraFollowDefault": false,
       "mods": [],
-      "hiddenNodes": []
+      "hiddenNodes": [],
+      "gazeEyes": [
+        {
+          "node": "MhBone_030",
+          "forward": [
+            0.000084,
+            -0.000051,
+            1
+          ],
+          "maxDegrees": 35
+        },
+        {
+          "node": "MhBone_031",
+          "forward": [
+            -0.000084,
+            -0.000051,
+            1
+          ],
+          "maxDegrees": 35
+        }
+      ]
     },
     {
       "id": "em057_01",
@@ -921,7 +1051,27 @@
       "mods": [],
       "hiddenNodes": [],
       "variantOf": "em057_00",
-      "defaultAnimation": "MAIN | em057_00 | 0003"
+      "defaultAnimation": "MAIN | em057_00 | 0003",
+      "gazeEyes": [
+        {
+          "node": "MhBone_030",
+          "forward": [
+            0.000084,
+            -0.000051,
+            1
+          ],
+          "maxDegrees": 35
+        },
+        {
+          "node": "MhBone_031",
+          "forward": [
+            -0.000084,
+            -0.000051,
+            1
+          ],
+          "maxDegrees": 35
+        }
+      ]
     },
     {
       "id": "em058_00",
@@ -956,7 +1106,17 @@
       "loopDefault": true,
       "displacementDefault": true,
       "cameraFollowDefault": false,
-      "mods": []
+      "mods": [],
+      "gazeEyes": [],
+      "gazeHead": {
+        "node": "Head_00",
+        "forward": [
+          0,
+          0.122542,
+          0.992463
+        ],
+        "maxDegrees": 35
+      }
     },
     {
       "id": "em082_00",
@@ -1024,6 +1184,26 @@
             "L_EyelidL",
             "L_Membrane"
           ]
+        }
+      ],
+      "gazeEyes": [
+        {
+          "node": "L_Eyeball",
+          "forward": [
+            0.986845,
+            0.161299,
+            0.010962
+          ],
+          "maxDegrees": 35
+        },
+        {
+          "node": "R_Eyeball",
+          "forward": [
+            0.079424,
+            0.31392,
+            0.946121
+          ],
+          "maxDegrees": 35
         }
       ]
     },
@@ -1099,7 +1279,17 @@
       "games": [
         "怪物猎人：崛起"
       ],
-      "species": "古龙种"
+      "species": "古龙种",
+      "gazeEyes": [],
+      "gazeHead": {
+        "node": "Head_00",
+        "forward": [
+          0,
+          -0.081446,
+          0.996678
+        ],
+        "maxDegrees": 35
+      }
     },
     {
       "id": "em086_08",
@@ -1352,7 +1542,17 @@
       ],
       "iconFile": "Risen_Valstrax_Icon.png",
       "iconSize": 114950,
-      "iconSha": "9b2c825247ef64ccc70f258caaf353c03b81d86f4276222c8a8eb5420521fe44"
+      "iconSha": "9b2c825247ef64ccc70f258caaf353c03b81d86f4276222c8a8eb5420521fe44",
+      "gazeEyes": [],
+      "gazeHead": {
+        "node": "Head_00",
+        "forward": [
+          0,
+          -0.081446,
+          0.996678
+        ],
+        "maxDegrees": 35
+      }
     },
     {
       "id": "em103_00",
@@ -1386,7 +1586,17 @@
       "displacementDefault": true,
       "cameraFollowDefault": false,
       "mods": [],
-      "hiddenNodes": []
+      "hiddenNodes": [],
+      "gazeEyes": [],
+      "gazeHead": {
+        "node": "MhBone_003",
+        "forward": [
+          0,
+          0.016699,
+          0.999861
+        ],
+        "maxDegrees": 35
+      }
     },
     {
       "id": "em103_05",
@@ -1437,7 +1647,17 @@
       "file": "RuinerNergigante_All_Actions_SteelSpikes.glb",
       "size": 144095512,
       "sha": "2d4393eb68d6adaff69f7ed1d1f37c6cf1a961e7ab1880a8d98ea48ccd7d9007",
-      "defaultAnimation": "MAIN | em103_00 | 0003"
+      "defaultAnimation": "MAIN | em103_00 | 0003",
+      "gazeEyes": [],
+      "gazeHead": {
+        "node": "MhBone_003",
+        "forward": [
+          0,
+          0.016699,
+          0.999861
+        ],
+        "maxDegrees": 35
+      }
     },
     {
       "id": "em104_00",
@@ -1853,7 +2073,17 @@
         }
       ],
       "hiddenNodes": [],
-      "defaultAnimation": "MAIN | em104_00 | 0001"
+      "defaultAnimation": "MAIN | em104_00 | 0001",
+      "gazeEyes": [],
+      "gazeHead": {
+        "node": "MhBone_003",
+        "forward": [
+          0,
+          0.089284,
+          0.996006
+        ],
+        "maxDegrees": 35
+      }
     },
     {
       "id": "em105_00",
@@ -2125,7 +2355,17 @@
           "surfaceStateFrom": "critical_glow"
         }
       ],
-      "hiddenNodes": []
+      "hiddenNodes": [],
+      "gazeEyes": [],
+      "gazeHead": {
+        "node": "MhBone_003",
+        "forward": [
+          0,
+          0.173648,
+          0.984808
+        ],
+        "maxDegrees": 35
+      }
     },
     {
       "id": "em111_00",
@@ -2184,7 +2424,17 @@
         }
       ],
       "hiddenNodes": [],
-      "defaultAnimation": "MAIN | em111_00 | 0003"
+      "defaultAnimation": "MAIN | em111_00 | 0003",
+      "gazeEyes": [],
+      "gazeHead": {
+        "node": "MhBone_003",
+        "forward": [
+          0,
+          0.028931,
+          0.999581
+        ],
+        "maxDegrees": 35
+      }
     },
     {
       "id": "em111_05",
@@ -2252,7 +2502,17 @@
       ],
       "hiddenNodes": [],
       "variantOf": "em111_00",
-      "defaultAnimation": "MAIN | em111_00 | 0003"
+      "defaultAnimation": "MAIN | em111_00 | 0003",
+      "gazeEyes": [],
+      "gazeHead": {
+        "node": "MhBone_003",
+        "forward": [
+          0,
+          0.028931,
+          0.999581
+        ],
+        "maxDegrees": 35
+      }
     },
     {
       "id": "em124_00",
@@ -2368,7 +2628,17 @@
         "LOD_0_Group_1_Sub_11__Ch_EM124_ice",
         "LOD_0_Group_1_Sub_12__Ch_EM124_ice",
         "LOD_0_Group_1_Sub_13__Ch_EM124_ice"
-      ]
+      ],
+      "gazeEyes": [],
+      "gazeHead": {
+        "node": "MhBone_003",
+        "forward": [
+          0,
+          0.161227,
+          0.986917
+        ],
+        "maxDegrees": 35
+      }
     },
     {
       "id": "em125_00",
@@ -2454,7 +2724,17 @@
         }
       ],
       "hiddenNodes": [],
-      "defaultAnimation": "MAIN | em125_00 | 0001"
+      "defaultAnimation": "MAIN | em125_00 | 0001",
+      "gazeEyes": [],
+      "gazeHead": {
+        "node": "MhBone_003",
+        "forward": [
+          0,
+          0.145621,
+          0.98934
+        ],
+        "maxDegrees": 35
+      }
     },
     {
       "id": "em132_05",
@@ -2520,7 +2800,17 @@
           "refraction": false,
           "defaultEnabled": false
         }
-      ]
+      ],
+      "gazeEyes": [],
+      "gazeHead": {
+        "node": "Head_00",
+        "forward": [
+          0,
+          0.631083,
+          0.775715
+        ],
+        "maxDegrees": 35
+      }
     },
     {
       "id": "em156_00",
@@ -2562,7 +2852,27 @@
         "size": 693101,
         "sha": "48604f8d66d59e4efaa69bb4fca6eac69c1192444dee8b099d9ad9b279c31c58",
         "baseSha": "c94a924b70eda5aa55409704dab1cb08516f586b4a7bcc94719c11e7c9e2f6d2"
-      }
+      },
+      "gazeEyes": [
+        {
+          "node": "L_Eyeball",
+          "forward": [
+            0.064045,
+            -0.012541,
+            0.997868
+          ],
+          "maxDegrees": 35
+        },
+        {
+          "node": "R_Eyeball",
+          "forward": [
+            -0.064045,
+            -0.012541,
+            0.997868
+          ],
+          "maxDegrees": 35
+        }
+      ]
     },
     {
       "id": "em160_00",
@@ -2604,7 +2914,27 @@
         "size": 983725,
         "sha": "2e73aae816f88127da602c6bdfd4e7258bffea53e1b5347160a6180326b48151",
         "baseSha": "1363cf09f5f5ca75bebe00ec561ee6d78901cf025ec7926e3111c9207c64dcfd"
-      }
+      },
+      "gazeEyes": [
+        {
+          "node": "L_Eyeball",
+          "forward": [
+            0.517355,
+            0.067607,
+            0.853096
+          ],
+          "maxDegrees": 35
+        },
+        {
+          "node": "R_Eyeball",
+          "forward": [
+            -0.517355,
+            0.067607,
+            0.853096
+          ],
+          "maxDegrees": 35
+        }
+      ]
     },
     {
       "id": "em160_50",
@@ -2647,7 +2977,27 @@
         "sha": "6eb58b6abdc3cce5c1c00f8d2648196e345dc1470154aec1189a6a0c91f18e77",
         "baseSha": "0a79ee0e5c405f2572f8aed60573c64257d6842b9b0d97b6e5742b253617a786"
       },
-      "variantOf": "em160_00"
+      "variantOf": "em160_00",
+      "gazeEyes": [
+        {
+          "node": "L_Eyeball",
+          "forward": [
+            0.517347,
+            0.067635,
+            0.853099
+          ],
+          "maxDegrees": 35
+        },
+        {
+          "node": "R_Eyeball",
+          "forward": [
+            -0.517347,
+            0.067635,
+            0.853099
+          ],
+          "maxDegrees": 35
+        }
+      ]
     }
   ]
 }
