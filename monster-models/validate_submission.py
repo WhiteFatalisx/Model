@@ -113,6 +113,9 @@ def validate_mode_pairs(modes):
 def validate_emission_inheritance(modes):
     by_id={m["id"]:m for m in modes}
     for receiver in modes:
+        if "inheritSharedAtlas" in receiver:
+            require(receiver.get("kind")=="mesh" and type(receiver["inheritSharedAtlas"]) is bool,"inheritSharedAtlas must be a boolean on mesh modes")
+            if receiver["inheritSharedAtlas"]:require("inheritEmissiveFrom" in receiver,"shared atlas requires emission donor")
         if "inheritEmissiveFrom" not in receiver:continue
         key=receiver["inheritEmissiveFrom"]
         require(isinstance(key,str) and re.fullmatch(r"[a-z0-9][a-z0-9_-]{0,31}",key),"invalid emission donor id")
