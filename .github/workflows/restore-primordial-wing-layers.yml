@@ -1,0 +1,69 @@
+name: Restore Primordial Malzeno wing layers
+on:
+  push:
+    paths:
+      - '.github/workflows/restore-primordial-wing-layers.yml'
+permissions:
+  contents: write
+jobs:
+  restore-wing-layers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Restore exact matching body tracks
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p primordialfix
+          curl -fLsS --retry 2 'https://github.com/WhiteFatalisx/Model/releases/download/elder-models-2026-12-22/Primordial_Malzeno_All_Compat_Unpowered.glb' -o primordialfix/original.glb
+          echo '5895c3e8a9f6151e0fda73896a3b87f6b146ee62d6e8885a059c712541ba80d9  primordialfix/original.glb' | sha256sum -c -
+          cat > primordialfix/merge_wing.py <<'PY'
+          import json,struct,re,hashlib,sys,copy
+          from pathlib import Path
+          source=Path(sys.argv[1]); destination=Path(sys.argv[2])
+          with source.open('rb') as f:
+           magic,ver,size,jlen,jtype=struct.unpack('<4sIIII',f.read(20));assert magic==b'glTF' and ver==2 and size==source.stat().st_size and jtype==0x4e4f534a
+           doc=json.loads(f.read(jlen));binchunk=f.read()
+          assert len(binchunk)>=8 and struct.unpack('<I',binchunk[4:8])[0]==0x004e4942
+          A=doc['animations'];by={a['name']:a for a in A}
+          assert len(A)==len(by)==1435
+          merged=[];unmatched=[];already_full=[]
+          for a in A:
+           m=re.match(r'em132_05_2([0-9]) \| (.*)_w(.*)$',a['name'])
+           if not m:continue
+           thiskeys={(c['target']['node'],c['target']['path']) for c in a['channels']}
+           targets={doc['nodes'][n]['name'] for n,p in thiskeys}
+           if not all(re.match(r'[LR]_(Wing|Film)',n) for n in targets):
+            already_full.append(a['name']);continue
+           target=f'em132_05_0{m.group(1)} | {m.group(2)}{m.group(3)}'
+           b=by.get(target)
+           if not b:unmatched.append(a['name']);continue
+           # Original wing track is authoritative for all channels it supplies.
+           samples={};before=len(a['channels'])
+           for c in b['channels']:
+            key=c['target']['node'],c['target']['path']
+            if key in thiskeys:continue
+            sid=c['sampler']
+            if sid not in samples:
+             samples[sid]=len(a['samplers']);a['samplers'].append(copy.deepcopy(b['samplers'][sid]))
+            x=copy.deepcopy(c);x['sampler']=samples[sid];a['channels'].append(x)
+            thiskeys.add(key)
+           assert any(doc['nodes'][n].get('name')=='Head_00' for n,p in thiskeys),a['name']
+           assert len(thiskeys)==len(a['channels'])
+           merged.append((a['name'],target,before,len(a['channels'])))
+          assert (len(merged),len(unmatched),len(already_full))==(536,4,8),(len(merged),len(unmatched),len(already_full))
+          raw=json.dumps(doc,ensure_ascii=False,separators=(',',':')).encode();raw+=b' '*((-len(raw))%4)
+          size=20+len(raw)+len(binchunk)
+          with destination.open('wb') as o:
+           o.write(struct.pack('<4sIIII',b'glTF',2,size,len(raw),0x4e4f534a));o.write(raw);o.write(binchunk)
+          Path('primordialfix/merge_report.json').write_text(json.dumps(dict(merged=merged,unmatched=unmatched,already_full=already_full),ensure_ascii=False,indent=2))
+          print('Merged:',len(merged),'unmatched:',unmatched,'complete retained:',len(already_full),'bytes:',size)
+          PY
+          python3 primordialfix/merge_wing.py primordialfix/original.glb primordialfix/Primordial_Malzeno_All_Actions_WingLayers.glb
+          echo 'b376c82efb58cea73ca809728cd326f36e624f10cbc0ad64358fe31df36cab4d  primordialfix/Primordial_Malzeno_All_Actions_WingLayers.glb' | sha256sum -c -
+      - name: Upload verified revised model
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload elder-models-2026-12-22 primordialfix/Primordial_Malzeno_All_Actions_WingLayers.glb --repo WhiteFatalisx/Model
