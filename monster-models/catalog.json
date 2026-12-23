@@ -7173,7 +7173,7 @@
           "games": [
             "怪物猎人：荒野"
           ],
-          "detail": "原始模型与实际骨骼动作；游戏实时IK、镜像别名和物理求解未移植",
+          "detail": "未完成",
           "releaseTag": "seikret-wilds-v1",
           "file": "Seikret_All_Actions.glb",
           "size": 145038712,
@@ -13297,7 +13297,7 @@
           "games": [
             "怪物猎人：荒野"
           ],
-          "detail": "原始幼体模型与实际骨骼动作；游戏实时脚部IK、物理和镜像别名未移植",
+          "detail":"小鹭鹰鸡",
           "releaseTag": "seikret-wilds-v1",
           "file": "SeikretJuvenile_All_Actions.glb",
           "size": 17309820,
