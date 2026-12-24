@@ -3,7 +3,7 @@
   "models": [
     {
       "id": "em071_00",
-      "sha": "a071cb991bf7e4a5fa23dc0805b84166d0c41408c597dbf179bb970947e7b466",
+      "sha": "9c40838be8e381aa312e102d481f8a6aa3d5864f03e684c422336b3b382bdbaa",
       "ambientLux": 38000,
       "cameraAnchor": "Cog",
       "cameraFollowDefault": false,
@@ -30,9 +30,17 @@
       "defaultAnimation": "MAIN | em071_00_00 | 0001 | em071_00_00001_Loop",
       "displacementDefault": true,
       "fillLux": 24000,
+      "furCoverage": {
+        "baseSha": "9c40838be8e381aa312e102d481f8a6aa3d5864f03e684c422336b3b382bdbaa",
+        "materials": [
+          "valstrax.furCoverage.v1.em071_fur01",
+          "valstrax.furCoverage.v1.em071_fur02"
+        ],
+        "schema": 1
+      },
       "hiddenNodes": [],
       "inlineDisplacement": {
-        "baseSha": "a071cb991bf7e4a5fa23dc0805b84166d0c41408c597dbf179bb970947e7b466",
+        "baseSha": "9c40838be8e381aa312e102d481f8a6aa3d5864f03e684c422336b3b382bdbaa",
         "nodes": [
           "Root"
         ]
@@ -43,7 +51,7 @@
     },
     {
       "id": "em071_05",
-      "sha": "5907f3ffc1c3433625d47d4e90b5b599b6c814b5646b13b9488de55ae490566f",
+      "sha": "74cab28fef69fb2ffe52c59d164fc8183dc5ac3ed08220c3ce929f28acc3f6b8",
       "ambientLux": 38000,
       "cameraAnchor": "Cog",
       "cameraFollowDefault": false,
@@ -70,9 +78,17 @@
       "defaultAnimation": "MAIN | em071_05_00 | 0001 | em071_00_00001_Loop",
       "displacementDefault": true,
       "fillLux": 24000,
+      "furCoverage": {
+        "baseSha": "74cab28fef69fb2ffe52c59d164fc8183dc5ac3ed08220c3ce929f28acc3f6b8",
+        "materials": [
+          "valstrax.furCoverage.v1.em071_fur01",
+          "valstrax.furCoverage.v1.em071_fur02"
+        ],
+        "schema": 1
+      },
       "hiddenNodes": [],
       "inlineDisplacement": {
-        "baseSha": "5907f3ffc1c3433625d47d4e90b5b599b6c814b5646b13b9488de55ae490566f",
+        "baseSha": "74cab28fef69fb2ffe52c59d164fc8183dc5ac3ed08220c3ce929f28acc3f6b8",
         "nodes": [
           "Root"
         ]

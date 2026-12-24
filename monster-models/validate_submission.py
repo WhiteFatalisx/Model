@@ -7,6 +7,7 @@ from validate_attachments import validate_attachments
 from validate_body_profiles import validate_body_profiles, validate_no_shadow, validate_native_physics
 from validate_attachments import doc as physics_doc
 from validate_eye_visibility import validate_eye_visibility
+from validate_fur_coverage import validate_fur_coverage
 
 
 def require(ok, msg):
@@ -747,6 +748,7 @@ def validate_forms(models, full_catalog=False):
         validate_preview_layers(r)
         validate_preview_scale(r)
         validate_inline_displacement(r)
+        validate_fur_coverage(r)
         validate_motion_upgrade(r)
         validate_emission_inheritance(r.get("mods", []))
         for mode in r.get("mods", []):
@@ -861,6 +863,7 @@ def row(root, r):
     validate_preview_layers(r, j, clips)
     validate_preview_scale(r, j, clips)
     validate_inline_displacement(r, p)
+    validate_fur_coverage(r, p)
     validate_motion_upgrade(r, root, p)
     modes = set()
     for mode in r.get("mods", []):

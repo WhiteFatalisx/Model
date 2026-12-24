@@ -3,7 +3,7 @@
   "models": [
     {
       "id": "em026_00",
-      "sha": "ca604f752c71c6e6a7e4fc69a3fc8e5761d7435e40f837ac5969b52d5d8075d5",
+      "sha": "0e3454e33add9c567a3b5fb0824ebe4fe2ed47609c0b029d925c261e0317350a",
       "ambientLux": 38000,
       "cameraAnchor": "MhBone_000",
       "cameraFollowDefault": false,
@@ -19,13 +19,13 @@
       "loopDefault": true,
       "mods": [],
       "physics": {
-        "assetSha": "ca604f752c71c6e6a7e4fc69a3fc8e5761d7435e40f837ac5969b52d5d8075d5",
+        "assetSha": "0e3454e33add9c567a3b5fb0824ebe4fe2ed47609c0b029d925c261e0317350a",
         "defaultEnabled": true,
-        "file": "Lunastra_HairPhysics.json",
+        "file": "Lunastra_HairPhysics_NativeHairMask_Tail.json",
         "releaseTag": "lunastra-world-2026-12-24",
         "schema": 1,
-        "sha": "6b2a0c74ec8b26bad7c987a0eb673c61618c3abe5ae7be501cafa708426a46ee",
-        "size": 16136
+        "sha": "899d179f71b391493d43eb78f07913755dee2d904e5d20f2122dfbb64902788a",
+        "size": 24294
       }
     }
   ]

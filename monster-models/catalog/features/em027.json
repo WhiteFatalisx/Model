@@ -3,7 +3,7 @@
   "models": [
     {
       "id": "em027_00",
-      "sha": "b877ebfd51912c0decfd73e991ff89fea52c8a07e40d150f0ff226eeec515628",
+      "sha": "a59942eaa74a63379bc5b95c694315d027720e0417be8e1e18f85dad81f6dd93",
       "ambientLux": 38000,
       "cameraAnchor": "MhBone_000",
       "cameraFollowDefault": false,
@@ -19,13 +19,13 @@
       "loopDefault": true,
       "mods": [],
       "physics": {
-        "assetSha": "b877ebfd51912c0decfd73e991ff89fea52c8a07e40d150f0ff226eeec515628",
+        "assetSha": "a59942eaa74a63379bc5b95c694315d027720e0417be8e1e18f85dad81f6dd93",
         "defaultEnabled": true,
-        "file": "Teostra_HairPhysics.json",
+        "file": "Teostra_HairPhysics_NativeHairMask_Tail.json",
         "releaseTag": "teostra-world-2026-12-24",
         "schema": 1,
-        "sha": "47d7b5d549055355c4d0f59160dc58a2d168b7555e40165d9c850288888a7007",
-        "size": 24139
+        "sha": "fb3f853e846a5adbe680845cf90b3f8a0191f2ba027ef2ee3a47239978f7764d",
+        "size": 28265
       }
     }
   ]

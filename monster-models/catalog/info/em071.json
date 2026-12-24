@@ -18,9 +18,9 @@
       "iconSize": 123139,
       "iconSha": "2d6227315bf305a122900b25a35f272b3a40dc4915df25a6ca5f2470590b02f0",
       "releaseTag": "gore-magala-sunbreak-2026-12-24",
-      "file": "Gore_Magala_Sunbreak_All_Actions_FurCorrected_384.glb",
-      "size": 105586140,
-      "sha": "a071cb991bf7e4a5fa23dc0805b84166d0c41408c597dbf179bb970947e7b466"
+      "file": "Gore_Magala_Sunbreak_All_Actions_FurCoverageV1.glb",
+      "size": 118905124,
+      "sha": "9c40838be8e381aa312e102d481f8a6aa3d5864f03e684c422336b3b382bdbaa"
     },
     {
       "id": "em071_05",
@@ -40,9 +40,9 @@
       "iconSize": 125906,
       "iconSha": "53295a6f9e52dbd0131d54956c4b57e8f332e7495c8e9f553d4a9b5b4a0b2a92",
       "releaseTag": "gore-magala-sunbreak-2026-12-24",
-      "file": "Chaotic_Gore_Magala_Sunbreak_All_Actions_FurCorrected_384.glb",
-      "size": 138183340,
-      "sha": "5907f3ffc1c3433625d47d4e90b5b599b6c814b5646b13b9488de55ae490566f"
+      "file": "Chaotic_Gore_Magala_Sunbreak_All_Actions_FurCoverageV1.glb",
+      "size": 151767120,
+      "sha": "74cab28fef69fb2ffe52c59d164fc8183dc5ac3ed08220c3ce929f28acc3f6b8"
     }
   ]
 }

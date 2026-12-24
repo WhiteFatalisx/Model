@@ -542,3 +542,7 @@ prefab 无 socket 且 relative transform 真等于原根坐标时，才可写 pa
 - 独立模型可使用顶层 `physics` 描述符：`schema:1, assetSha, releaseTag, file, size, sha, defaultEnabled`。配置为同仓库 Release 内不超过 65536 字节的 JSON，须完整校验后再更新指针。拒绝模型 SHA、骨架关系、源配置或动画通道不匹配。带 `allowConstantAuthored` 的独立配置须校验原动画所有目标骨骼含终端的旋转与缩放键在各个动作内恒定、无平移通道；不得覆盖变化的原始动作。源参数重建不等于复制原游戏物理解算器，碰撞及未知参数不得编造。
 - 功能描述符均位于对应 EM 的 features JSON，不更改信息索引字段、不新增不兼容的 `mods.kind`。基础 GLB 变更后必须重新验证各项 SHA 绑定的功能。
 - 同一怪物的不同作品模型保持各自真实模型 ID、SHA、下载缓存与同作品变种关系。`editions.json` 是独立展示分组文件，`schema:1`、`models` 数组项含 `id/family/edition`。family 为已存在且自映射的稳定根模型 ID，不按名称或外观推断作品来源；新增作品版本不得覆盖旧模型 ID。旧客户端忽略该文件。使用 `python monster-models/validate_editions.py monster-models/catalog.json monster-models/editions.json` 校验。
+
+## 毛发覆盖材质
+
+`furCoverage` 为可选的本地渲染能力声明，只填写 schema=1、实际 GLB 的 baseSha 以及 1–8 个唯一、真实的标记材质名称。标记材质使用 `valstrax.furCoverage.v1.` 前缀、extras.valstraxFurCoverage=1、MASK/alphaCutoff=0.5；覆盖值保留于内嵌 RGBA PNG 的 alpha，不把透明范围扩大为普通不透明材质。验证实际 GLB 材质参数、UV1 覆盖贴图、UV0 法线、受支持的顶点和内嵌纹理。仅调用客户端预编译的固定实现；不从远程加载 shader 代码或任意着色参数。旧客户端按原 MASK 处理。不推测未还原的源游戏动态特效。资产更新必须重新校验 SHA 绑定的物理、位移与覆盖配置，保持其它目录信息。
