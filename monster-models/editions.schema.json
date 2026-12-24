@@ -1,0 +1,12 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"Valstrax model edition grouping sidecar",
+ "type":"object","additionalProperties":false,"required":["schema","models"],
+ "properties":{
+   "schema":{"const":1},
+   "models":{"type":"array","maxItems":256,"items":{"type":"object","additionalProperties":false,"required":["id","family","edition"],
+     "properties":{"id":{"$ref":"#/$defs/modelId"},"family":{"$ref":"#/$defs/modelId"},
+      "edition":{"enum":["world","rise","wilds","mh1","portable","mh2","p2","p2g","tri","p3","mh3u","mh4","mh4u","gen","genultimate","frontier","online"]}}}}
+ },
+ "$defs":{"modelId":{"type":"string","pattern":"^(?:em[0-9]{3,5}_[a-z0-9]{1,20}|ch[0-9]{2,5}(?:_[a-z0-9]{1,20}){0,2})$"}}
+}

@@ -536,3 +536,11 @@ prefab 无 socket 且 relative transform 真等于原根坐标时，才可写 pa
 本机配色 JSON 版本 1，包含 `version/model/revision/outfit/outfitRevision/colours` 六字段；revision 为 64 位十六进制 SHA，独立身体缺省时 outfitRevision 可为空；colours 为全部实际颜色槽的 `#RRGGBB`，无额外字段，最大 16384 字符。原始贴图、当前身体与装备不因默认颜色恢复而被修改。配色仅在真实外观控制配置存在时提供。
 
 实际转换与验证见 [渲染规范](../docs/rendering/FIRE_CARDS.md)、[物理规范](../docs/physics/SOURCE_PHYSICS.md)、[预览缩放](../docs/rendering/PREVIEW_SCALE.md)、[动作验证](../docs/validation/VALIDATION_20261224_ACTIONS.md)、[材质验证](../docs/validation/SEIKRET_MATERIALS.md)。普通用户操作见 [使用手册](../docs/USER_GUIDE.md)。
+
+## 可选原始模型功能
+
+- `eyeVisibility` 绑定当前 GLB 的 `baseSha`。`openNodes` 和 `closedNodes` 仅填原模型的独立眼睑网格；闭眼网格同时列入 `hiddenNodes`，旧客户端保持默认睁眼。两个集合不得重叠或与 MOD、换装及其他状态控制冲突。按源动画完整名称、原始帧率 `sourceFps` 和闭眼帧区间 `clips` 编写；区间不得超过实际动画。不得推测未验证的动画名称、闭眼时机或眼睑结构。可选 `blinkPattern` 仅接受原游戏已验证的两组时长参数，由用户主动开启，默认不替代原始动画状态。
+- `visibilityModes` 适用于基础 GLB 已有的可移除网格。每项使用 `id/title/baseSha/hideNodes/defaultEnabled`；SHA 等于当前基础 GLB，隐藏集合包含 1–128 个唯一实际网格。不得隐藏静态隐藏节点、动态眼部、其他 MOD 或可替换身体控制的部件。切换仅改变原模型网格的可见性，可恢复原部件；不增加虚构模型附件。旧客户端忽略此独立功能字段。
+- 独立模型可使用顶层 `physics` 描述符：`schema:1, assetSha, releaseTag, file, size, sha, defaultEnabled`。配置为同仓库 Release 内不超过 65536 字节的 JSON，须完整校验后再更新指针。拒绝模型 SHA、骨架关系、源配置或动画通道不匹配。带 `allowConstantAuthored` 的独立配置须校验原动画所有目标骨骼含终端的旋转与缩放键在各个动作内恒定、无平移通道；不得覆盖变化的原始动作。源参数重建不等于复制原游戏物理解算器，碰撞及未知参数不得编造。
+- 功能描述符均位于对应 EM 的 features JSON，不更改信息索引字段、不新增不兼容的 `mods.kind`。基础 GLB 变更后必须重新验证各项 SHA 绑定的功能。
+- 同一怪物的不同作品模型保持各自真实模型 ID、SHA、下载缓存与同作品变种关系。`editions.json` 是独立展示分组文件，`schema:1`、`models` 数组项含 `id/family/edition`。family 为已存在且自映射的稳定根模型 ID，不按名称或外观推断作品来源；新增作品版本不得覆盖旧模型 ID。旧客户端忽略该文件。使用 `python monster-models/validate_editions.py monster-models/catalog.json monster-models/editions.json` 校验。

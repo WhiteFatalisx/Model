@@ -1189,6 +1189,19 @@
           },
           "motionUpgrade": {
             "$ref": "#/$defs/motionUpgrade"
+          },
+          "eyeVisibility": {
+            "$ref": "#/$defs/eyeVisibility"
+          },
+          "physics": {
+            "$ref": "#/$defs/nativePhysicsRef"
+          },
+          "visibilityModes": {
+            "type": "array",
+            "maxItems": 16,
+            "items": {
+              "$ref": "#/$defs/visibilityMode"
+            }
           }
         }
       }
@@ -2351,6 +2364,19 @@
         },
         "motionUpgrade": {
           "$ref": "#/$defs/motionUpgrade"
+        },
+        "eyeVisibility": {
+          "$ref": "#/$defs/eyeVisibility"
+        },
+        "physics": {
+          "$ref": "#/$defs/nativePhysicsRef"
+        },
+        "visibilityModes": {
+          "type": "array",
+          "maxItems": 16,
+          "items": {
+            "$ref": "#/$defs/visibilityMode"
+          }
         }
       },
       "oneOf": [
@@ -3639,6 +3665,137 @@
             "minLength": 1,
             "maxLength": 120
           }
+        }
+      }
+    },
+    "eyeVisibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "baseSha",
+        "openNodes",
+        "closedNodes",
+        "sourceFps",
+        "clips"
+      ],
+      "properties": {
+        "baseSha": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "openNodes": {
+          "type": "array",
+          "maxItems": 16,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/eyeVisibilityNode"
+          }
+        },
+        "closedNodes": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 16,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/eyeVisibilityNode"
+          }
+        },
+        "sourceFps": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 240
+        },
+        "clips": {
+          "type": "object",
+          "minProperties": 1,
+          "maxProperties": 128,
+          "propertyNames": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 180
+          },
+          "additionalProperties": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 128,
+            "items": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 240000
+              }
+            }
+          }
+        },
+        "blinkPattern": {
+          "oneOf": [
+            {
+              "const": {
+                "index": 0,
+                "closeMin": 0.1,
+                "closeMax": 0.2,
+                "openMin": 1,
+                "openMax": 3
+              }
+            },
+            {
+              "const": {
+                "index": 1,
+                "closeMin": 0.05,
+                "closeMax": 0.1,
+                "openMin": 25,
+                "openMax": 30
+              }
+            }
+          ]
+        }
+      }
+    },
+    "eyeVisibilityNode": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 119
+    },
+    "visibilityMode": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "baseSha",
+        "hideNodes"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9_-]{0,31}$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 48
+        },
+        "baseSha": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "hideNodes": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 128,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          }
+        },
+        "defaultEnabled": {
+          "type": "boolean",
+          "default": false
         }
       }
     }

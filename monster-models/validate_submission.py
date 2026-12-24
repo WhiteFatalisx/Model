@@ -4,7 +4,9 @@ import argparse, hashlib, json, mmap, struct, re, math
 from pathlib import Path
 from validate_appearance import validate_appearance
 from validate_attachments import validate_attachments
-from validate_body_profiles import validate_body_profiles, validate_no_shadow
+from validate_body_profiles import validate_body_profiles, validate_no_shadow, validate_native_physics
+from validate_attachments import doc as physics_doc
+from validate_eye_visibility import validate_eye_visibility
 
 
 def require(ok, msg):
@@ -707,6 +709,9 @@ def validate_forms(models, full_catalog=False):
         validate_appearance(r)
         validate_attachments(r)
         validate_no_shadow(r)
+        validate_native_physics(r,r["sha"],"body_0000")
+        validate_eye_visibility(r)
+        validate_visibility_modes(r)
         validate_body_profiles(r, validate_appearance=validate_appearance)
         validate_gaze(r)
         validate_camera_targets(r)
@@ -765,12 +770,45 @@ def validate_forms(models, full_catalog=False):
         require(parent["file"] != r["file"], "full variants need distinct GLB filenames")
 
 
+def validate_visibility_modes(r, names=None):
+    if "visibilityModes" not in r:
+        return
+    modes = r["visibilityModes"]
+    require(isinstance(modes, list) and len(modes) + len(r.get("mods", [])) <= 16, "visibility mode count")
+    require(not {"bodyProfiles", "bodyConfiguration", "attachments", "bodyAttachments", "attachedSkins", "appearance"} & r.keys(), "visibility mode requires fixed base body")
+    ids = set()
+    reserved = set(r.get("hiddenNodes", []))
+    eyes = r.get("eyeVisibility", {})
+    reserved.update(eyes.get("openNodes", []))
+    reserved.update(eyes.get("closedNodes", []))
+    for m in r.get("mods", []):
+        require(m["kind"] == "mesh", "visibility mode conflicts with legacy ownership")
+        ids.add(m["id"])
+        reserved.update(m.get("hideNodes", []))
+        reserved.update(m.get("showNodes", []))
+    for m in modes:
+        require(isinstance(m, dict) and set(m) <= {"id", "title", "baseSha", "hideNodes", "defaultEnabled"}, "visibility fields")
+        require(re.fullmatch(r"[a-z0-9][a-z0-9_-]{0,31}", m["id"]) and m["id"] not in ids, "visibility identity")
+        ids.add(m["id"])
+        require(isinstance(m["title"], str) and 0 < len(m["title"]) <= 48 and m["title"].strip(), "visibility title")
+        require(m["baseSha"] == r["sha"], "visibility base SHA")
+        require(type(m.get("defaultEnabled", False)) is bool, "visibility default")
+        hide = m["hideNodes"]
+        require(isinstance(hide, list) and 0 < len(hide) <= 128 and all(isinstance(x, str) and 0 < len(x) <= 120 and x.strip() for x in hide), "visibility hideNodes")
+        require(len(set(hide)) == len(hide) and not set(hide) & reserved, "visibility ownership")
+        if names is not None:
+            require(set(hide) <= names.keys(), "unknown visibility renderable")
+            require(set(names.keys()) - set(hide), "cannot hide all base renderables")
+            print("  verified", m["title"], len(hide), "base-only hide")
+
 def row(root, r):
     validate_appearance(r, root, asset)
     validate_attachments(r, root, asset, glb)
     validate_body_profiles(r, root, asset, glb, validate_appearance)
     validate_camera_targets(r)
     p = asset(root, r)
+    if "physics" in r:
+        validate_native_physics(r,r["sha"],"body_0000",root,physics_doc(p),independent_path=p)
     j, m, names, clips = glb(
         p,
         allow_palettes=not r.get("mods"),
@@ -778,6 +816,8 @@ def row(root, r):
     )
     print(r["id"], "bones", len(j), "animations", len(clips), "meshes", len(names))
     validate_no_shadow(r, names)
+    validate_visibility_modes(r, names)
+    validate_eye_visibility(r, p, names)
     if "iconFile" in r:
         asset(root, r, "iconFile", "iconSize", "iconSha", 256 * 1024)
     hidden = set(r.get("hiddenNodes", []))

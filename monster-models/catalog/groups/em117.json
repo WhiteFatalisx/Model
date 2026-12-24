@@ -34,7 +34,37 @@
       "hiddenNodes": [],
       "keyLux": 55000,
       "loopDefault": true,
-      "mods": []
+      "mods": [],
+      "visibilityModes": [
+        {
+          "baseSha": "559f44f3e019ed7ec6c9775334aa7e6c5b435bbf64c627e9f5b980ac5ce110ba",
+          "defaultEnabled": false,
+          "hideNodes": [
+            "LOD_0_Group_100_Sub_59__Ch_EM117_Mt__3",
+            "LOD_0_Group_101_Sub_60__Ch_EM117_Mt__3",
+            "LOD_0_Group_102_Sub_61__Ch_EM117_Mt__3",
+            "LOD_0_Group_103_Sub_62__Ch_EM117_Mt__3",
+            "LOD_0_Group_104_Sub_63__Ch_EM117_Mt__3",
+            "LOD_0_Group_105_Sub_64__Ch_EM117_Mt__3",
+            "LOD_0_Group_106_Sub_65__Ch_EM117_Mt__3",
+            "LOD_0_Group_107_Sub_66__Ch_EM117_Mt__3",
+            "LOD_0_Group_108_Sub_67__Ch_EM117_Mt__3",
+            "LOD_0_Group_10_Sub_51__Ch_EM117_Mt__3",
+            "LOD_0_Group_10_Sub_52__Ch_EM117_Mt__3",
+            "LOD_0_Group_10_Sub_53__Ch_EM117_Mt__3",
+            "LOD_0_Group_10_Sub_54__Ch_EM117_Mt__3",
+            "LOD_0_Group_10_Sub_55__Ch_EM117_Mt__3",
+            "LOD_0_Group_10_Sub_56__Ch_EM117_Mt__3",
+            "LOD_0_Group_10_Sub_57__Ch_EM117_Mt__3",
+            "LOD_0_Group_10_Sub_58__Ch_EM117_Mt__3",
+            "LOD_0_Group_111_Sub_68__Ch_EM117_Mt__3",
+            "LOD_0_Group_112_Sub_69__Ch_EM117_Mt__3",
+            "LOD_0_Group_1_Sub_50__Ch_EM117_Mt__3"
+          ],
+          "id": "shed",
+          "title": "完全脱壳"
+        }
+      ]
     }
   ]
 }

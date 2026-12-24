@@ -17,7 +17,16 @@
       "hiddenNodes": [],
       "keyLux": 55000,
       "loopDefault": true,
-      "mods": []
+      "mods": [],
+      "physics": {
+        "assetSha": "b877ebfd51912c0decfd73e991ff89fea52c8a07e40d150f0ff226eeec515628",
+        "defaultEnabled": true,
+        "file": "Teostra_HairPhysics.json",
+        "releaseTag": "teostra-world-2026-12-24",
+        "schema": 1,
+        "sha": "47d7b5d549055355c4d0f59160dc58a2d168b7555e40165d9c850288888a7007",
+        "size": 24139
+      }
     }
   ]
 }

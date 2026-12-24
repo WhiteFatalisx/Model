@@ -46,6 +46,65 @@
       ],
       "defaultAnimation": "MAIN | em072_00_00 | 0003 | em071_00_00003_Loop",
       "displacementDefault": true,
+      "eyeVisibility": {
+        "baseSha": "8d80685c5fc498adf14e9ae25d0ae9f966e77c2a293cd13b6753b735f64b3c3f",
+        "blinkPattern": {
+          "closeMax": 0.2,
+          "closeMin": 0.1,
+          "index": 0,
+          "openMax": 3,
+          "openMin": 1
+        },
+        "clips": {
+          "MAIN | em072_00_03 | 0018 | em071_00_03018": [
+            [
+              421.0,
+              551.0
+            ]
+          ],
+          "MAIN | em072_00_03 | 0028 | em071_00_03028_Loop": [
+            [
+              0.0,
+              498.0
+            ]
+          ],
+          "MAIN | em072_00_03 | 0078 | em071_00_03078": [
+            [
+              508.0,
+              622.0
+            ]
+          ],
+          "MAIN | em072_00_03 | 0080 | em071_00_03080": [
+            [
+              260.0,
+              310.0
+            ]
+          ],
+          "MAIN | em072_00_03 | 0127 | em071_00_03127": [
+            [
+              270.0,
+              322.0
+            ]
+          ],
+          "MAIN | em072_00_03 | 0150 | em071_00_03150": [
+            [
+              493.0,
+              611.0
+            ]
+          ],
+          "MAIN | em072_00_04 | 0008 | em071_00_04008_Loop": [
+            [
+              0.0,
+              498.0
+            ]
+          ]
+        },
+        "closedNodes": [
+          "Group_90_Sub_0__em072_00_body"
+        ],
+        "openNodes": [],
+        "sourceFps": 60
+      },
       "fillLux": 24000,
       "hiddenNodes": [
         "Group_90_Sub_0__em072_00_body"
@@ -106,6 +165,65 @@
       ],
       "defaultAnimation": "MAIN | em072_08_00 | 0003 | em071_00_00003_Loop",
       "displacementDefault": true,
+      "eyeVisibility": {
+        "baseSha": "54a2c6085783c2430191803ef9488968ea58bfb8c0c9672ccf96933c1e18bbed",
+        "blinkPattern": {
+          "closeMax": 0.2,
+          "closeMin": 0.1,
+          "index": 0,
+          "openMax": 3,
+          "openMin": 1
+        },
+        "clips": {
+          "MAIN | em072_08_03 | 0018 | em071_00_03018": [
+            [
+              421.0,
+              551.0
+            ]
+          ],
+          "MAIN | em072_08_03 | 0028 | em071_00_03028_Loop": [
+            [
+              0.0,
+              498.0
+            ]
+          ],
+          "MAIN | em072_08_03 | 0078 | em071_00_03078": [
+            [
+              508.0,
+              622.0
+            ]
+          ],
+          "MAIN | em072_08_03 | 0080 | em071_00_03080": [
+            [
+              260.0,
+              310.0
+            ]
+          ],
+          "MAIN | em072_08_03 | 0127 | em071_00_03127": [
+            [
+              270.0,
+              322.0
+            ]
+          ],
+          "MAIN | em072_08_03 | 0150 | em071_00_03150": [
+            [
+              493.0,
+              611.0
+            ]
+          ],
+          "MAIN | em072_08_04 | 0008 | em071_00_04008_Loop": [
+            [
+              0.0,
+              498.0
+            ]
+          ]
+        },
+        "closedNodes": [
+          "Group_90_Sub_0__em072_08_body"
+        ],
+        "openNodes": [],
+        "sourceFps": 60
+      },
       "fillLux": 24000,
       "hiddenNodes": [
         "Group_90_Sub_0__em072_08_body"

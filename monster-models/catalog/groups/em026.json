@@ -34,7 +34,16 @@
       "hiddenNodes": [],
       "keyLux": 55000,
       "loopDefault": true,
-      "mods": []
+      "mods": [],
+      "physics": {
+        "assetSha": "ca604f752c71c6e6a7e4fc69a3fc8e5761d7435e40f837ac5969b52d5d8075d5",
+        "defaultEnabled": true,
+        "file": "Lunastra_HairPhysics.json",
+        "releaseTag": "lunastra-world-2026-12-24",
+        "schema": 1,
+        "sha": "6b2a0c74ec8b26bad7c987a0eb673c61618c3abe5ae7be501cafa708426a46ee",
+        "size": 16136
+      }
     }
   ]
 }

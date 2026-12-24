@@ -159,7 +159,49 @@ def validate_no_shadow(item, nodes=None):
         need(set(names) <= set(nodes), "noShadowNodes must resolve to real renderable primitives")
 
 
-def validate_native_physics(item, sha, body, root=None, graph=None, allowed_rest=None):
+def constant_authored(path, graph, targets):
+    """Exact static rotation/scale verification, including terminal nodes."""
+    with path.open("rb") as f, mmap.mmap(f.fileno(), 0, access=mmap.ACCESS_READ) as b:
+        start = 28 + struct.unpack_from("<I", b, 12)[0]
+        cache = {}
+        def values(index, width, time=False):
+            key = (index,width,time)
+            if key in cache:
+                return cache[key]
+            ac=graph["accessors"][index]; view=graph["bufferViews"][ac["bufferView"]]
+            need(ac["componentType"]==5126 and ac["type"]==("SCALAR" if width==1 else "VEC"+str(width))
+                 and not ac.get("sparse") and not ac.get("extensions") and not ac.get("normalized")
+                 and view["buffer"]==0 and not view.get("extensions"), "unsupported authored accessor")
+            ao=ac.get("byteOffset",0); vo=view.get("byteOffset",0)
+            size=view["byteLength"]; stride=view.get("byteStride",4*width); n=ac["count"]
+            need(type(n) is int and 1<=n<=1000000 and 0<=ao and 0<=vo and 4*width<=stride<=252 and stride%4==0
+                 and ao+(n-1)*stride+4*width<=size and start+vo+size<=len(b),"authored bounds")
+            first=None; last=-1
+            for i in range(n):
+                v=struct.unpack_from("<"+"f"*width,b,start+vo+ao+i*stride)
+                need(all(math.isfinite(k) for k in v),"nonfinite authored")
+                if time:
+                    need(v[0]>=0 and (i==0 or v[0]>last),"invalid animation time")
+                    last=v[0]
+                elif first is None:
+                    first=v
+                else:
+                    need(v==first,"changing authored chain channel")
+            cache[key]=n
+            return n
+        for clip in graph.get("animations",[]):
+            for ch in clip.get("channels",[]):
+                t=ch["target"]
+                if t.get("node") not in targets:
+                    continue
+                width={"rotation":4,"scale":3}.get(t["path"])
+                need(width is not None,"unsupported authored chain channel")
+                sam=clip["samplers"][ch["sampler"]]
+                need(sam.get("interpolation","LINEAR") in ("LINEAR","STEP"),"unsupported authored interpolation")
+                need(values(sam["output"],width)==values(sam["input"],1,True),"authored key count")
+
+
+def validate_native_physics(item, sha, body, root=None, graph=None, allowed_rest=None, independent_path=None):
     if "physics" not in item:
         return
     r = item["physics"]
@@ -198,6 +240,8 @@ def validate_native_physics(item, sha, body, root=None, graph=None, allowed_rest
         and x.get("colliders") == [],
         "native physics config bound to exact supported source",
     )
+    opt=x.get("allowConstantAuthored",False)
+    need(type(opt) is bool and (not opt or independent_path is not None),"static authored independent profile only")
     groups = x.get("chains", [])
     need(isinstance(groups, list) and 1 <= len(groups) <= 32, "native physics groups")
     names, parents = indexed(graph)
@@ -238,7 +282,7 @@ def validate_native_physics(item, sha, body, root=None, graph=None, allowed_rest
         )
         driven = set(joints[:-1])
         need(
-            not animated.intersection(ids[:-1])
+            (opt or not animated.intersection(ids[:-1]))
             and (allowed_rest is None or driven <= set(allowed_rest)),
             "native physics overrides authored channel or unmatched rest",
         )
@@ -255,6 +299,8 @@ def validate_native_physics(item, sha, body, root=None, graph=None, allowed_rest
             and all(abs(a * b) <= 100 for a in g["gravity"] for b in g["gravityFactors"]),
             "native physics bounded parameters",
         )
+        if opt:
+            constant_authored(independent_path,graph,set(ids))
         w = worlds(graph, parents)
         pts = [w(i)[12:15] for i in ids]
         for i, l in enumerate(g["lengths"]):
