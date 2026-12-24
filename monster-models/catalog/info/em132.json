@@ -20,6 +20,27 @@
       "file": "Primordial_Malzeno_All_Actions_OriginalIntact.glb",
       "size": 222162056,
       "sha": "4d986222c4f38db4e020fed110fbcbce5f7a35931d9d55241891f814f7eb22e2"
+    },
+    {
+      "id": "em132_00",
+      "em": "em132",
+      "variantOf": "em132_05",
+      "title": "爵银龙",
+      "nameEn": "Malzeno",
+      "nameJa": "メル・ゼナ",
+      "game": "怪物猎人：崛起",
+      "games": [
+        "怪物猎人：崛起"
+      ],
+      "species": "古龙种",
+      "detail": "592 段原版动作（含翅翼局部动作）",
+      "iconFile": "Malzeno_Icon.png",
+      "iconSize": 133414,
+      "iconSha": "46da6af0890979cfb385a96168f50b3aa1e49954ef32f317e0d79d10c3ce10fc",
+      "releaseTag": "malzeno-sunbreak-2026-12-24",
+      "file": "Malzeno_All_Actions_SourceRig.glb",
+      "size": 86866376,
+      "sha": "1e7e4d9c3c599cd4fb70b98dba17e5d9fb48952ad31fff3935f8452b2daea5d3"
     }
   ]
 }

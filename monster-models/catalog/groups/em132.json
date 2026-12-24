@@ -209,6 +209,121 @@
           ]
         }
       ]
+    },
+    {
+      "id": "em132_00",
+      "em": "em132",
+      "variantOf": "em132_05",
+      "title": "爵银龙",
+      "nameEn": "Malzeno",
+      "nameJa": "メル・ゼナ",
+      "game": "怪物猎人：崛起",
+      "games": [
+        "怪物猎人：崛起"
+      ],
+      "species": "古龙种",
+      "detail": "592 段原版动作（含翅翼局部动作）",
+      "iconFile": "Malzeno_Icon.png",
+      "iconSize": 133414,
+      "iconSha": "46da6af0890979cfb385a96168f50b3aa1e49954ef32f317e0d79d10c3ce10fc",
+      "releaseTag": "malzeno-sunbreak-2026-12-24",
+      "file": "Malzeno_All_Actions_SourceRig.glb",
+      "size": 86866376,
+      "sha": "1e7e4d9c3c599cd4fb70b98dba17e5d9fb48952ad31fff3935f8452b2daea5d3",
+      "ambientLux": 38000,
+      "cameraAnchor": "Cog",
+      "cameraFollowDefault": false,
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "defaultAnimation": "MAIN | em132_00_00 | 0001 | em132_00_00001_Loop",
+      "displacementDefault": true,
+      "eyeVisibility": {
+        "baseSha": "1e7e4d9c3c599cd4fb70b98dba17e5d9fb48952ad31fff3935f8452b2daea5d3",
+        "blinkPattern": {
+          "closeMax": 0.2,
+          "closeMin": 0.1,
+          "index": 0,
+          "openMax": 3,
+          "openMin": 1
+        },
+        "clips": {
+          "MAIN | em132_00_03 | 0020 | em132_00_03020": [
+            [
+              388,
+              520
+            ]
+          ],
+          "MAIN | em132_00_03 | 0028 | em132_00_03028": [
+            [
+              179,
+              227
+            ]
+          ],
+          "MAIN | em132_00_03 | 0029 | em132_00_03029_Loop": [
+            [
+              0,
+              174
+            ]
+          ],
+          "MAIN | em132_00_03 | 0036 | em132_00_03036": [
+            [
+              190,
+              400
+            ]
+          ],
+          "MAIN | em132_00_03 | 0044 | em132_00_03044": [
+            [
+              299,
+              394
+            ]
+          ],
+          "MAIN | em132_00_03 | 0047 | em132_00_03047": [
+            [
+              238,
+              294
+            ]
+          ],
+          "MAIN | em132_00_04 | 0038 | em132_00_04038": [
+            [
+              177,
+              235
+            ]
+          ],
+          "MAIN | em132_00_04 | 0039 | em132_00_04039_Loop": [
+            [
+              0,
+              112
+            ]
+          ],
+          "MAIN | em132_00_04 | 0040 | em132_00_04040": [
+            [
+              0,
+              9
+            ]
+          ]
+        },
+        "closedNodes": [
+          "Group_90_Sub_0__em132_body_tex"
+        ],
+        "openNodes": [],
+        "sourceFps": 60
+      },
+      "fillLux": 24000,
+      "hiddenNodes": [
+        "Group_90_Sub_0__em132_body_tex"
+      ],
+      "inlineDisplacement": {
+        "baseSha": "1e7e4d9c3c599cd4fb70b98dba17e5d9fb48952ad31fff3935f8452b2daea5d3",
+        "nodes": [
+          "Root"
+        ]
+      },
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": []
     }
   ]
 }
