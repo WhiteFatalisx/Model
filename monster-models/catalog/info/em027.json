@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em027_00",
+      "em": "em027",
+      "title": "炎王龙",
+      "nameEn": "Teostra",
+      "nameJa": "テオ・テスカトル",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "古龙种",
+      "detail": "388 个原版动作 · 完整体 · 未移植CTC实时物理、原版材质特效及事件",
+      "detailEn": "Original skeletal actions; original real-time CTC, material effects and events not simulated.",
+      "iconFile": "Teostra_Icon_Transparent.png",
+      "iconSize": 130381,
+      "iconSha": "a58038f44cb061d53a94d7a0480762095a08fb658cf86a8701ad99dce0990696",
+      "releaseTag": "teostra-world-2026-12-24",
+      "file": "Teostra_All_Actions.glb",
+      "size": 93378356,
+      "sha": "b877ebfd51912c0decfd73e991ff89fea52c8a07e40d150f0ff226eeec515628"
+    }
+  ]
+}
