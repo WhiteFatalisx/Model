@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em117_00",
+      "em": "em117",
+      "title": "绚辉龙",
+      "nameEn": "Kulve Taroth",
+      "nameJa": "マム・タロト",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "古龙种",
+      "detail": "431 个原版动作 · 完整体 · 未移植CTC实时物理、原版材质特效及事件",
+      "detailEn": "Original skeletal actions; original real-time CTC, material effects and events not simulated.",
+      "iconFile": "KulveTaroth_Icon_Transparent.png",
+      "iconSize": 40582,
+      "iconSha": "e98335999c2482b3a511d0feba3c5be158455baafe16318602b0ffffd91db521",
+      "releaseTag": "kulve-taroth-world-2026-12-24",
+      "file": "KulveTaroth_All_Actions.glb",
+      "size": 120907712,
+      "sha": "559f44f3e019ed7ec6c9775334aa7e6c5b435bbf64c627e9f5b980ac5ce110ba",
+      "ambientLux": 38000,
+      "cameraAnchor": "MhBone_000",
+      "cameraFollowDefault": false,
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "hiddenNodes": [],
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": []
+    }
+  ]
+}
