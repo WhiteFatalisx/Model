@@ -17,9 +17,9 @@
       "iconSize": 111826,
       "iconSha": "47c6417dedc91d9bb4f6c4eb28575f52728ed60ae3aef68cf03239d847505f3e",
       "releaseTag": "chameleos-sunbreak-2026-12-24",
-      "file": "Chameleos_All_Actions_Intact.glb",
-      "size": 43399484,
-      "sha": "5f9d4a345eb17c24de5a779189dfdc52150e16d253d7a2900832dfdaa16dd0ec"
+      "file": "Chameleos_All_Actions_Intact_MobileSafe.glb",
+      "size": 43399368,
+      "sha": "92e6867f72548ae6e155f3a7993c7b0c2498b65a64afbef35f9fec24545fbf5c"
     },
     {
       "id": "em025_08",
@@ -38,9 +38,9 @@
       "iconSize": 114667,
       "iconSha": "b0b6f480e6f88f2782aa3d33b08850582824c4e43bc590e2e100da0c713fcebd",
       "releaseTag": "chameleos-sunbreak-2026-12-24",
-      "file": "RisenChameleos_All_Actions_Intact.glb",
-      "size": 51117392,
-      "sha": "e51c67dec57614afdad5ed9eb825f18a3be358c7baf844b78faa5cfc712609d3"
+      "file": "RisenChameleos_All_Actions_Intact_MobileSafe.glb",
+      "size": 51117276,
+      "sha": "65c70a15291d8e528a3667f756fd7f9813f5367c0bf89553fb38512f03ddc64a"
     }
   ]
 }
