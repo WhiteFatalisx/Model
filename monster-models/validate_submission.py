@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Offline preflight for the public Valstrax catalog; no network or credentials."""
-import argparse, hashlib, json, mmap, struct, re, math
+import argparse, hashlib, json, mmap, struct, re, math, zlib
 from pathlib import Path
 from validate_appearance import validate_appearance
 from validate_attachments import validate_attachments
@@ -26,6 +26,35 @@ def asset(root, obj, file_key="file", size_key="size", sha_key="sha", max_bytes=
     with p.open("rb") as f:
         require(hashlib.file_digest(f, "sha256").hexdigest() == sha, f"SHA mismatch {name}")
     return p
+
+
+def validate_icon_png(path):
+    data = path.read_bytes()
+    require(45 <= len(data) <= 256 * 1024 and data[:8] == b"\x89PNG\r\n\x1a\n", "icon must be a PNG within 256 KiB")
+    offset, first, image_data, ended = 8, True, False, False
+    while offset < len(data):
+        require(offset + 12 <= len(data), "truncated icon PNG")
+        size, kind = struct.unpack_from(">I4s", data, offset)
+        end = offset + 12 + size
+        require(end <= len(data), "truncated icon PNG chunk")
+        chunk = data[offset+8:end-4]
+        require(zlib.crc32(kind + chunk) == struct.unpack_from(">I", data, end-4)[0], "icon PNG CRC")
+        if first:
+            require(kind == b"IHDR" and size == 13, "icon PNG IHDR")
+            width, height, depth, colour, compression, filtering, interlace = struct.unpack(">IIBBBBB", chunk)
+            require(1 <= width <= 512 and 1 <= height <= 512, "icon width and height must both be at most 512 pixels")
+            supported = {0: (1,2,4,8,16), 2: (8,16), 3: (1,2,4,8), 4: (8,16), 6: (8,16)}
+            require(depth in supported.get(colour, ()) and compression == 0 and filtering == 0 and interlace in (0,1), "invalid PNG format")
+            first = False
+        else:
+            require(kind != b"IHDR", "duplicate icon PNG IHDR")
+        image_data |= kind == b"IDAT" and size > 0
+        if kind == b"IEND":
+            require(size == 0 and image_data and end == len(data), "invalid icon PNG ending")
+            ended = True
+            break
+        offset = end
+    require(ended, "missing PNG image data or ending")
 
 
 def glb(path, allow_palettes=False, overlay=False, camera_targets=()):
@@ -819,7 +848,8 @@ def row(root, r):
     validate_visibility_modes(r, names)
     validate_eye_visibility(r, p, names)
     if "iconFile" in r:
-        asset(root, r, "iconFile", "iconSize", "iconSha", 256 * 1024)
+        icon = asset(root, r, "iconFile", "iconSize", "iconSha", 256 * 1024)
+        validate_icon_png(icon)
     hidden = set(r.get("hiddenNodes", []))
     require(hidden <= names.keys(), "unknown hidden node")
     anchor = r.get("cameraAnchor", "")

@@ -59,6 +59,7 @@
           "type": "string"
         },
         "iconFile": {
+          "description": "PNG attachment, actual width and height each 1–512 pixels; author preflight validates bytes.",
           "type": "string"
         },
         "iconSha": {

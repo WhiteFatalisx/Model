@@ -87,6 +87,7 @@
             "maxLength": 35
           },
           "iconFile": {
+            "description": "PNG attachment, actual width and height each 1–512 pixels; author preflight validates bytes.",
             "type": "string",
             "pattern": "^[A-Za-z0-9_-]{1,100}\\.png$"
           },
@@ -1274,6 +1275,7 @@
           "maxLength": 35
         },
         "iconFile": {
+          "description": "PNG attachment, actual width and height each 1–512 pixels; author preflight validates bytes.",
           "type": "string",
           "pattern": "^[A-Za-z0-9_-]{1,100}\\.png$"
         },

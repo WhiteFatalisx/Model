@@ -17,7 +17,7 @@
 | 文件 | 必须 | 格式 |
 |---|---|---|
 | 基础模型 | 是 | `<Monster>_All_Actions.glb`，glTF 2.0，≤384 MiB |
-| 图标 | 是 | `<Monster>_Icon.png`，建议 256×256 透明底，≤256 KiB |
+| 图标 | 是 | `<Monster>_Icon.png`，宽高均为 1–512 像素（建议 256×256），透明底，≤256 KiB |
 | 每项可选 MOD | 按需 | `<Monster>_<Mode>.glb`，≤128 MiB |
 | 独立水平位移轨道 | 按需 | `<Monster>_Displacement.vfm`，≤20 MiB |
 | 目录条目 | 是 | `entry.json`，UTF-8 |
@@ -153,7 +153,7 @@ features 每行必须重复 `id`（实际身份）与 `sha`（实际基础 GLB S
 | detail / detailEn | 简要备注，各 ≤100 字符。注明未移植功能。 |
 | releaseTag | 真实已发布或待创建的 Release 标签；`[A-Za-z0-9][A-Za-z0-9_.-]{0,79}` |
 | file / size / sha | GLB 文件名 / 实际字节数 / 64 位小写 SHA-256 |
-| iconFile / iconSize / iconSha | PNG 文件名 / 实际字节数 / SHA-256；三项同时提供 |
+| iconFile / iconSize / iconSha | PNG 文件名 / 实际字节数 / SHA-256；三项同时提供；实际宽高均≤512 像素 |
 | hiddenNodes | 永久隐藏的基础渲染节点数组，最多 32 项 |
 | cameraAnchor | 可选实际骨骼名，≤120 字符；缺省使用根节点 |
 | cameraHome | 可选三个归一化坐标，向量长度 0.5–30；缺省 `[2.7,1.2,4.0]` |
