@@ -3,7 +3,7 @@
   "models": [
     {
       "id": "em081_00",
-      "sha": "a0bb32ac344043e89021d3787ebb528a39721a16cf147162e75c2a2d7096d24d",
+      "sha": "03176b20a7980fdc294cab5cad493eb281f8d00ecfaa5a3353631da33550dfa8",
       "ambientLux": 38000,
       "cameraAnchor": "Cog",
       "cameraFollowDefault": false,
@@ -17,7 +17,7 @@
       "fillLux": 24000,
       "hiddenNodes": [],
       "inlineDisplacement": {
-        "baseSha": "a0bb32ac344043e89021d3787ebb528a39721a16cf147162e75c2a2d7096d24d",
+        "baseSha": "03176b20a7980fdc294cab5cad493eb281f8d00ecfaa5a3353631da33550dfa8",
         "nodes": [
           "Root"
         ]
