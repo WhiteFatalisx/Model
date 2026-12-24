@@ -206,7 +206,18 @@
           "kind": "legacyFatalisMesh",
           "title": "龙缝模式"
         }
-      ]
+      ],
+      "motionUpgrade": {
+        "baseSha": "b194ac8d6d2b4572dd7ef3508211549a925594d6884e0e0b8348b84c300a2989",
+        "file": "Fatalis_Iceborne_All_Actions_Native.glb",
+        "nodes": [
+          "MHW_RootMotion",
+          "MhBone_000"
+        ],
+        "releaseTag": "fatalis",
+        "sha": "8e42831b0174b4140ef182228d8045e392b9d0e699620011376f065325dd05d6",
+        "size": 230397868
+      }
     }
   ]
 }

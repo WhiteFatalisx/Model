@@ -1183,6 +1183,12 @@
           },
           "previewScale": {
             "$ref": "#/$defs/previewScale"
+          },
+          "inlineDisplacement": {
+            "$ref": "#/$defs/inlineDisplacement"
+          },
+          "motionUpgrade": {
+            "$ref": "#/$defs/motionUpgrade"
           }
         }
       }
@@ -2339,6 +2345,12 @@
         },
         "previewScale": {
           "$ref": "#/$defs/previewScale"
+        },
+        "inlineDisplacement": {
+          "$ref": "#/$defs/inlineDisplacement"
+        },
+        "motionUpgrade": {
+          "$ref": "#/$defs/motionUpgrade"
         }
       },
       "oneOf": [
@@ -3556,6 +3568,77 @@
         },
         "defaultEnabled": {
           "type": "boolean"
+        }
+      }
+    },
+    "inlineDisplacement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "baseSha",
+        "nodes"
+      ],
+      "properties": {
+        "baseSha": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "nodes": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 4,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          }
+        }
+      }
+    },
+    "motionUpgrade": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "baseSha",
+        "sha",
+        "file",
+        "releaseTag",
+        "size",
+        "nodes"
+      ],
+      "properties": {
+        "baseSha": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "sha": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "file": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]{1,100}\\.glb$"
+        },
+        "releaseTag": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,79}$"
+        },
+        "size": {
+          "type": "integer",
+          "minimum": 28,
+          "maximum": 402653184
+        },
+        "nodes": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 4,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          }
         }
       }
     }

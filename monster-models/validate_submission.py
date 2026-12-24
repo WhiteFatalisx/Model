@@ -349,6 +349,89 @@ def validate_emission_inheritance(modes):
         )
 
 
+
+FATALIS_ORIGINAL = "b194ac8d6d2b4572dd7ef3508211549a925594d6884e0e0b8348b84c300a2989"
+FATALIS_COMPLETE = "8e42831b0174b4140ef182228d8045e392b9d0e699620011376f065325dd05d6"
+
+
+def validate_inline_displacement(r, model_path=None):
+    if "inlineDisplacement" not in r:
+        return
+    x = r["inlineDisplacement"]
+    require(isinstance(x, dict) and set(x) == {"baseSha", "nodes"} and x["baseSha"] == r["sha"] and "rootMotion" not in r, "inline displacement identity")
+    ns = x["nodes"]
+    require(isinstance(ns, list) and 1 <= len(ns) <= 4 and all(isinstance(n,str) and 1 <= len(n) <= 120 for n in ns) and len(set(ns)) == len(ns), "inline displacement nodes")
+    if model_path is not None:
+        with model_path.open("rb") as f:
+            f.seek(12)
+            length, _ = struct.unpack("<II", f.read(8))
+            doc = json.loads(f.read(length))
+        nodes = doc["nodes"]
+        parents = {}
+        for i, node in enumerate(nodes):
+            for child in node.get("children", []):
+                require(type(child) is int and 0 <= child < len(nodes) and child != i and child not in parents, "invalid displacement ancestry")
+                parents[child] = i
+        ancestors = set()
+        for skin in doc["skins"]:
+            for joint in skin["joints"]:
+                require(type(joint) is int and 0 <= joint < len(nodes), "invalid displacement joint")
+                seen = {joint}
+                while joint in parents:
+                    joint = parents[joint]
+                    require(joint not in seen, "cyclic displacement ancestry")
+                    seen.add(joint)
+                    ancestors.add(joint)
+        translated = {c["target"].get("node") for a in doc.get("animations", []) for c in a["channels"] if c["target"].get("path") == "translation"}
+        for name in ns:
+            found = [i for i, node in enumerate(nodes) if node.get("name") == name]
+            require(len(found) == 1 and found[0] in ancestors and found[0] in translated, "inline motion must be a unique animated ancestor of a skin joint: " + name)
+
+
+def motion_static(path):
+    with path.open("rb") as f:
+        f.seek(12)
+        n, _ = struct.unpack("<II", f.read(8))
+        d = json.loads(f.read(n))
+        f.read(8)
+        accessors = set()
+        for mesh in d["meshes"]:
+            for prim in mesh["primitives"]:
+                accessors.update(prim["attributes"].values())
+                if "indices" in prim:
+                    accessors.add(prim["indices"])
+                for target in prim.get("targets", []):
+                    accessors.update(target.values())
+        for skin in d["skins"]:
+            accessors.add(skin["inverseBindMatrices"])
+        views = {d["accessors"][i]["bufferView"] for i in accessors}
+        views.update(i["bufferView"] for i in d["images"])
+        require(accessors == set(range(max(accessors)+1)) and views == set(range(max(views)+1)), "static payload prefix")
+        d.pop("animations")
+        d["accessors"] = d["accessors"][:max(accessors)+1]
+        d["bufferViews"] = d["bufferViews"][:max(views)+1]
+        length = max(v.get("byteOffset", 0)+v["byteLength"] for v in d["bufferViews"])
+        d["buffers"][0]["byteLength"] = length
+        return d, hashlib.sha256(f.read(length)).hexdigest()
+
+
+def validate_motion_upgrade(r, root=None, old_asset=None):
+    if "motionUpgrade" not in r:
+        return
+    u = r["motionUpgrade"]
+    require(isinstance(u, dict) and set(u) == {"baseSha","sha","size","file","releaseTag","nodes"}, "motionUpgrade shape")
+    require(r["id"] == "em013_00" and r["sha"] == u["baseSha"] == FATALIS_ORIGINAL and u["sha"] == FATALIS_COMPLETE, "motionUpgrade verified revision")
+    require(isinstance(u["file"],str) and re.fullmatch(r"[A-Za-z0-9_-]{1,100}\.glb",u["file"]) and u["file"] != r["file"] and type(u["size"]) is int and 28 <= u["size"] <= 384*1024*1024, "motionUpgrade asset")
+    require(isinstance(u["releaseTag"],str) and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,79}",u["releaseTag"]), "motionUpgrade release")
+    require(u["nodes"] == ["MHW_RootMotion","MhBone_000"], "motionUpgrade verified root joints")
+    require(all(m["kind"] in ("legacyFatalisEye", "legacyFatalisMesh") and m["baseSha"] == r["sha"] for m in r.get("mods",[])), "motionUpgrade legacy rig")
+    if root is not None:
+        q=asset(root,u)
+        joints,_,_,clips=glb(q,camera_targets=r.get("cameraFollowTargets",{}).values())
+        require(len(clips)==649 and set(u["nodes"]) <= set(joints), "motionUpgrade complete native animation")
+        require(motion_static(old_asset)==motion_static(q), "motionUpgrade must preserve exact static geometry/skin/materials")
+
+
 def validate_preview_scale(r, bones=None, animations=None):
     if "previewScale" not in r:
         return
@@ -603,6 +686,8 @@ def validate_forms(models, full_catalog=False):
         validate_camera_targets(r)
         validate_preview_layers(r)
         validate_preview_scale(r)
+        validate_inline_displacement(r)
+        validate_motion_upgrade(r)
         validate_emission_inheritance(r.get("mods", []))
         for mode in r.get("mods", []):
             if "emissiveTint" in mode:
@@ -679,6 +764,8 @@ def row(root, r):
     validate_camera_targets(r, j)
     validate_preview_layers(r, j, clips)
     validate_preview_scale(r, j, clips)
+    validate_inline_displacement(r, p)
+    validate_motion_upgrade(r, root, p)
     modes = set()
     for mode in r.get("mods", []):
         key = mode["id"]

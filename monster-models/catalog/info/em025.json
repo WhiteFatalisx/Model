@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em025_00",
+      "em": "em025",
+      "title": "霞龙",
+      "nameEn": "Chameleos",
+      "nameJa": "オオナズチ",
+      "game": "怪物猎人：崛起",
+      "games": [
+        "怪物猎人：崛起",
+        "怪物猎人：崛起 曙光"
+      ],
+      "species": "古龙种",
+      "detail": "完整模型 · 351 个原版动作",
+      "iconFile": "em025_00_Icon.png",
+      "iconSize": 111826,
+      "iconSha": "47c6417dedc91d9bb4f6c4eb28575f52728ed60ae3aef68cf03239d847505f3e",
+      "releaseTag": "chameleos-sunbreak-2026-12-24",
+      "file": "Chameleos_All_Actions_Intact.glb",
+      "size": 43399484,
+      "sha": "5f9d4a345eb17c24de5a779189dfdc52150e16d253d7a2900832dfdaa16dd0ec"
+    },
+    {
+      "id": "em025_08",
+      "em": "em025",
+      "variantOf": "em025_00",
+      "title": "怪异克服霞龙",
+      "nameEn": "Risen Chameleos",
+      "nameJa": "傀異克服オオナズチ",
+      "game": "怪物猎人：崛起",
+      "games": [
+        "怪物猎人：崛起",
+        "怪物猎人：崛起 曙光"
+      ],
+      "species": "古龙种",
+      "detail": "完整模型 · 423 个原版动作",
+      "iconFile": "em025_08_Icon.png",
+      "iconSize": 114667,
+      "iconSha": "b0b6f480e6f88f2782aa3d33b08850582824c4e43bc590e2e100da0c713fcebd",
+      "releaseTag": "chameleos-sunbreak-2026-12-24",
+      "file": "RisenChameleos_All_Actions_Intact.glb",
+      "size": 51117392,
+      "sha": "e51c67dec57614afdad5ed9eb825f18a3be358c7baf844b78faa5cfc712609d3"
+    }
+  ]
+}

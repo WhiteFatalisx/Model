@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em081_00",
+      "em": "em081",
+      "title": "电龙",
+      "nameEn": "Astalos",
+      "nameJa": "ライゼクス",
+      "game": "怪物猎人：崛起",
+      "games": [
+        "怪物猎人：崛起",
+        "怪物猎人：崛起 曙光"
+      ],
+      "species": "飞龙种",
+      "detail": "完整模型 · 410 个原版动作",
+      "iconFile": "em081_00_Icon.png",
+      "iconSize": 124455,
+      "iconSha": "4bc381a53a50e69d871101e61053c3be8f7d6f753e1e66f01bbdc846b4f22424",
+      "releaseTag": "astalos-sunbreak-2026-12-24",
+      "file": "Astalos_All_Actions_Intact.glb",
+      "size": 56608212,
+      "sha": "a0bb32ac344043e89021d3787ebb528a39721a16cf147162e75c2a2d7096d24d",
+      "ambientLux": 38000,
+      "cameraAnchor": "Cog",
+      "cameraFollowDefault": false,
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "defaultAnimation": "MAIN | em081_00_00 | 0001 | em081_00_00001_Loop",
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "hiddenNodes": [],
+      "inlineDisplacement": {
+        "baseSha": "a0bb32ac344043e89021d3787ebb528a39721a16cf147162e75c2a2d7096d24d",
+        "nodes": [
+          "Root"
+        ]
+      },
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": []
+    }
+  ]
+}

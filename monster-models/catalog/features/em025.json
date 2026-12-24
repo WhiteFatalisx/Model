@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em025_00",
+      "sha": "5f9d4a345eb17c24de5a779189dfdc52150e16d253d7a2900832dfdaa16dd0ec",
+      "ambientLux": 38000,
+      "cameraAnchor": "Cog",
+      "cameraFollowDefault": false,
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "defaultAnimation": "MAIN | em025_00_00 | 0003 | em025_00_00003_Loop",
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "hiddenNodes": [],
+      "inlineDisplacement": {
+        "baseSha": "5f9d4a345eb17c24de5a779189dfdc52150e16d253d7a2900832dfdaa16dd0ec",
+        "nodes": [
+          "Root"
+        ]
+      },
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": []
+    },
+    {
+      "id": "em025_08",
+      "sha": "e51c67dec57614afdad5ed9eb825f18a3be358c7baf844b78faa5cfc712609d3",
+      "ambientLux": 38000,
+      "cameraAnchor": "Cog",
+      "cameraFollowDefault": false,
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "defaultAnimation": "MAIN | em025_08_00 | 0003 | em025_00_00003_Loop",
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "hiddenNodes": [],
+      "inlineDisplacement": {
+        "baseSha": "e51c67dec57614afdad5ed9eb825f18a3be358c7baf844b78faa5cfc712609d3",
+        "nodes": [
+          "Root"
+        ]
+      },
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": []
+    }
+  ]
+}
