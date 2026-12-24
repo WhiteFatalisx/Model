@@ -5,32 +5,59 @@ material {
     depthWrite : false,
     doubleSided : true,
     culling : none,
-    requires : [ uv0 ],
+    requires : [ uv0, uv1 ],
     parameters : [
         { type : sampler2d, name : baseColorMap },
         { type : sampler2d, name : scAlphaNoise },
+        { type : sampler2d, name : sourceColorMask },
         { type : float, name : uvTile },
         { type : float, name : uvRate },
         { type : float, name : noiseIntensity },
         { type : float, name : alphaAdjust },
-        { type : float, name : authorCutoff }
+        { type : float, name : authorCutoff },
+        { type : float, name : authoredLayers },
+        { type : float3, name : colorLayerR },
+        { type : float3, name : colorLayerB },
+        { type : float3, name : emissionColor },
+        { type : float, name : emissionIntensity },
+        { type : float, name : animEmissionMin },
+        { type : float, name : exposureWeight },
+        { type : float, name : modulateColor }
     ]
 }
 fragment {
     void material(inout MaterialInputs material) {
         prepareMaterial(material);
         highp float2 uv = getUV0();
-        // Original authored tile/rate. Scroll only the second source noise image;
-        // the near-silhouette atlas and dye colors must stay on the native UV.
         highp float t = getUserTime().x;
         highp float2 u = uv * materialParams.uvTile + float2(0.0, t * materialParams.uvRate);
-        float4 base = texture(materialParams_baseColorMap, uv);
-        float n = texture(materialParams_scAlphaNoise, u).r;
-        // Explicit glTF/Filament fallback equation, not claimed as the RE proprietary blend.
-        float a = clamp(base.a * materialParams.alphaAdjust *
+        highp float4 base = texture(materialParams_baseColorMap, uv);
+        highp float n = texture(materialParams_scAlphaNoise, u).r;
+        highp float a = clamp(base.a * materialParams.alphaAdjust *
                 clamp(n * materialParams.noiseIntensity, 0.0, 1.0), 0.0, 1.0);
-        if (a < materialParams.authorCutoff) a = 0.0;
-        material.baseColor = float4(base.rgb * a, a);
-        // For unlit materials, RGB uses actual original tinted base as emission.
+        // Preserve authored cutoff with a one-pixel antialias transition.
+        if (materialParams.authorCutoff > 0.0) {
+            highp float edge = max(fwidth(a), 0.0001);
+            a *= smoothstep(materialParams.authorCutoff - edge, materialParams.authorCutoff + edge, a);
+        }
+        if (materialParams.authoredLayers > 0.5) {
+            // Real native color layer data sampled using actual UV1. The R/B
+            // overlay and the white emissive map are reconstructed, not RE shader bytecode.
+            highp float4 mask = texture(materialParams_sourceColorMask, getUV1());
+            highp float3 dye = mix(materialParams.colorLayerR, materialParams.colorLayerB, clamp(mask.b, 0.0, 1.0));
+            // Authored SCAlpha also modulates color. Preserve the moving luminance
+            // contrast using the same source noise; limit portable gain for HDR stability.
+            highp float colorMod = mix(1.0, clamp(n * materialParams.noiseIntensity, 0.0, 2.0),
+                materialParams.modulateColor);
+            material.baseColor = float4(clamp(dye * colorMod, 0.0, 1.0) * a, a);
+            // alpha in Filament emissive is exposure weight, NOT coverage.
+            // Source counter-exposure is enabled: explicit surface coverage is premultiplied.
+            material.emissive = float4(dye * materialParams.emissionColor *
+                materialParams.emissionIntensity * materialParams.animEmissionMin * colorMod * a,
+                materialParams.exposureWeight);
+        } else {
+            material.baseColor = float4(base.rgb * a, a);
+            material.emissive = float4(0.0);
+        }
     }
 }
