@@ -6,7 +6,7 @@ Valstrax 的模型资源、动作与场景数据仓库。目录描述资源的�
 
 ## 应用版本
 
-软件发布由独立仓库 [WhiteFatalisx/Valstrax](https://github.com/WhiteFatalisx/Valstrax) 管理，根目录 [update.json](https://github.com/WhiteFatalisx/Valstrax/blob/main/update.json) 与 [正式 APK Releases](https://github.com/WhiteFatalisx/Valstrax/releases) 独立于模型目录。版本清单保留历史更新；APK 附件采用 `vYY.MM.DD.N/Valstrax-YY.MM.DD.N.apk` 命名。26.12.24.2 为旧更新接口的迁移桥接版本，后续软件更新仅由独立 Valstrax 仓库提供；Model 仅维护模型资源，docfeed 的其他业务不迁移。旧软件更新渠道仅用于一次迁移桥。
+软件发布由独立仓库 [WhiteFatalisx/Valstrax](https://github.com/WhiteFatalisx/Valstrax) 管理，根目录 [update.json](https://github.com/WhiteFatalisx/Valstrax/blob/main/update.json) 与 [正式 APK Releases](https://github.com/WhiteFatalisx/Valstrax/releases) 独立于模型目录。版本清单保留历史更新；APK 附件采用 `vYY.MM.DD.N/Valstrax-YY.MM.DD.N.apk` 命名。旧软件更新渠道仅用于迁移兼容；后续软件更新由独立 Valstrax 仓库提供。Model 仅维护模型资源。
 
 ## 目录
 

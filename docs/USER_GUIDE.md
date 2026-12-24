@@ -1,6 +1,6 @@
 # 怪猎模型查看使用手册
 
-适用：Valstrax 26.12.24.2（v2 分层版或兼容版本）。界面只显示实际资源支持的操作。
+适用：支持模型信息与功能分区接口的客户端。界面只显示实际资源支持的操作。
 
 ## 图鉴与文件
 
@@ -39,10 +39,10 @@
 
 ## 管理与反馈
 
-管理工具 1.38 对应模型信息和功能分区维护；1.37 已支持 v1 完整 EM 分组。资源投稿参阅 [贡献指南](CONTRIBUTING.md)、[完整资源接入规范](../monster-models/CONTRIBUTING.md) 和 [目录生成工具](../tools/catalog/README.md)。
+资源投稿参阅 [贡献指南](CONTRIBUTING.md)、[完整资源接入规范](../monster-models/CONTRIBUTING.md) 和 [目录生成工具](../tools/catalog/README.md)。
 
 列表、下载或切换异常先刷新并重试；不要为排错先删除正常旧文件。反馈时附真实模型、装扮、动作名、客户端版本、操作步骤、截图与模型日志。
 
 ## 软件更新
 
-软件发布由独立仓库 [WhiteFatalisx/Valstrax](https://github.com/WhiteFatalisx/Valstrax) 管理，版本清单为根目录 [update.json](https://github.com/WhiteFatalisx/Valstrax/blob/main/update.json)，正式 APK 见 [Valstrax Releases](https://github.com/WhiteFatalisx/Valstrax/releases)。文件名为 `Valstrax-YY.MM.DD.N.apk`，对应标签 `vYY.MM.DD.N`。26.12.24.2 作为旧版用户迁移桥接；旧版更新渠道仅用于此次迁移桥，后续软件更新只由独立 Valstrax 仓库提供。Model 仅维护模型资源，docfeed 的其他业务保持原样。模型下载、图鉴和衣装配置仍由 monster-models 配置管理，不将软件版本号和模型资源 SHA 混用。
+软件发布由独立仓库 [WhiteFatalisx/Valstrax](https://github.com/WhiteFatalisx/Valstrax) 管理，版本清单为根目录 [update.json](https://github.com/WhiteFatalisx/Valstrax/blob/main/update.json)，正式 APK 见 [Valstrax Releases](https://github.com/WhiteFatalisx/Valstrax/releases)。文件名为 `Valstrax-YY.MM.DD.N.apk`，对应标签 `vYY.MM.DD.N`。旧软件更新渠道仅用于迁移兼容；后续软件更新由独立 Valstrax 仓库提供。Model 仅维护模型资源。模型下载、图鉴和衣装配置仍由 monster-models 配置管理，不将软件版本号和模型资源 SHA 混用。
