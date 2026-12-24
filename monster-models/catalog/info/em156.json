@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em156_00",
+      "em": "em156",
+      "title": "煌雷龙",
+      "nameEn": "Rey Dau",
+      "nameJa": "レ・ダウ",
+      "game": "怪物猎人：荒野",
+      "games": [
+        "怪物猎人：荒野"
+      ],
+      "species": "飞龙种",
+      "detail": "烧煌雷",
+      "iconFile": "ReyDau_Icon_Transparent.png",
+      "iconSize": 238688,
+      "iconSha": "e8dfcd82607c5eaf2f5cc1c5f96722480c09ab13dd4ea942f9ba8215a3bc9db8",
+      "releaseTag": "rey-dau-wilds-2026-12-22",
+      "file": "ReyDau_All_Actions_Intact_EyeClose.glb",
+      "size": 149869152,
+      "sha": "4ad6844dcab3f5ad92ba47f801b5d8733476cb44a659d3d993039c12e6da8980"
+    }
+  ]
+}

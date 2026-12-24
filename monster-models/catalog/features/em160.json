@@ -1,0 +1,457 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em160_00",
+      "sha": "64d2d51cc8a218c243c740b4e7f4635da85997ffcf53ff2110bebfdf3ac61807",
+      "ambientLux": 38000,
+      "cameraAnchor": "Hip",
+      "cameraFollowDefault": false,
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "defaultAnimation": "MAIN | em0160_00 | 0001 | em0160_00_001_Loop",
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "gazeEyes": [
+        {
+          "forward": [
+            0.517355,
+            0.067607,
+            0.853096
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.53144461,
+            -0.08841767,
+            0.84246599
+          ],
+          "neutralUp": [
+            0.43087677,
+            0.88448402,
+            -0.17897829
+          ],
+          "node": "L_Eyeball",
+          "pitch": [
+            -9,
+            11
+          ],
+          "yaw": [
+            -9,
+            22
+          ]
+        },
+        {
+          "forward": [
+            -0.517355,
+            0.067607,
+            0.853096
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.53074829,
+            -0.08850764,
+            0.8428954
+          ],
+          "neutralUp": [
+            -0.43490249,
+            0.8820525,
+            -0.18122696
+          ],
+          "node": "R_Eyeball",
+          "pitch": [
+            -9,
+            11
+          ],
+          "yaw": [
+            -22,
+            9
+          ]
+        }
+      ],
+      "gazeHead": {
+        "forward": [
+          0,
+          0.17683203,
+          0.98424104
+        ],
+        "maxDegrees": 35,
+        "neutralForward": [
+          0.00748748,
+          0.16959325,
+          0.9854857
+        ],
+        "neutralUp": [
+          -0.00148896,
+          0.98551413,
+          -0.16958683
+        ],
+        "node": "Head",
+        "pitch": [
+          -78,
+          86
+        ],
+        "yaw": [
+          -95,
+          93
+        ]
+      },
+      "gazeLookUpDegrees": 20,
+      "gazeNeck": [
+        {
+          "forward": [
+            0.00781419,
+            0.16957851,
+            0.9854857
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.01702656,
+            0.43796566,
+            0.89883045
+          ],
+          "neutralUp": [
+            -0.00051762,
+            0.89896451,
+            -0.43802118
+          ],
+          "node": "Neck2",
+          "pitch": [
+            -89,
+            43
+          ],
+          "share": 0.18,
+          "yaw": [
+            -117,
+            79
+          ]
+        },
+        {
+          "forward": [
+            0.00748748,
+            0.16959325,
+            0.9854857
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.00781419,
+            0.16957851,
+            0.9854857
+          ],
+          "neutralUp": [
+            0.00040962,
+            0.98551516,
+            -0.16958683
+          ],
+          "node": "Neck3",
+          "pitch": [
+            -88,
+            81
+          ],
+          "share": 0.22,
+          "yaw": [
+            -72,
+            70
+          ]
+        }
+      ],
+      "gazeNeckChain": [
+        {
+          "forward": [
+            0.00781419,
+            0.16957851,
+            0.9854857
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.01702656,
+            0.43796566,
+            0.89883045
+          ],
+          "neutralUp": [
+            -0.00051762,
+            0.89896451,
+            -0.43802118
+          ],
+          "node": "Neck2",
+          "pitch": [
+            -89,
+            43
+          ],
+          "share": 0.18,
+          "yaw": [
+            -117,
+            79
+          ]
+        },
+        {
+          "forward": [
+            0.00748748,
+            0.16959325,
+            0.9854857
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.00781419,
+            0.16957851,
+            0.9854857
+          ],
+          "neutralUp": [
+            0.00040962,
+            0.98551516,
+            -0.16958683
+          ],
+          "node": "Neck3",
+          "pitch": [
+            -88,
+            81
+          ],
+          "share": 0.22,
+          "yaw": [
+            -72,
+            70
+          ]
+        }
+      ],
+      "hiddenNodes": [],
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": [],
+      "rootMotion": {
+        "baseSha": "64d2d51cc8a218c243c740b4e7f4635da85997ffcf53ff2110bebfdf3ac61807",
+        "file": "Arkveld_RootMotion_HairMaterial_EyeClose.vfm",
+        "releaseTag": "arkveld-wilds-2026-12-22",
+        "sha": "82a37e57b9e5554479a6bd787d1d1d5ea10b65ec6f2f5fc3e737861167272817",
+        "size": 983725
+      }
+    },
+    {
+      "id": "em160_50",
+      "sha": "8d2d1d39a79a6a4c45541b6e75fcdc80ecdb99a8628469b068523b4a030bbf27",
+      "ambientLux": 38000,
+      "cameraAnchor": "Hip",
+      "cameraFollowDefault": false,
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "defaultAnimation": "MAIN | em0160_50_00 | 0001 | em0160_00_001_Loop",
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "gazeEyes": [
+        {
+          "forward": [
+            0.517347,
+            0.067635,
+            0.853099
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.53144067,
+            -0.0883895,
+            0.84247143
+          ],
+          "neutralUp": [
+            0.43085468,
+            0.88449244,
+            -0.17898988
+          ],
+          "node": "L_Eyeball",
+          "pitch": [
+            -9,
+            11
+          ],
+          "yaw": [
+            -9,
+            22
+          ]
+        },
+        {
+          "forward": [
+            -0.517347,
+            0.067635,
+            0.853099
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.53074435,
+            -0.08847947,
+            0.84290084
+          ],
+          "neutralUp": [
+            -0.4348805,
+            0.88206097,
+            -0.1812385
+          ],
+          "node": "R_Eyeball",
+          "pitch": [
+            -9,
+            11
+          ],
+          "yaw": [
+            -22,
+            9
+          ]
+        }
+      ],
+      "gazeHead": {
+        "forward": [
+          0,
+          0.17683231,
+          0.98424099
+        ],
+        "maxDegrees": 35,
+        "neutralForward": [
+          0.00748748,
+          0.16959353,
+          0.98548565
+        ],
+        "neutralUp": [
+          -0.00148896,
+          0.98551408,
+          -0.16958711
+        ],
+        "node": "Head",
+        "pitch": [
+          -78,
+          86
+        ],
+        "yaw": [
+          -95,
+          93
+        ]
+      },
+      "gazeLookUpDegrees": 20,
+      "gazeNeck": [
+        {
+          "forward": [
+            0.00781419,
+            0.16957879,
+            0.98548565
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.01702657,
+            0.43796592,
+            0.89883032
+          ],
+          "neutralUp": [
+            -0.00051763,
+            0.89896438,
+            -0.43802143
+          ],
+          "node": "Neck2",
+          "pitch": [
+            -89,
+            43
+          ],
+          "share": 0.18,
+          "yaw": [
+            -117,
+            79
+          ]
+        },
+        {
+          "forward": [
+            0.00748748,
+            0.16959353,
+            0.98548565
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.00781419,
+            0.16957879,
+            0.98548565
+          ],
+          "neutralUp": [
+            0.00040962,
+            0.98551512,
+            -0.16958711
+          ],
+          "node": "Neck3",
+          "pitch": [
+            -88,
+            81
+          ],
+          "share": 0.22,
+          "yaw": [
+            -72,
+            70
+          ]
+        }
+      ],
+      "gazeNeckChain": [
+        {
+          "forward": [
+            0.00781419,
+            0.16957879,
+            0.98548565
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.01702657,
+            0.43796592,
+            0.89883032
+          ],
+          "neutralUp": [
+            -0.00051763,
+            0.89896438,
+            -0.43802143
+          ],
+          "node": "Neck2",
+          "pitch": [
+            -89,
+            43
+          ],
+          "share": 0.18,
+          "yaw": [
+            -117,
+            79
+          ]
+        },
+        {
+          "forward": [
+            0.00748748,
+            0.16959353,
+            0.98548565
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.00781419,
+            0.16957879,
+            0.98548565
+          ],
+          "neutralUp": [
+            0.00040962,
+            0.98551512,
+            -0.16958711
+          ],
+          "node": "Neck3",
+          "pitch": [
+            -88,
+            81
+          ],
+          "share": 0.22,
+          "yaw": [
+            -72,
+            70
+          ]
+        }
+      ],
+      "hiddenNodes": [],
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": [],
+      "rootMotion": {
+        "baseSha": "8d2d1d39a79a6a4c45541b6e75fcdc80ecdb99a8628469b068523b4a030bbf27",
+        "file": "GuardianArkveld_RootMotion_HairMaterial_EyeClose.vfm",
+        "releaseTag": "arkveld-wilds-2026-12-22",
+        "sha": "e6cd4083fcaf5b6c0d0d2320cee2f548ee415e27039d72d68462d0242438c699",
+        "size": 985579
+      }
+    }
+  ]
+}

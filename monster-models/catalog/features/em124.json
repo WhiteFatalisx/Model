@@ -1,0 +1,276 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em124_00",
+      "sha": "285529f1fb0c86bd6fb4889254d3a8b29e78db5b2808e8243f5762b4964434d4",
+      "ambientLux": 38000,
+      "cameraAnchor": "MhBone_000",
+      "cameraFollowDefault": false,
+      "cameraFollowTargets": {
+        "body": "MhBone_002",
+        "head": "MhBone_003",
+        "leftArm": "MhBone_007",
+        "leftClaw": "MhBone_084",
+        "leftFoot": "MhBone_080",
+        "leftLeg": "MhBone_014",
+        "leftWing": "MhBone_023",
+        "neck": "MhBone_101",
+        "rightArm": "MhBone_011",
+        "rightClaw": "MhBone_094",
+        "rightFoot": "MhBone_090",
+        "rightLeg": "MhBone_018",
+        "rightWing": "MhBone_027",
+        "tail": "MhBone_143"
+      },
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "gazeEyes": [],
+      "gazeHead": {
+        "forward": [
+          0,
+          0.161227,
+          0.986917
+        ],
+        "maxDegrees": 35,
+        "neutralForward": [
+          0.11667861,
+          -0.62091979,
+          0.77514174
+        ],
+        "neutralUp": [
+          -0.05904793,
+          0.77475501,
+          0.62949822
+        ],
+        "node": "MhBone_003",
+        "pitch": [
+          -42,
+          89
+        ],
+        "yaw": [
+          -106,
+          63
+        ]
+      },
+      "gazeLookUpDegrees": 20,
+      "gazeNeckChain": [
+        {
+          "forward": [
+            0.00641995,
+            -0.86853249,
+            -0.49559065
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.01331984,
+            -0.5462484,
+            0.83751732
+          ],
+          "neutralUp": [
+            -0.00455506,
+            0.83761609,
+            0.54624037
+          ],
+          "node": "MhBone_100",
+          "pitch": [
+            -86,
+            3.7
+          ],
+          "share": 0.25,
+          "yaw": [
+            -6.3,
+            9.9
+          ]
+        },
+        {
+          "forward": [
+            0.00776847,
+            -0.66584562,
+            -0.7460491
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.00641995,
+            -0.86853249,
+            -0.49559065
+          ],
+          "neutralUp": [
+            0.00395607,
+            -0.49557492,
+            0.86855618
+          ],
+          "node": "MhBone_101",
+          "pitch": [
+            -69.9,
+            17.4
+          ],
+          "share": 0.25,
+          "yaw": [
+            -36.8,
+            39.6
+          ]
+        },
+        {
+          "forward": [
+            0.10317608,
+            -0.98261329,
+            0.15435615
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.00776847,
+            -0.66584562,
+            -0.7460491
+          ],
+          "neutralUp": [
+            0.04225338,
+            -0.74518671,
+            0.66551591
+          ],
+          "node": "MhBone_102",
+          "pitch": [
+            -4.8,
+            77.1
+          ],
+          "share": 0.25,
+          "yaw": [
+            -13.9,
+            23.3
+          ]
+        },
+        {
+          "forward": [
+            0.11667861,
+            -0.62091979,
+            0.77514174
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.10317608,
+            -0.98261329,
+            0.15435615
+          ],
+          "neutralUp": [
+            -0.01632015,
+            0.15349109,
+            0.98801525
+          ],
+          "node": "MhBone_103",
+          "pitch": [
+            -20.1,
+            75.2
+          ],
+          "share": 0.25,
+          "yaw": [
+            -26.4,
+            31.4
+          ]
+        }
+      ],
+      "hiddenNodes": [
+        "LOD_0_Group_1_Sub_0__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_1__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_2__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_3__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_4__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_5__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_6__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_7__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_8__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_9__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_10__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_11__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_12__Ch_EM124_ice",
+        "LOD_0_Group_1_Sub_13__Ch_EM124_ice"
+      ],
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": [
+        {
+          "baseSha": "285529f1fb0c86bd6fb4889254d3a8b29e78db5b2808e8243f5762b4964434d4",
+          "defaultEnabled": false,
+          "file": "Velkhana_Mesh_Mode_V2.glb",
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_4__Ch_EM024_Mt__2_body"
+          ],
+          "id": "mesh",
+          "jointCount": 157,
+          "kind": "mesh",
+          "releaseTag": "velkhana-mesh-v2",
+          "sha": "0a44d8ecdcf83fb85812f91b1f4cd2d7c83c232ee59523393056a1aac5e2f900",
+          "showNodes": [
+            "Velkhana_MeshV2_Body",
+            "Velkhana_MeshV2_Part"
+          ],
+          "size": 67009640,
+          "title": "龙缝模式"
+        },
+        {
+          "baseSha": "285529f1fb0c86bd6fb4889254d3a8b29e78db5b2808e8243f5762b4964434d4",
+          "defaultEnabled": false,
+          "file": "Velkhana_IceArmor_User.glb",
+          "hideNodes": [],
+          "id": "ice",
+          "jointCount": 157,
+          "kind": "mesh",
+          "refraction": true,
+          "releaseTag": "elder-models-2026-12-22",
+          "sha": "e5d0a5e3b027eb85d1c1e038134d8c380f2522aefbf1dc4cea7d0df50ac7fa09",
+          "showNodes": [
+            "P009_Ch_EM124_ice",
+            "P010_Ch_EM124_ice",
+            "P011_Ch_EM124_ice",
+            "P012_Ch_EM124_ice",
+            "P013_Ch_EM124_ice",
+            "P014_Ch_EM124_ice",
+            "P015_Ch_EM124_ice",
+            "P016_Ch_EM124_ice",
+            "P017_Ch_EM124_ice",
+            "P018_Ch_EM124_ice",
+            "P019_Ch_EM124_ice",
+            "P020_Ch_EM124_ice",
+            "P021_Ch_EM124_ice",
+            "P022_Ch_EM124_ice",
+            "P023_Ch_EM124_ice",
+            "P024_Ch_EM124_ice",
+            "P025_Ch_EM124_ice",
+            "P026_Ch_EM124_ice",
+            "P027_Ch_EM124_ice",
+            "P028_Ch_EM124_ice",
+            "P029_Ch_EM124_ice",
+            "P030_Ch_EM124_ice",
+            "P031_Ch_EM124_ice",
+            "P032_Ch_EM124_ice",
+            "P033_Ch_EM124_ice",
+            "P034_Ch_EM124_ice",
+            "P035_Ch_EM124_ice",
+            "P036_Ch_EM124_ice",
+            "P037_Ch_EM124_ice",
+            "P038_Ch_EM124_ice",
+            "P039_Ch_EM124_ice"
+          ],
+          "size": 8417928,
+          "title": "冰铠"
+        }
+      ],
+      "previewScale": {
+        "baseSha": "285529f1fb0c86bd6fb4889254d3a8b29e78db5b2808e8243f5762b4964434d4",
+        "clips": [
+          "MAIN | em124_05 | 0020",
+          "MAIN | em124_05 | 0022",
+          "MAIN | em124_05 | 0023",
+          "MAIN | em124_05 | 0025",
+          "MAIN | em124_05 | 0027",
+          "MAIN | em124_05 | 0028"
+        ],
+        "root": "MhBone_000"
+      }
+    }
+  ]
+}

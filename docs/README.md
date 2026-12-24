@@ -1,11 +1,15 @@
 # 技术文档
 
+## 用户操作
+
+- [怪猎模型查看使用手册](USER_GUIDE.md)
+
 ## 维护与贡献
 
 - [贡献流程](CONTRIBUTING.md)
 - [代码及数据格式](FORMAT.md)
 - [模型资源接入规范](../monster-models/CONTRIBUTING.md)
-- [EM 目录生成工具](../tools/catalog/README.md)
+- [EM 信息与功能分区生成工具](../tools/catalog/README.md)
 
 ## 渲染与动作
 

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em082_00",
+      "em": "em082",
+      "title": "泡狐龙",
+      "nameEn": "Mizutsune",
+      "nameJa": "タマミツネ",
+      "game": "怪物猎人：荒野",
+      "games": [
+        "怪物猎人：荒野"
+      ],
+      "species": "海龙种",
+      "detail": "烧泡狐",
+      "iconFile": "Mizutsune_Icon.png",
+      "iconSize": 103655,
+      "iconSha": "b55a6277f5f47249ebaa6b83bc93df0c3e435acdd5e476a938217ef5293a6ca6",
+      "releaseTag": "mizutsune-wilds-v1",
+      "file": "Mizutsune_All_Actions_FurRootV2_EyeClose.glb",
+      "size": 174131052,
+      "sha": "6a85292c83a293ce5e935451e4c1cfdfc8d52cdbc740275f0a1a9ba4d7c7223e"
+    }
+  ]
+}

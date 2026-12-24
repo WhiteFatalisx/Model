@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em1164_50",
+      "em": "em1164",
+      "sourceFormPrimary": "ch07",
+      "title": "护鹭鹰龙",
+      "nameEn": "Guardian Seikret",
+      "nameJa": "護竜セクレト",
+      "game": "怪物猎人：荒野",
+      "games": [
+        "怪物猎人：荒野"
+      ],
+      "detail": "护鹭鹰鸡",
+      "detailEn": "Original model and authored motions. Real-time game IK, mirrored aliases and simulation are not reproduced.",
+      "iconFile": "GuardianSeikret_MonsterIcon.png",
+      "iconSize": 97533,
+      "iconSha": "b83cecb1d6cc16bdb2e029421f12487629d1c094afc22d1c5be61f58d6389327",
+      "releaseTag": "seikret-wilds-v1",
+      "file": "GuardianSeikret_All_Actions.glb",
+      "size": 106270388,
+      "sha": "98d5e7506d85dd0534ad00b40a908fc1a21c46cd1cf5747aa655390e0445a2ab",
+      "sourceForms": [
+        {
+          "id": "ch07",
+          "sourceId": "ch07",
+          "title": "鹭鹰龙",
+          "nameEn": "Seikret",
+          "nameJa": "セクレト",
+          "game": "怪物猎人：荒野",
+          "games": [
+            "怪物猎人：荒野"
+          ],
+          "detail": "鹭鹰鸡",
+          "detailEn": "Original model and authored motions. Real-time game IK, mirrored aliases and simulation are not reproduced.",
+          "iconFile": "GuardianSeikret_MonsterIcon.png",
+          "iconSize": 97533,
+          "iconSha": "b83cecb1d6cc16bdb2e029421f12487629d1c094afc22d1c5be61f58d6389327",
+          "releaseTag": "seikret-wilds-v1",
+          "file": "Seikret_AlphaFixed.glb",
+          "size": 145038784,
+          "sha": "5ac5dc2d2d130f10e6540ec20818f7496fa73f41f6b6f5c3e3122d7cdaf02295"
+        },
+        {
+          "id": "ch04_900_0000",
+          "sourceId": "ch04_900_0000",
+          "title": "小鹭鹰龙",
+          "nameEn": "Seikret Chick",
+          "nameJa": "セクレトの幼体",
+          "game": "怪物猎人：荒野",
+          "games": [
+            "怪物猎人：荒野"
+          ],
+          "detail": "小鹭鹰鸡",
+          "detailEn": "Original juvenile rig and authored motions; real-time foot IK, physics and mirrored aliases are not reproduced.",
+          "iconFile": "SeikretJuvenile_Icon.png",
+          "iconSize": 44895,
+          "iconSha": "ce457de0401ada83e5c31c85d3da30c2b7ba2f38241fb821a0377bf1fbab7098",
+          "releaseTag": "seikret-wilds-v1",
+          "file": "SeikretJuvenile_AlphaFixed.glb",
+          "size": 17309908,
+          "sha": "6f5b21ca91c13a060b38564e8c617d888e2b4f1a4e5cac34097c2a5fa93894fa"
+        }
+      ]
+    }
+  ]
+}

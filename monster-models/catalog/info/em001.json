@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em001_00",
+      "em": "em001",
+      "title": "雌火龙",
+      "nameEn": "Rathian",
+      "nameJa": "リオレイア",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "飞龙种",
+      "detail": "烧太太",
+      "iconFile": "Rathian_Icon.png",
+      "iconSize": 157898,
+      "iconSha": "622a14825462a7ff4db9407ff0d0873e37fb9b9f3f3c6e55e72dfc73413c0fe0",
+      "releaseTag": "rathian-mesh-rig-2026-12-22",
+      "file": "Rathian_All_Actions_ModRig.glb",
+      "size": 85797444,
+      "sha": "cd37558fb45fef9dd5106b03f564836e32a77748a8e71a506c7a8797c0529b98"
+    },
+    {
+      "id": "em001_01",
+      "em": "em001",
+      "variantOf": "em001_00",
+      "title": "樱火龙",
+      "nameEn": "Pink Rathian",
+      "nameJa": "リオレイア亜種",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "飞龙种",
+      "detail": "粉色太太",
+      "iconFile": "PinkRathian_Icon.png",
+      "iconSize": 161920,
+      "iconSha": "e1b2b198b8c1b4ae63212e049ed1de132c3fea58268861804300b92908cb30d4",
+      "releaseTag": "rathian-world-2026-12-22",
+      "file": "PinkRathian_All_Actions.glb",
+      "size": 89277508,
+      "sha": "f537a555719f04f828e790d8fc7e80015ccbebf308949703f92c9e6ddeae64e7"
+    },
+    {
+      "id": "em001_02",
+      "em": "em001",
+      "variantOf": "em001_00",
+      "title": "金火龙",
+      "nameEn": "Gold Rathian",
+      "nameJa": "リオレイア希少種",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "飞龙种",
+      "detail": "金色太太",
+      "iconFile": "GoldRathian_Icon.png",
+      "iconSize": 166872,
+      "iconSha": "40fa810870ec4bac35e92d0768a976d0136dbf3394486070eadbb6020afb7a63",
+      "releaseTag": "rathian-world-2026-12-22",
+      "file": "GoldRathian_All_Actions.glb",
+      "size": 115203320,
+      "sha": "b3dfc0f10829f7a307321580bd0443630b18898655cbf3272fe39848cfa10936"
+    }
+  ]
+}

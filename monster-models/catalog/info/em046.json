@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em046_00",
+      "em": "em046",
+      "title": "海龙",
+      "nameEn": "Lagiacrus",
+      "nameJa": "ラギアクルス",
+      "game": "怪物猎人：荒野",
+      "games": [
+        "怪物猎人：荒野"
+      ],
+      "species": "海龙种",
+      "detail": "烧海龙",
+      "iconFile": "Lagiacrus_Icon.png",
+      "iconSize": 107000,
+      "iconSha": "f905209b8748306cc796b128c7f1f0d0e1f0f582eeec930e7b48d7fa30f8ac59",
+      "releaseTag": "lagiacrus-wilds-2026-12-23",
+      "file": "Lagiacrus_All_Actions_EyeClose.glb",
+      "size": 129596644,
+      "sha": "91ec88aa07ab07f85ecb93be06b3455a603d64d3bd36f3425b015effe3339253"
+    }
+  ]
+}

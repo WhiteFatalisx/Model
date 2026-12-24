@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em124_00",
+      "em": "em124",
+      "title": "冰呪龙",
+      "nameEn": "Velkhana",
+      "nameJa": "イヴェルカーナ",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "古龙种",
+      "detail": "烧冰冰",
+      "iconFile": "Velkhana_Icon.png",
+      "iconSize": 200089,
+      "iconSha": "97433582589948415f5fbbc46b500207b3622ea2e01ce7da575f0b1f9296c72e",
+      "releaseTag": "elder-models-2026-12-22",
+      "file": "Velkhana_All_Actions_Intact.glb",
+      "size": 148366420,
+      "sha": "285529f1fb0c86bd6fb4889254d3a8b29e78db5b2808e8243f5762b4964434d4"
+    }
+  ]
+}

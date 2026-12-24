@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em160_00",
+      "em": "em160",
+      "title": "锁刃龙",
+      "nameEn": "Arkveld",
+      "nameJa": "アルシュベルド",
+      "game": "怪物猎人：荒野",
+      "games": [
+        "怪物猎人：荒野"
+      ],
+      "species": "飞龙种",
+      "detail": "烧锁刃",
+      "iconFile": "Arkveld_Icon_Transparent.png",
+      "iconSize": 247702,
+      "iconSha": "dbaa60c1c1cf86892091f07071a3257061aadff2c98f77bc7ba230aa81231a2d",
+      "releaseTag": "arkveld-wilds-2026-12-22",
+      "file": "Arkveld_All_Actions_HairMaterial_EyeClose.glb",
+      "size": 379088816,
+      "sha": "64d2d51cc8a218c243c740b4e7f4635da85997ffcf53ff2110bebfdf3ac61807"
+    },
+    {
+      "id": "em160_50",
+      "em": "em160",
+      "variantOf": "em160_00",
+      "title": "护锁刃龙",
+      "nameEn": "Guardian Arkveld",
+      "nameJa": "護竜アルシュベルド",
+      "game": "怪物猎人：荒野",
+      "games": [
+        "怪物猎人：荒野"
+      ],
+      "species": "造龙种",
+      "detail": "吸吸爆",
+      "iconFile": "GuardianArkveld_Icon_Transparent.png",
+      "iconSize": 236437,
+      "iconSha": "c6b09f479549c70ec35cf1ecd41186e03f98bf8815ae110d673b39fa8d434e85",
+      "releaseTag": "arkveld-wilds-2026-12-22",
+      "file": "GuardianArkveld_All_Actions_HairMaterial_EyeClose.glb",
+      "size": 379351624,
+      "sha": "8d2d1d39a79a6a4c45541b6e75fcdc80ecdb99a8628469b068523b4a030bbf27"
+    }
+  ]
+}

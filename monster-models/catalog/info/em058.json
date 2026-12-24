@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em058_00",
+      "em": "em058",
+      "title": "岚龙",
+      "nameEn": "Amatsu",
+      "nameJa": "アマツマガツチ",
+      "game": "怪物猎人：崛起",
+      "games": [
+        "怪物猎人：崛起"
+      ],
+      "species": "古龙种",
+      "detail": "飞天大水饺",
+      "iconFile": "Amatsu_Icon.png",
+      "iconSize": 118602,
+      "iconSha": "8e5052bef9cf2220b3660d7d3ff9a387b4eaa7f4920dea771a93a2a2534e4785",
+      "releaseTag": "amatsu-sunbreak-v2",
+      "file": "Amatsu_All_Actions_GravityBeard_EyeClose.glb",
+      "size": 36386164,
+      "sha": "4e61fa9951544572dc30eb66104a8df122786c9b78218e86f8b339fc04d56f4d"
+    }
+  ]
+}

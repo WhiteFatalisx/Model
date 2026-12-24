@@ -1,0 +1,261 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em103_00",
+      "sha": "f43ec6e4fa5dcad2e09b6d428f637a7214de59b9355c7562fc8078c135d34162",
+      "ambientLux": 38000,
+      "cameraAnchor": "MhBone_000",
+      "cameraFollowDefault": false,
+      "cameraFollowTargets": {
+        "body": "MhBone_002",
+        "head": "MhBone_003",
+        "leftArm": "MhBone_007",
+        "leftClaw": "MhBone_084",
+        "leftFoot": "MhBone_080",
+        "leftLeg": "MhBone_014",
+        "leftWing": "MhBone_023",
+        "neck": "MhBone_100",
+        "rightArm": "MhBone_011",
+        "rightClaw": "MhBone_094",
+        "rightFoot": "MhBone_090",
+        "rightLeg": "MhBone_018",
+        "rightWing": "MhBone_027",
+        "tail": "MhBone_143"
+      },
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "gazeEyes": [],
+      "gazeHead": {
+        "forward": [
+          0,
+          0.016699,
+          0.999861
+        ],
+        "maxDegrees": 35,
+        "neutralForward": [
+          0.06916669,
+          0.10967926,
+          0.99155758
+        ],
+        "neutralUp": [
+          0.00062542,
+          0.99393298,
+          -0.10998564
+        ],
+        "node": "MhBone_003",
+        "pitch": [
+          -86,
+          66
+        ],
+        "yaw": [
+          -92,
+          80
+        ]
+      },
+      "gazeNeckChain": [
+        {
+          "forward": [
+            0.02720633,
+            -0.08537679,
+            0.99597722
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.01758158,
+            -0.33672324,
+            0.94143951
+          ],
+          "neutralUp": [
+            -0.00602436,
+            0.94160363,
+            0.33666943
+          ],
+          "node": "MhBone_100",
+          "pitch": [
+            -43.2,
+            46.5
+          ],
+          "share": 0.25,
+          "yaw": [
+            -32.9,
+            40.9
+          ]
+        },
+        {
+          "forward": [
+            0.06916669,
+            0.10967926,
+            0.99155758
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.02720633,
+            -0.08537679,
+            0.99597722
+          ],
+          "neutralUp": [
+            0.00332942,
+            0.99634824,
+            0.08531764
+          ],
+          "node": "MhBone_101",
+          "pitch": [
+            -46.4,
+            44.4
+          ],
+          "share": 0.25,
+          "yaw": [
+            -38.3,
+            44.6
+          ]
+        }
+      ],
+      "hiddenNodes": [],
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": []
+    },
+    {
+      "id": "em103_05",
+      "sha": "2d4393eb68d6adaff69f7ed1d1f37c6cf1a961e7ab1880a8d98ea48ccd7d9007",
+      "cameraFollowTargets": {
+        "body": "MhBone_002",
+        "head": "MhBone_003",
+        "leftArm": "MhBone_007",
+        "leftClaw": "MhBone_084",
+        "leftFoot": "MhBone_080",
+        "leftLeg": "MhBone_014",
+        "leftWing": "MhBone_023",
+        "neck": "MhBone_100",
+        "rightArm": "MhBone_011",
+        "rightClaw": "MhBone_094",
+        "rightFoot": "MhBone_090",
+        "rightLeg": "MhBone_018",
+        "rightWing": "MhBone_027",
+        "tail": "MhBone_143"
+      },
+      "defaultAnimation": "MAIN | em103_00 | 0003",
+      "gazeEyes": [],
+      "gazeHead": {
+        "forward": [
+          0,
+          0.016699,
+          0.999861
+        ],
+        "maxDegrees": 35,
+        "neutralForward": [
+          0.06870858,
+          0.10996682,
+          0.99155758
+        ],
+        "neutralUp": [
+          -0.00536949,
+          0.99393277,
+          -0.10985816
+        ],
+        "node": "MhBone_003",
+        "pitch": [
+          -86,
+          66
+        ],
+        "yaw": [
+          -92,
+          80
+        ]
+      },
+      "gazeNeckChain": [
+        {
+          "forward": [
+            0.02833623,
+            -0.03254882,
+            0.99906838
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.01745904,
+            -0.23848134,
+            0.97099013
+          ],
+          "neutralUp": [
+            -0.00153955,
+            0.97114341,
+            0.2384913
+          ],
+          "node": "MhBone_100",
+          "pitch": [
+            -45.8,
+            43.4
+          ],
+          "share": 0.25,
+          "yaw": [
+            -32.1,
+            40.6
+          ]
+        },
+        {
+          "forward": [
+            0.06870858,
+            0.10996682,
+            0.99155758
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.02833623,
+            -0.03254882,
+            0.99906838
+          ],
+          "neutralUp": [
+            0.00139423,
+            0.99947004,
+            0.03252236
+          ],
+          "node": "MhBone_101",
+          "pitch": [
+            -49.4,
+            44.5
+          ],
+          "share": 0.25,
+          "yaw": [
+            -38.6,
+            45.1
+          ]
+        }
+      ],
+      "hiddenNodes": [],
+      "mods": [
+        {
+          "baseSha": "2d4393eb68d6adaff69f7ed1d1f37c6cf1a961e7ab1880a8d98ea48ccd7d9007",
+          "defaultEnabled": false,
+          "file": "RuinerNergigante_Desktop_Mesh.glb",
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_51__Ch_EM103_Mt__body",
+            "LOD_0_Group_0_Sub_52__Ch_EM103_Mt__body",
+            "LOD_0_Group_0_Sub_53__Ch_EM103_Mt__body"
+          ],
+          "id": "desktop-mesh",
+          "jointCount": 187,
+          "kind": "mesh",
+          "refraction": true,
+          "releaseTag": "ruinernergigante-mesh-rig-2026-12-22",
+          "sha": "1b0b03a102318d84180c47a97165db9775b6058be560f640374488748e38f423",
+          "showNodes": [
+            "RuinerNergigante_DesktopMesh_01",
+            "RuinerNergigante_DesktopMesh_02",
+            "RuinerNergigante_DesktopMesh_03",
+            "RuinerNergigante_DesktopMesh_04",
+            "RuinerNergigante_DesktopMesh_05",
+            "RuinerNergigante_DesktopMesh_06"
+          ],
+          "size": 46649220,
+          "title": "龙缝模式"
+        }
+      ]
+    }
+  ]
+}

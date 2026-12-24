@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em104_00",
+      "em": "em104",
+      "title": "冥赤龙",
+      "nameEn": "Safi'jiiva",
+      "nameJa": "ムフェト・ジーヴァ",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "古龙种",
+      "detail": "吸多了",
+      "iconFile": "SafiJiiva_Icon.png",
+      "iconSize": 177699,
+      "iconSha": "9dde42b6dc590382a97b745db734eaeeca0c456d333cb50740c5f80868ae68f8",
+      "releaseTag": "safijiiva-mesh-rig-2026-12-22",
+      "file": "SafiJiiva_All_Actions_ModRig.glb",
+      "size": 162508836,
+      "sha": "cc684af76a257dfed8ba21e7e180d0360a1aa22b77e53e4796a336228b62f73e"
+    }
+  ]
+}

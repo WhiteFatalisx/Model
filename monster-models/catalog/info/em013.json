@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em013_00",
+      "em": "em013",
+      "title": "黑龙",
+      "nameEn": "Fatalis",
+      "nameJa": "ミラボレアス",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "古龙种",
+      "detail": "烧米拉",
+      "iconFile": "Fatalis_Kiranico_Icon_Compat.png",
+      "iconSize": 247462,
+      "iconSha": "2842e0178a61aaf41b9178680666bae3f9a7933e05eaba20a3be010497eaa1f6",
+      "releaseTag": "fatalis",
+      "file": "Fatalis_Iceborne_All_Actions.glb",
+      "size": 243755644,
+      "sha": "b194ac8d6d2b4572dd7ef3508211549a925594d6884e0e0b8348b84c300a2989"
+    }
+  ]
+}

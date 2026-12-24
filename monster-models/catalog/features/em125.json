@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em125_00",
+      "sha": "192741d864ee2ec822889849c1c20fdb293f0bc8d1eaad5a260132d0e8dae1cf",
+      "ambientLux": 38000,
+      "cameraAnchor": "MhBone_000",
+      "cameraFollowDefault": false,
+      "cameraFollowTargets": {
+        "body": "MhBone_002",
+        "head": "MhBone_003",
+        "leftArm": "MhBone_007",
+        "leftClaw": "MhBone_084",
+        "leftFoot": "MhBone_080",
+        "leftLeg": "MhBone_014",
+        "leftWing": "MhBone_023",
+        "neck": "MhBone_101",
+        "rightArm": "MhBone_011",
+        "rightClaw": "MhBone_094",
+        "rightFoot": "MhBone_090",
+        "rightLeg": "MhBone_018",
+        "rightWing": "MhBone_027",
+        "tail": "MhBone_143"
+      },
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "defaultAnimation": "MAIN | em125_00 | 0001",
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "gazeEyes": [],
+      "gazeHead": {
+        "forward": [
+          0,
+          0.145621,
+          0.98934
+        ],
+        "maxDegrees": 35,
+        "neutralForward": [
+          0.11721832,
+          -0.63311947,
+          0.76512718
+        ],
+        "neutralUp": [
+          -0.05739347,
+          0.76483209,
+          0.64166803
+        ],
+        "node": "MhBone_003",
+        "pitch": [
+          -42,
+          89
+        ],
+        "yaw": [
+          -106,
+          63
+        ]
+      },
+      "gazeNeckChain": [
+        {
+          "forward": [
+            0.00597555,
+            -0.8606029,
+            -0.50924153
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.01362742,
+            -0.55940318,
+            0.82878367
+          ],
+          "neutralUp": [
+            -0.0049614,
+            0.82888826,
+            0.5593922
+          ],
+          "node": "MhBone_100",
+          "pitch": [
+            -86,
+            4.5
+          ],
+          "share": 0.25,
+          "yaw": [
+            -5.3,
+            9.4
+          ]
+        },
+        {
+          "forward": [
+            0.00671958,
+            -0.65401169,
+            -0.7564546
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.00597555,
+            -0.8606029,
+            -0.50924153
+          ],
+          "neutralUp": [
+            0.00386024,
+            -0.50922697,
+            0.8606236
+          ],
+          "node": "MhBone_101",
+          "pitch": [
+            -66.4,
+            22.1
+          ],
+          "share": 0.25,
+          "yaw": [
+            -36.4,
+            32.1
+          ]
+        },
+        {
+          "forward": [
+            0.10304173,
+            -0.98495385,
+            0.13873827
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.00671958,
+            -0.65401169,
+            -0.7564546
+          ],
+          "neutralUp": [
+            0.04217429,
+            -0.75561324,
+            0.6536589
+          ],
+          "node": "MhBone_102",
+          "pitch": [
+            -2.6,
+            80.2
+          ],
+          "share": 0.25,
+          "yaw": [
+            -18.6,
+            24.1
+          ]
+        },
+        {
+          "forward": [
+            0.11721832,
+            -0.63311947,
+            0.76512718
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.10304173,
+            -0.98495385,
+            0.13873827
+          ],
+          "neutralUp": [
+            -0.01488488,
+            0.1379382,
+            0.99032898
+          ],
+          "node": "MhBone_103",
+          "pitch": [
+            -25.8,
+            69.7
+          ],
+          "share": 0.25,
+          "yaw": [
+            -26.7,
+            33.3
+          ]
+        }
+      ],
+      "hiddenNodes": [],
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": [
+        {
+          "baseSha": "192741d864ee2ec822889849c1c20fdb293f0bc8d1eaad5a260132d0e8dae1cf",
+          "defaultEnabled": false,
+          "disableEmissive": true,
+          "file": "Namielle_Desktop_Mesh.glb",
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_2__Ch_EM125_Mt__body",
+            "LOD_0_Group_0_Sub_3__Ch_EM125_Mt__body",
+            "LOD_0_Group_0_Sub_4__Ch_EM125_Mt__body",
+            "LOD_0_Group_0_Sub_65__Ch_EM125_Mt__toge",
+            "LOD_0_Group_100_Sub_7__Ch_EM125_Mt__body",
+            "LOD_0_Group_100_Sub_8__Ch_EM125_Mt__body",
+            "LOD_0_Group_101_Sub_10__Ch_EM125_Mt__body",
+            "LOD_0_Group_101_Sub_11__Ch_EM125_Mt__body",
+            "LOD_0_Group_101_Sub_9__Ch_EM125_Mt__body",
+            "LOD_0_Group_102_Sub_12__Ch_EM125_Mt__body",
+            "LOD_0_Group_102_Sub_13__Ch_EM125_Mt__body",
+            "LOD_0_Group_102_Sub_14__Ch_EM125_Mt__body",
+            "LOD_0_Group_102_Sub_15__Ch_EM125_Mt__body",
+            "LOD_0_Group_102_Sub_16__Ch_EM125_Mt__body",
+            "LOD_0_Group_10_Sub_5__Ch_EM125_Mt__body"
+          ],
+          "id": "desktop-mesh",
+          "jointCount": 219,
+          "kind": "mesh",
+          "refraction": true,
+          "releaseTag": "namielle-mesh-rig-2026-12-22",
+          "sha": "ee305e892972652807bf1d23e9c6b425e7e73c044e301b0648a5c4cce633e974",
+          "showNodes": [
+            "Namielle_DesktopMesh_01",
+            "Namielle_DesktopMesh_02",
+            "Namielle_DesktopMesh_03",
+            "Namielle_DesktopMesh_04",
+            "Namielle_DesktopMesh_05",
+            "Namielle_DesktopMesh_06",
+            "Namielle_DesktopMesh_07",
+            "Namielle_DesktopMesh_08",
+            "Namielle_DesktopMesh_09",
+            "Namielle_DesktopMesh_10",
+            "Namielle_DesktopMesh_11",
+            "Namielle_DesktopMesh_12",
+            "Namielle_DesktopMesh_13",
+            "Namielle_DesktopMesh_14",
+            "Namielle_DesktopMesh_15",
+            "Namielle_DesktopMesh_16",
+            "Namielle_DesktopMesh_17"
+          ],
+          "size": 59814800,
+          "title": "龙缝模式"
+        }
+      ]
+    }
+  ]
+}

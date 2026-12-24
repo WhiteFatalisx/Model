@@ -1,14 +1,16 @@
-# 模型资料
+# 模型目录
 
-- [轻量索引](catalog/index.json)
-- [按 EM 分组的完整配置](catalog/groups/)
-- [兼容旧版本的完整目录](catalog.json)
-- [完整目录 Schema](catalog.schema.json)
-- [索引 Schema](catalog/index.schema.json)
-- [资源接入规范](CONTRIBUTING.md)
-- [导出与校验工具](../tools/catalog/)
-- [验证记录及技术说明](../docs/)
+[用户使用手册](../docs/USER_GUIDE.md) · [完整资源接入规范](CONTRIBUTING.md) · [目录生成与校验](../tools/catalog/README.md)
 
-以组文件中的真实资源身份为准。索引只用于浏览、筛选和定位；模型配置在查看时按需载入。不得单独修改索引内的哈希或大小，必须由生成工具重算。
+## 作者维护入口
 
-历史的 CONTRIBUTING_AI.md 保留为完整兼容副本；已有验证器的命令和位置不变。模型二进制仍由已配置 Release 提供。
+- [catalog/info/](catalog/info/)：按 EM 的真实模型身份、显示信息和基础资产下载字段。
+- [catalog/features/](catalog/features/)：与 info 精确对应的模型功能、换装、附件及原始动画等配置。
+
+## 生成文件（请勿人工编辑）
+
+- [catalog/index-v2.json](catalog/index-v2.json)：新版双分区轻量索引。
+- [catalog/index.json](catalog/index.json)、[catalog/groups/](catalog/groups/)：兼容 v1 完整 EM 组。
+- [catalog.json](catalog.json)：兼容旧客户端完整目录。
+
+旧贡献入口 CONTRIBUTING_AI.md 保留完整同步副本。资产校验器原路径保持。查看 [全部技术文档](../docs/)。

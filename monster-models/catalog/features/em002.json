@@ -1,0 +1,531 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em002_00",
+      "sha": "867f8bc08ef573408895075a1f4f52a03d56de359b8700fc00d4abb354898512",
+      "ambientLux": 38000,
+      "cameraAnchor": "MhBone_000",
+      "cameraFollowDefault": false,
+      "cameraFollowTargets": {
+        "body": "MhBone_002",
+        "head": "MhBone_003",
+        "leftClaw": "MhBone_084",
+        "leftFoot": "MhBone_080",
+        "leftLeg": "MhBone_014",
+        "leftWing": "MhBone_023",
+        "neck": "MhBone_101",
+        "rightClaw": "MhBone_094",
+        "rightFoot": "MhBone_090",
+        "rightLeg": "MhBone_018",
+        "rightWing": "MhBone_027",
+        "tail": "MhBone_143"
+      },
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "defaultAnimation": "MAIN | em002_00 | 0001",
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "gazeEyes": [],
+      "gazeHead": {
+        "forward": [
+          0.002028,
+          0.114941,
+          0.99337
+        ],
+        "maxDegrees": 35,
+        "neutralForward": [
+          0.00340149,
+          0.06276404,
+          0.9980226
+        ],
+        "neutralUp": [
+          0.01004143,
+          0.99797591,
+          -0.06279533
+        ],
+        "node": "MhBone_003",
+        "pitch": [
+          -77,
+          83
+        ],
+        "yaw": [
+          -44,
+          89
+        ]
+      },
+      "gazeLookUpDegrees": 17,
+      "gazeNeckChain": [
+        {
+          "forward": [
+            0.0339159,
+            0.44899537,
+            0.89289018
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.04571292,
+            0.51034357,
+            0.85875478
+          ],
+          "neutralUp": [
+            -0.00378206,
+            0.8597357,
+            -0.5107252
+          ],
+          "node": "MhBone_100",
+          "pitch": [
+            -39.9,
+            41.1
+          ],
+          "share": 0.25,
+          "yaw": [
+            -23.6,
+            22.7
+          ]
+        },
+        {
+          "forward": [
+            0.01951844,
+            0.5012744,
+            0.86506821
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.0339159,
+            0.44899537,
+            0.89289018
+          ],
+          "neutralUp": [
+            -0.00118544,
+            0.89342161,
+            -0.44921757
+          ],
+          "node": "MhBone_101",
+          "pitch": [
+            -60.1,
+            34.7
+          ],
+          "share": 0.25,
+          "yaw": [
+            -34.5,
+            35.7
+          ]
+        },
+        {
+          "forward": [
+            0.00930111,
+            0.28403059,
+            0.9587701
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.01951844,
+            0.5012744,
+            0.86506821
+          ],
+          "neutralUp": [
+            0.00270196,
+            0.86520343,
+            -0.50141372
+          ],
+          "node": "MhBone_102",
+          "pitch": [
+            -70.3,
+            20.4
+          ],
+          "share": 0.25,
+          "yaw": [
+            -40.7,
+            38.4
+          ]
+        },
+        {
+          "forward": [
+            0.00340149,
+            0.06276404,
+            0.9980226
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.00930111,
+            0.28403059,
+            0.9587701
+          ],
+          "neutralUp": [
+            0.00834444,
+            0.95875615,
+            -0.28410741
+          ],
+          "node": "MhBone_103",
+          "pitch": [
+            -53.9,
+            24.4
+          ],
+          "share": 0.25,
+          "yaw": [
+            -29.4,
+            30.9
+          ]
+        }
+      ],
+      "hiddenNodes": [],
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": []
+    },
+    {
+      "id": "em002_01",
+      "sha": "7641a09992bb0f2ac106edbdd6441d79d67963d0c5f36f76f6d556ca12cccdb9",
+      "ambientLux": 38000,
+      "cameraAnchor": "MhBone_000",
+      "cameraFollowDefault": false,
+      "cameraFollowTargets": {
+        "body": "MhBone_002",
+        "head": "MhBone_003",
+        "leftClaw": "MhBone_084",
+        "leftFoot": "MhBone_080",
+        "leftLeg": "MhBone_014",
+        "leftWing": "MhBone_023",
+        "neck": "MhBone_101",
+        "rightClaw": "MhBone_094",
+        "rightFoot": "MhBone_090",
+        "rightLeg": "MhBone_018",
+        "rightWing": "MhBone_027",
+        "tail": "MhBone_143"
+      },
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "defaultAnimation": "MAIN | em002_00 | 0001",
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "gazeEyes": [],
+      "gazeHead": {
+        "forward": [
+          0.002028,
+          0.114941,
+          0.99337
+        ],
+        "maxDegrees": 35,
+        "neutralForward": [
+          0.00340149,
+          0.06276404,
+          0.9980226
+        ],
+        "neutralUp": [
+          0.01004143,
+          0.99797591,
+          -0.06279533
+        ],
+        "node": "MhBone_003",
+        "pitch": [
+          -77,
+          83
+        ],
+        "yaw": [
+          -44,
+          89
+        ]
+      },
+      "gazeNeckChain": [
+        {
+          "forward": [
+            0.0339159,
+            0.44899537,
+            0.89289018
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.04571292,
+            0.51034357,
+            0.85875478
+          ],
+          "neutralUp": [
+            -0.00378206,
+            0.8597357,
+            -0.5107252
+          ],
+          "node": "MhBone_100",
+          "pitch": [
+            -40.3,
+            43
+          ],
+          "share": 0.25,
+          "yaw": [
+            -25.5,
+            21.9
+          ]
+        },
+        {
+          "forward": [
+            0.01951844,
+            0.5012744,
+            0.86506821
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.0339159,
+            0.44899537,
+            0.89289018
+          ],
+          "neutralUp": [
+            -0.00118544,
+            0.89342161,
+            -0.44921757
+          ],
+          "node": "MhBone_101",
+          "pitch": [
+            -62.2,
+            34.9
+          ],
+          "share": 0.25,
+          "yaw": [
+            -33.2,
+            36.6
+          ]
+        },
+        {
+          "forward": [
+            0.00930111,
+            0.28403059,
+            0.9587701
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.01951844,
+            0.5012744,
+            0.86506821
+          ],
+          "neutralUp": [
+            0.00270196,
+            0.86520343,
+            -0.50141372
+          ],
+          "node": "MhBone_102",
+          "pitch": [
+            -69.6,
+            19.5
+          ],
+          "share": 0.25,
+          "yaw": [
+            -40.7,
+            41.1
+          ]
+        },
+        {
+          "forward": [
+            0.00340149,
+            0.06276404,
+            0.9980226
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.00930111,
+            0.28403059,
+            0.9587701
+          ],
+          "neutralUp": [
+            0.00834444,
+            0.95875615,
+            -0.28410741
+          ],
+          "node": "MhBone_103",
+          "pitch": [
+            -52.5,
+            24.4
+          ],
+          "share": 0.25,
+          "yaw": [
+            -29.6,
+            31.6
+          ]
+        }
+      ],
+      "hiddenNodes": [],
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": []
+    },
+    {
+      "id": "em002_02",
+      "sha": "f21ee7ed449e73800dd9f747afbb791e9183bae1bd517f79a8865e67eaf6591c",
+      "ambientLux": 38000,
+      "cameraAnchor": "MhBone_000",
+      "cameraFollowDefault": false,
+      "cameraFollowTargets": {
+        "body": "MhBone_002",
+        "head": "MhBone_003",
+        "leftClaw": "MhBone_084",
+        "leftFoot": "MhBone_080",
+        "leftLeg": "MhBone_014",
+        "leftWing": "MhBone_023",
+        "neck": "MhBone_101",
+        "rightClaw": "MhBone_094",
+        "rightFoot": "MhBone_090",
+        "rightLeg": "MhBone_018",
+        "rightWing": "MhBone_027",
+        "tail": "MhBone_143"
+      },
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "defaultAnimation": "MAIN | em002_00 | 0001",
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "gazeEyes": [],
+      "gazeHead": {
+        "forward": [
+          0.002028,
+          0.114941,
+          0.99337
+        ],
+        "maxDegrees": 35,
+        "neutralForward": [
+          0.00340149,
+          0.06276404,
+          0.9980226
+        ],
+        "neutralUp": [
+          0.01004143,
+          0.99797591,
+          -0.06279533
+        ],
+        "node": "MhBone_003",
+        "pitch": [
+          -77,
+          83
+        ],
+        "yaw": [
+          -61,
+          89
+        ]
+      },
+      "gazeNeckChain": [
+        {
+          "forward": [
+            0.0339159,
+            0.44899537,
+            0.89289018
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.04571292,
+            0.51034357,
+            0.85875478
+          ],
+          "neutralUp": [
+            -0.00378206,
+            0.8597357,
+            -0.5107252
+          ],
+          "node": "MhBone_100",
+          "pitch": [
+            -39.3,
+            41.9
+          ],
+          "share": 0.25,
+          "yaw": [
+            -24.5,
+            21.3
+          ]
+        },
+        {
+          "forward": [
+            0.01951844,
+            0.5012744,
+            0.86506821
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.0339159,
+            0.44899537,
+            0.89289018
+          ],
+          "neutralUp": [
+            -0.00118544,
+            0.89342161,
+            -0.44921757
+          ],
+          "node": "MhBone_101",
+          "pitch": [
+            -62,
+            35.4
+          ],
+          "share": 0.25,
+          "yaw": [
+            -33.8,
+            37.8
+          ]
+        },
+        {
+          "forward": [
+            0.00930111,
+            0.28403059,
+            0.9587701
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.01951844,
+            0.5012744,
+            0.86506821
+          ],
+          "neutralUp": [
+            0.00270196,
+            0.86520343,
+            -0.50141372
+          ],
+          "node": "MhBone_102",
+          "pitch": [
+            -68.5,
+            19.3
+          ],
+          "share": 0.25,
+          "yaw": [
+            -42.7,
+            39.9
+          ]
+        },
+        {
+          "forward": [
+            0.00340149,
+            0.06276404,
+            0.9980226
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.00930111,
+            0.28403059,
+            0.9587701
+          ],
+          "neutralUp": [
+            0.00834444,
+            0.95875615,
+            -0.28410741
+          ],
+          "node": "MhBone_103",
+          "pitch": [
+            -53.6,
+            24.7
+          ],
+          "share": 0.25,
+          "yaw": [
+            -30.4,
+            32.4
+          ]
+        }
+      ],
+      "hiddenNodes": [],
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": []
+    }
+  ]
+}

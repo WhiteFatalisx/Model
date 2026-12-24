@@ -1,0 +1,198 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em132_05",
+      "sha": "4d986222c4f38db4e020fed110fbcbce5f7a35931d9d55241891f814f7eb22e2",
+      "ambientLux": 38000,
+      "cameraAnchor": "Cog",
+      "cameraFollowDefault": false,
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "gazeEyes": [],
+      "gazeHead": {
+        "forward": [
+          0,
+          0.631083,
+          0.775715
+        ],
+        "maxDegrees": 35,
+        "neutralForward": [
+          0.05603664,
+          -0.86832706,
+          0.49281641
+        ],
+        "neutralUp": [
+          -0.0128181,
+          0.49292564,
+          0.86997702
+        ],
+        "node": "Head_00",
+        "pitch": [
+          -51,
+          89
+        ],
+        "yaw": [
+          -53,
+          58
+        ]
+      },
+      "gazeLookUpDegrees": 20,
+      "gazeNeckChain": [
+        {
+          "forward": [
+            0.01720805,
+            -0.9731358,
+            0.22958788
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.01560459,
+            -0.239493,
+            0.97077268
+          ],
+          "neutralUp": [
+            0.01868704,
+            0.97079117,
+            0.23919718
+          ],
+          "node": "Neck_00",
+          "pitch": [
+            -85,
+            3.5
+          ],
+          "share": 0.25,
+          "yaw": [
+            -24.8,
+            23.4
+          ]
+        },
+        {
+          "forward": [
+            0.03268063,
+            -0.99815991,
+            0.05107608
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.01720805,
+            -0.9731358,
+            0.22958788
+          ],
+          "neutralUp": [
+            0.00281254,
+            0.22966809,
+            0.97326495
+          ],
+          "node": "Neck_01",
+          "pitch": [
+            -59.5,
+            34.8
+          ],
+          "share": 0.25,
+          "yaw": [
+            -16.2,
+            15.6
+          ]
+        },
+        {
+          "forward": [
+            0.04293197,
+            -0.99904409,
+            -0.00823093
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.03268063,
+            -0.99815991,
+            0.05107608
+          ],
+          "neutralUp": [
+            0.0312715,
+            0.05209954,
+            0.99815216
+          ],
+          "node": "Neck_02",
+          "pitch": [
+            -55.6,
+            30.2
+          ],
+          "share": 0.25,
+          "yaw": [
+            -17.3,
+            14.8
+          ]
+        },
+        {
+          "forward": [
+            0.05603664,
+            -0.86832706,
+            0.49281641
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.04293197,
+            -0.99904409,
+            -0.00823093
+          ],
+          "neutralUp": [
+            -0.01973135,
+            -0.00908478,
+            0.99976404
+          ],
+          "node": "Neck_03",
+          "pitch": [
+            -33.3,
+            65
+          ],
+          "share": 0.25,
+          "yaw": [
+            -26.9,
+            28.1
+          ]
+        }
+      ],
+      "hiddenNodes": [],
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": [
+        {
+          "baseSha": "4d986222c4f38db4e020fed110fbcbce5f7a35931d9d55241891f814f7eb22e2",
+          "defaultEnabled": false,
+          "file": "Primordial_Malzeno_Bloodlust_EX3_OriginalIntact.glb",
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_0__em132_05_body_tex",
+            "LOD_0_Group_0_Sub_1__em132_05_body_alpha",
+            "LOD_0_Group_0_Sub_2__em132_05_eye_tex",
+            "LOD_0_Group_10_Sub_0__em132_05_wing_L_tex",
+            "LOD_0_Group_11_Sub_0__em132_05_wing_R_tex"
+          ],
+          "id": "bloodlust",
+          "jointCount": 179,
+          "kind": "mesh",
+          "refraction": false,
+          "releaseTag": "elder-models-2026-12-22",
+          "sha": "6dd75a76a824917afed5acb0a87c3884036af249f5c471cce087b7fe83bbc511",
+          "showNodes": [
+            "EX3_LOD_0_Group_0_Sub_0__em132_05_body_tex",
+            "EX3_LOD_0_Group_0_Sub_1__em132_05_body_alpha",
+            "EX3_LOD_0_Group_0_Sub_2__em132_05_eye_tex",
+            "EX3_LOD_0_Group_10_Sub_0__em132_05_wing_L_tex",
+            "EX3_LOD_0_Group_11_Sub_0__em132_05_wing_R_tex",
+            "EX3_LOD_0_Group_1_Sub_0__em132_05_hire_tex",
+            "EX3_LOD_0_Group_2_Sub_0__em132_05_body_tex",
+            "EX3_LOD_0_Group_2_Sub_1__em132_05_tigire",
+            "EX3_LOD_0_Group_2_Sub_2__em132_05_hire_tex"
+          ],
+          "size": 41310372,
+          "title": "血气蚀烈形态"
+        }
+      ]
+    }
+  ]
+}

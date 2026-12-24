@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em111_00",
+      "em": "em111",
+      "title": "风漂龙",
+      "nameEn": "Legiana",
+      "nameJa": "レイギエナ",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "飞龙种",
+      "detail": "山歌对唱一号",
+      "iconFile": "Legiana_Icon.png",
+      "iconSize": 89478,
+      "iconSha": "40ec1ead7d6e54c0cf1ac20e56eea83b93aecefc0abc099750952740d9a15f0b",
+      "releaseTag": "legiana-world-2026-12-22",
+      "file": "Legiana_All_Actions.glb",
+      "size": 98181300,
+      "sha": "1e53c3147f886eb6d2229dfc4963e153d9d7819251d545bbc0789cb6c8dbfc87"
+    },
+    {
+      "id": "em111_05",
+      "em": "em111",
+      "variantOf": "em111_00",
+      "title": "霜翼风漂龙",
+      "nameEn": "Shrieking Legiana",
+      "nameJa": "凍て刺すレイギエナ",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "飞龙种",
+      "detail": "山歌对唱2号",
+      "iconFile": "ShriekingLegiana_Icon.png",
+      "iconSize": 90403,
+      "iconSha": "d37d933a6695a36b83da3a529f5cdc23c7f27c986472588f499f8a9d71aba7c7",
+      "releaseTag": "legiana-world-2026-12-22",
+      "file": "ShriekingLegiana_All_Actions.glb",
+      "size": 130684112,
+      "sha": "d624aa8a0a7645299d896c1d8903b91b7eb2136459882c8a4ff1d04862eea216"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em125_00",
+      "em": "em125",
+      "title": "溟波龙",
+      "nameEn": "Namielle",
+      "nameJa": "ネロミェール",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "古龙种",
+      "detail": "抽水马桶",
+      "iconFile": "Namielle_Icon.png",
+      "iconSize": 125541,
+      "iconSha": "7d23df9fd06285ff46b04ced801f536c5ba513a548df4c4751a4998208f0d840",
+      "releaseTag": "namielle-mesh-rig-2026-12-22",
+      "file": "Namielle_All_Actions_ModRig.glb",
+      "size": 121994680,
+      "sha": "192741d864ee2ec822889849c1c20fdb293f0bc8d1eaad5a260132d0e8dae1cf"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em132_05",
+      "em": "em132",
+      "title": "原初爵银龙",
+      "nameEn": "Primordial Malzeno",
+      "nameJa": "原初を刻むメル・ゼナ",
+      "game": "怪物猎人：崛起",
+      "games": [
+        "怪物猎人：崛起"
+      ],
+      "species": "古龙种",
+      "detail": "烧爵",
+      "iconFile": "Primordial_Malzeno_Icon.png",
+      "iconSize": 102658,
+      "iconSha": "0c44f9340324656e829f696cf0e42978b3255f819cfe29ff3f870f73f2a407de",
+      "releaseTag": "elder-models-2026-12-22",
+      "file": "Primordial_Malzeno_All_Actions_OriginalIntact.glb",
+      "size": 222162056,
+      "sha": "4d986222c4f38db4e020fed110fbcbce5f7a35931d9d55241891f814f7eb22e2"
+    }
+  ]
+}

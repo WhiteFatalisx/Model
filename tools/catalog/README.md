@@ -1,12 +1,34 @@
-# EM 目录拆分与作者/管理器流程
+# EM 目录生成与校验
 
-远程目录：
-- monster-models/catalog/index.json：schema:1、轻量 models（包括 nested sourceForms）、groups（EM、固定相对路径、size、sha256、真实成员ID）、legacySha、legacySize、legacyBlob。
-- monster-models/catalog/groups/em001.json 等：schema:1 与该族完整 models。以原 variantOf 根 EM 为准，sourceForms 继续在真实锚点内保存；非EM鹭鹰龙的 ch07/ch04_900_0000 都在 em1164.json，真实ID不改。
-- monster-models/catalog.json：严格同源、面向旧客户端和旧管理器。
+本工具以真实 EM 族为文件名迁移、组装、校验 v2 双分区和所有旧版派生文件。适用 26.12.24.2 / 管理工具 1.38；已发布的 26.12.24.1 / 1.37 继续读取和编辑兼容 v1。
 
-首次发布使用 split_catalog.py split <完整旧 catalog.json> <暂存目录>，之后每个怪物组 JSON 为作者入口。编辑、增减合法组文件后运行 split_catalog.py assemble <monster-models根目录> [新的暂存目录]，重建摘要索引与 legacy，再执行 split_catalog.py verify <暂存目录>。所有新/改/删组、索引、legacy 必须同一次仓库提交；不要单独发布部分 files 或直接改 SHA。旧管理器若暂时仍写 legacy，新客户端刷新会轻量比较 GitHub 目录记录的 catalog.json Git blob SHA，并在不一致时走 legacy，不下载所有组。新管理器应统一提交三部分。
+## 文件与编辑规则
 
-新版读索引后只使用摘要显示/筛选/识别下载及校验大小；选定模型才后台读取这一 EM 组，sha256/size/路径/成员/摘要完全验证通过后才进入渲染。组以内容SHA缓存；组失效时可读同一 revision 的 legacy；不能将摘要、过期或混合版本用于渲染。组内切换复用已验证完整组内存。相同文件/sha/size仍复用旧下载；多怪场景也只在添加已下载模型时解析对应组。旧应用仍读 catalog.json。离线新首次未读过的组需完整旧目录同版本已缓存，或恢复网络下载。轻量 Git metadata 检查暂不可用时不能保证立刻发现旧管理器单文件更新，下一次刷新恢复后会检查；推荐迁移到原子生成流程。
+- **作者入口**：monster-models/catalog/info/emNNN.json 与 features/emNNN.json。每族必须双文件齐全，所有 info 与 features 对象的 id、sha 与嵌套 sourceForms 顺序精确匹配。新增未知功能字段写 features。
+- **派生文件，禁止人工编辑**：catalog/index-v2.json、catalog/index.json、catalog/groups/emNNN.json、catalog.json。它们同时生成，分别适配新版、v1 与旧完整目录。
+- 所有分区、组、摘要与旧完整目录实行 512 KiB 上限，文件的 SHA-256 以实际 UTF-8 字节计算。正文配置不嵌入大二进制图片或 GLB。
 
-现有协议上限：摘要及单组各512KiB，模型目录32条在当前版本无需增加此限；原有独立大型 bodyConfiguration 等仍保留真实资产引用，不嵌入组。新增组必须是真正有效的规范EM与真实形态ID。
+格式：info、features 及派生 groups 使用 UTF-8、LF、2 个空格缩进和末尾换行；info 遵循固定 ROW_ORDER，features 行 id、sha 优先，剩余键字典序，sourceForms 固定最后，递归同规则；任意通用嵌套对象键排序、数组保持原顺序。派生 v1/v2 索引和旧兼容文件保持紧凑。不同生成实现必须用各自实际输出字节重算全部指针。
+
+## 命令
+
+在仓库根目录执行：
+
+首次迁移旧完整目录（输出为独立暂存目录）：
+
+```sh
+python tools/catalog/split_catalog.py split monster-models/catalog.json ./catalog-staging
+python tools/catalog/split_catalog.py verify ./catalog-staging
+```
+
+日常维护只修改相应 info/features 对文件，然后：
+
+```sh
+python tools/catalog/split_catalog.py assemble monster-models
+python tools/catalog/split_catalog.py verify monster-models
+python monster-models/validate_submission.py monster-models/catalog.json --catalog-only
+```
+
+可为 assemble 指定独立输出目录。新增族同时新建合法 EM 名称的两个分区；删除族移除双分区，生成器清理对应派生旧组，不能删除无关资源。verify 拒绝缺分区、身份/SHA不匹配、顺序或层级变化、跨区字段重复、篡改字节及新旧目录漂移。未知功能字段完整保留。将双 canonical 分区与所有派生文件同一次仓库提交。
+
+`python tools/catalog/test_catalog_v2.py monster-models` 可运行真实目录及负样本测试（测试在临时目录运行，不改仓库）；完整模型资产仍使用对应资源验证器。

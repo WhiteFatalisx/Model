@@ -1,6 +1,17 @@
 # Valstrax 模型资源接入规范
 
-协议：`schema: 1`｜建议客户端：26.12.22.25 及以上｜仓库：`WhiteFatalisx/Model`
+协议：`schema: 1`｜v2 接口最低客户端：26.12.24.2｜最低管理工具：1.38｜仓库：`WhiteFatalisx/Model`
+
+## 版本及管理入口
+
+| 版本 | 用途 |
+|---|---|
+| 客户端 26.12.24.2 | v2 信息与功能分区、按需载入 |
+| 管理工具 1.38 | v2 双分区管理、生成派生兼容文件并一次提交 |
+| 客户端 26.12.24.1（构建 401） / 管理工具 1.37 | 已发布的 v1 完整 EM 组与索引 |
+| 更早版本及管理工具 1.36 | 旧完整目录。修改旧目录后须重新执行迁移及一致性校验；不得单独发布过期派生文件。 |
+
+下文较早的版本号为对应功能的历史最低版本；新版功能及完整接口以现行版本为准。软件版本独立参阅 独立仓库 [WhiteFatalisx/Valstrax 的根 update.json](https://github.com/WhiteFatalisx/Valstrax/blob/main/update.json)；26.12.24.2 为旧更新渠道迁移桥，正式 APK Release 标签及文件名采用 vYY.MM.DD.N/Valstrax-YY.MM.DD.N.apk。正式 APK 由 [Valstrax Releases](https://github.com/WhiteFatalisx/Valstrax/releases) 提供；旧软件更新渠道仅用于一次迁移。Model 仅维护模型资源，不保存软件发布元数据；docfeed 的其他业务保持原样。
 
 ## 1. 交付清单
 
@@ -99,20 +110,48 @@
 
 适用于网格形状变更与普通身体材质/状态分离。指定 `inheritSurfaceNodes`（不超过 128 个节点，属于模式的 `showNodes`，具有明确的替换基础节点），可选 `surfaceStateFrom`（较低优先级的 mesh 模式 ID）。未启用状态时使用基础模型对应材质；启用状态时，仅状态覆盖的相同基础节点使用状态材质，其余沿用基础材质。保持接收网格、骨骼与动画，仅借用材质实例。独立且未列入的节点不参与。必须保持材质内部名、alphaMode、顶点属性集合、相同 UV 图集（严格相同或双向至少三分之一 UV 重合且至少 64 个唯一坐标），并保持一对一 primitive。禁止与 `inheritEmissiveFrom` 同时配置接收模式，禁止循环和同互斥组状态。退出时先恢复材质，再释放源资源。最低客户端版本：26.12.23.4。
 
+### 3.8 自发光颜色映射
+
+`emissiveTint` 为三个 0–1 的 sRGB 数值，例如 `[0.72, 0.18, 1.0]` 为紫色。仅适用于 mesh 模式已有 UV0 的 PNG 自发光贴图；取原贴图每像素最大 RGB 通道作为强度蒙版，再乘指定颜色。保留发光纹路、纯黑区域、原材质发光强度和基础色。不得与 `disableEmissive: true`、`inheritEmissiveFrom` 或 `inheritSurfaceNodes` 同时配置；不改变网格或模型文件。最低客户端版本：26.12.23.5。
+
 ## 4. 目录字段
 
-文件：[`monster-models/catalog.json`](./catalog.json)，顶层必须为 `{"schema":1,"models":[...]}`。传给维护者的 `entry.json` 可以只含一个模型对象。
+### 4.1 目录结构和 v2 分区协议
+
+| 路径 | 维护方式 |
+|---|---|
+| [catalog/info/](./catalog/info/) 下的 `emNNN.json` | **作者入口：模型信息。**身份、形态关系、名称、作品、物种、描述、基础 GLB、图标下载字段。
+| [catalog/features/](./catalog/features/) 下的 `emNNN.json` | **作者入口：功能。**真实的 MOD、换装、外观、附件、灯光、原版动作、视线跟随、物理及其他模型功能。 |
+| [catalog/index-v2.json](./catalog/index-v2.json) | **生成文件**，schema 2；轻量列表与双分区指针。 |
+| [catalog/index.json](./catalog/index.json) + [catalog/groups/](./catalog/groups/) 下的 `emNNN.json` | **生成文件**，v1 完整 EM 组与索引，兼容 26.12.24.1。 |
+| [catalog.json](./catalog.json) | **生成文件**，旧版完整目录；紧凑编码，业务数据与双分区相等。 |
+| [index-v2.schema.json](./catalog/index-v2.schema.json) / [info.schema.json](./catalog/info.schema.json) / [features.schema.json](./catalog/features.schema.json) | v2 索引及独立分区结构。 |
+
+每族的 info 和 features 文件均为 `{"schema":1,"models":[...]}`。二者的顶层模型顺序、真实 ID、GLB SHA 及 sourceForms 嵌套顺序必须逐项对应。info 仅容许下列字段：
+
+`id em sourceId title nameEn nameJa game games species detail detailEn icon iconFile iconSha iconSize file size sha releaseTag pendingKey variantOf sourceFormPrimary`，以及递归 `sourceForms`。
+
+features 每行必须重复 `id`（实际身份）与 `sha`（实际基础 GLB SHA）；所有未列入 info 允许字段的功能字段原样保存在 features。没有功能的模型行也必须包含 id 和 sha。sourceForms 递归拆分：双方应同结构、同成员、同顺序；禁止有一方缺成员、重复、其他身份或哈希不一致。除 id、sha、sourceForms 外不得有字段重复或跨区覆盖；未知新功能字段保留在 features，不丢弃。只有完整双区合并并验证通过才交给模型解析器。
+
+索引 v2：`schema` 固定为 2，`models` 为与 info 同样的列表摘要（最多 256 个顶层条目，含所有子形态总身份≤256）；`groups` 1–256 项；`legacySha`、`legacySize`、`legacyBlob` 分别为兼容完整目录的实际 SHA-256、实际字节数及 Git blob SHA-1。每组包含 `id`（`em[0-9]{3,5}`）、`ids`（组内全部真实身份，非空且唯一）、`info`、`features` 两个引用。每项引用仅含 `path`（固定 `info/<id>.json` 或 `features/<id>.json`）、`size`（2–524288 实际字节）、`sha`（64 位小写 SHA-256）。不接受完整网址、跨目录、混合版本或配置自引用。索引、每个分区、派生的完整组与旧兼容完整目录各限 512 KiB。原有大型换装 sidecar 继续使用独立经校验的引用。
+
+客户端优先 v2 索引，仅在实际选择模型时按需取得所需分区，校验精确路径、实际大小、SHA、成员、摘要及嵌套身份后合并。缓存按配置文件内容身份，完整组失败回退经验证的 v1 或旧兼容目录，不以单一区域当作完整模型。发布前后如有旧编辑器只修改兼容目录，重新迁移并统一生成发布文件。该兼容策略不允许以修改哈希掩盖不一致。
+
+所有新/改/删 info 与 features 必须成对编辑；v1 groups、index、index-v2、legacy 全部由生成器派生，并在同一次提交更新。禁止在派生旧组或索引中人工新增能力、改哈希或单独编辑。
+
+### 4.2 模型条目字段
 
 | 字段 | 类型和要求 |
 |---|---|
-| id | 唯一稳定 ID；正则 `em[0-9]{3,5}_[a-z0-9]{1,20}` |
-| em | 怪物编号（例 `em124`），须与 id 前缀一致 |
+| id | 唯一稳定身份。真实 EM 条目使用 `em[0-9]{3,5}_[a-z0-9]{1,20}`，非 EM 子形态见 sourceId。 |
+| em | EM 条目必填真实怪物编号，与 id 前缀一致；非 EM 子形态省略，不得虚构。 |
+| sourceId / sourceForms / sourceFormPrimary | 真实非 EM 源编号和跨来源形态关系；仅独立 EM 锚点可声明 1–8 项 sourceForms，primary 必须是锚点或成员的真实 ID。 |
 | variantOf | 可选，26.12.22.23 起支持；另一个完整模型条目的 ID，必须同 EM、存在且不是另一个形态。 |
 | title | 中文名，1–38 字符 |
-| nameEn / nameJa | 英文、日本语名称 |
+| nameEn / nameJa | 可选真实英文、日文名称，各 ≤96 字符。 |
 | game / games | 单作品名称 / 作品名称数组 |
 | species | 物种名称 |
-| detail | 简要备注，≤100 字符 |
+| detail / detailEn | 简要备注，各 ≤100 字符。注明未移植功能。 |
 | releaseTag | 真实已发布或待创建的 Release 标签；`[A-Za-z0-9][A-Za-z0-9_.-]{0,79}` |
 | file / size / sha | GLB 文件名 / 实际字节数 / 64 位小写 SHA-256 |
 | iconFile / iconSize / iconSha | PNG 文件名 / 实际字节数 / SHA-256；三项同时提供 |
@@ -122,19 +161,19 @@
 | keyLux / fillLux / ambientLux | 可选 0–150000；默认 55000 / 24000 / 38000 |
 | defaultAnimation | 可选完整且实际存在的动作内部名，≤160 字符 |
 | loopDefault / displacementDefault / cameraFollowDefault | 可选布尔；默认 true / true / false |
-| mods | 数组，最多 16 项；无 MOD 必须填写 `[]` |
+| mods | 通常≤16 项；存在 appearance 的真实嵌套源形态≤64 项。无 MOD 建议填 `[]`。 |
 | rootMotion | 可选位移文件对象；无文件时省略 |
+| appearance / attachedSkins | 可选外观与附加装备，须绑定实际资源身份及骨架，见对应章节。 |
+| bodyConfiguration | 可选独立换装配置引用，见鹭鹰龙换装章节。 |
+| noShadowNodes | 可选，≤32 个真实唯一可见渲染节点，仅用于确认存在局部假黑块的网格。 |
+| previewScale | 可选，绑定基础 GLB 的 SHA、唯一整模根节点及 1–32 个真实动作内部名；见第 7 节。 |
 
 完整模型形态使用 `variantOf` 指向同一 EM 下的真实主条目 ID。每种形态仍单独上传 GLB、图标、动作及 SHA-256；图鉴仅显示主条目，查看器允许切换形态。此字段不可用于只有局部网格的 MOD，也不可形成多级或循环引用。
 
-每种完整形态使用自己的稳定 ID、GLB、图标、真实动作名称、默认动作及 `mods`，不继承主模型骨架或局部网格配置；原版与亚种允许不同骨骼和动作数量。各形态按 SHA 独立下载、校验和更新，切换先释放旧模型再载入新模型。若同一族有多个变种，均直接指向主模型（如 `em001_01`、`em001_02` 的 `variantOf` 均为 `em001_00`）。提交独立资产时执行原有 GLB 校验；合并目录时额外执行 `python validate_submission.py catalog.json --catalog-only`，拒绝缺父项、跨 EM、重复 ID、多级关系或重复的整模型文件名。
+每种完整形态使用自己的稳定 ID、GLB、图标、真实动作名称、默认动作及 `mods`，不继承主模型骨架或局部网格配置；原版与亚种允许不同骨骼和动作数量。各形态按 SHA 独立下载、校验和更新，切换在同一查看页完成，下载/校验期间锁定操作，验证成功后替换；失败恢复原状态。若同一族有多个变种，均直接指向主模型（如 `em001_01`、`em001_02` 的 `variantOf` 均为 `em001_00`）。提交独立资产时执行原有 GLB 校验；合并目录时执行第 5 节分组生成与目录校验命令，拒绝缺父项、跨 EM、重复 ID、多级关系或重复的整模型文件名。
 
 MOD 对象：`id`（唯一，`[a-z0-9][a-z0-9_-]{0,31}`）、`title`（功能显示名，≤48 字符）、`kind`（mesh）、`baseSha`（基础 GLB 的 SHA-256）、`releaseTag/file/size/sha`（附件实际数据）、`jointCount`（1–256）、`showNodes`（1–128 项）、`hideNodes`（0–128 项）、`refraction`（默认 false）、`defaultEnabled`（默认 false）、`exclusiveGroup`（可选，同 ID 格式）、`meshPriority` 和 `meshReplacements`（可选，成对出现，见 3.4）、`disableEmissive`（可选，见 3.5）、`inheritEmissiveFrom`、`inheritSharedAtlas`（可选，见 3.6）、`inheritSurfaceNodes`、`surfaceStateFrom`（可选，见 3.7）、`emissiveTint`（可选，见 3.8）。节点名大小写敏感；每个 MOD 节点名 ≤120 字符。
 
-
-### 3.8 自发光颜色映射
-
-`emissiveTint` 为三个 0–1 的 sRGB 数值，例如 `[0.72, 0.18, 1.0]` 为紫色。仅适用于 mesh 模式已有 UV0 的 PNG 自发光贴图；取原贴图每像素最大 RGB 通道作为强度蒙版，再乘指定颜色。保留发光纹路、纯黑区域、原材质发光强度和基础色。不得与 `disableEmissive: true`、`inheritEmissiveFrom` 或 `inheritSurfaceNodes` 同时配置；不改变网格或模型文件。最低客户端版本：26.12.23.5。
 
 ### 视角跟随部位（客户端 26.12.23.16 起）
 
@@ -228,8 +267,15 @@ MOD 对象：`id`（唯一，`[a-z0-9][a-z0-9_-]{0,31}`）、`title`（功能显
    ```
 3. 确认校验通过；在同一视角、同一原版动作和相同灯光下预览基础状态与所有可选形态。核对头、眼、角、尾、四肢、翼膜、身体与部件的完整性，检查开关前后恢复、互斥切换、连续切换、动画位移、旋转和骨骼变形。至少测试正面、侧面、背面、放大及一段展翼/伸展动作。没有 Android 真机测试时明确注明。
 4. 提交验证记录应列出原始材料清单、来源文件与通道映射、真实动作及骨骼数量、可切换状态的名称与证据、所有改动的显示/隐藏节点、近似或未移植项目、每个附件的实际字节数及 SHA-256。原始源文件、转换脚本、预览及最终 GLB 分开保存。
-5. 维护者审核后将资源上传至 Model 仓库的 Release，并将实际元数据合并至 catalog.json。不能删改其他模型条目。文件内容变更时须同步更新 size、sha，基础 GLB 变更时须重新验证全部 MOD 的 baseSha 和骨架。
-6. 客户端刷新模型列表后按需下载，SHA 变更生成新缓存。26.12.22.25 及以上会检测已下载的同 ID 基础模型更新：默认在不计流量的网络下载新版，先核验大小与 SHA-256 并原子写入，再清理对应旧缓存；失败保留原文件。启用移动数据更新后也可自动下载。附件按需下载，兼容模型或通用 MOD 无须修改 APK。
+5. 维护者审核后将资源上传至 Model 仓库的 Release，以真实文件元数据编辑相应 EM 的 info 或 features 源文件；使用管理工具 1.38 的双分区维护入口，或从仓库根目录执行：
+   ```sh
+   python tools/catalog/split_catalog.py assemble monster-models
+   python tools/catalog/split_catalog.py verify monster-models
+   python monster-models/validate_submission.py monster-models/catalog.json --catalog-only
+   ```
+   同一次提交更新双 canonical 分区、v2 索引、派生 v1 完整组/索引、旧兼容完整目录。不能删改无关模型；文件内容变更使用新文件名及实际大小和 SHA，基础 GLB 变化时重新校验 MOD 的 baseSha、骨架、外观、挂载、原参数物理及预览缩放。
+6. 独立资产从仓库根目录执行 `python monster-models/validate_submission.py entry.json ./assets`，assets 必须包含实际引用资源。首次迁移旧完整目录使用 `python tools/catalog/split_catalog.py split <legacy-file> <staging-dir>`；完成后执行 verify，不将索引作为完整目录输入。
+7. 客户端刷新模型列表后按需下载，SHA 变更生成新缓存。26.12.22.25 及以上会检测已下载的同 ID 基础模型更新：默认在不计流量的网络下载新版，先核验大小与 SHA-256 并原子写入，再清理对应旧缓存；失败保留原文件。启用移动数据更新后也可自动下载。附件按需下载，兼容模型或通用 MOD 无须修改 APK。
 
 ## 6. 故障排查
 
@@ -238,7 +284,10 @@ MOD 对象：`id`（唯一，`[a-z0-9][a-z0-9_-]{0,31}`）、`title`（功能显
 | 下载失败 | Release 标签、文件名、大小、SHA-256、访问权限 |
 | 骨架校验失败 | 每 skin 关节上限、索引重映射、名称、顺序、逆绑定矩阵；局部 MOD 仅支持单 skin |
 | MOD 切换失败 | baseSha、showNodes/hideNodes、附件 JSON 大小、是否有额外动画 |
-| 模型异常 | LOD、默认隐藏网格、材质参数、骨骼/网格坐标 |\n| 形态发光不正确 | EM 与各通道遮罩、UV 方向、材质状态颜色、发光强度、纹理色彩空间、潜在未移植的专有 shader |\n| 部件僵硬或错位 | 单关键帧轨道、关节绑定顺序、缺失常量的旋转或缩放、部分动作的基础姿态 |\n| 切换形态时重叠 | 检查 show/hide、exclusiveGroup、meshPriority、meshReplacements，以及是否错误保留原版 mesh |
+| 模型异常 | LOD、默认隐藏网格、材质参数、骨骼/网格坐标 |
+| 形态发光不正确 | EM 与各通道遮罩、UV 方向、材质状态颜色、发光强度、纹理色彩空间、潜在未移植的专有 shader |
+| 部件僵硬或错位 | 单关键帧轨道、关节绑定顺序、缺失常量的旋转或缩放、部分动作的基础姿态 |
+| 切换形态时重叠 | 检查 show/hide、exclusiveGroup、meshPriority、meshReplacements，以及是否错误保留原版 mesh |
 | 动作异常 | 动画名称、关键帧、四元数、原始位移与 VFM 是否重复 |
 
 客户端模型列表或模型查看页的「更多 → 模型日志」可复制、导出 TXT 或清空。日志只在设备本地保存。反馈时附客户端版本、模型 ID、MOD ID 和相关日志。
@@ -345,11 +394,12 @@ MOD 对象：`id`（唯一，`[a-z0-9][a-z0-9_-]{0,31}`）、`title`（功能显
 顶层 EM 仍是旧客户端的回退卡与收藏组 ID；它的名称、GLB、摘要仍只描述该形态。
 新端折叠成一张卡，以 `sourceFormPrimary` 为代表，从同一查看页切换。
 子项不得再嵌套或使用 `variantOf`。有实际 EM 时向子项填写真实 `id`/`em`；
-非 EM 例成人/幼体角色使用实际导出源的 `id`=`sourceId`（如 `ch07`）且省略 `em`。
+非 EM 子形态的 `id=sourceId`，匹配 `ch[0-9]{2,5}(?:_[a-z0-9]{1,20}){0,2}`，省略 em。
+现有鹭鹰龙信息位于 `catalog/info/em1164.json`，功能位于 `catalog/features/em1164.json`；旧 `catalog/groups/em1164.json` 为生成的完整兼容组：护鹭鹰龙锚点 `em1164_50`，普通鹭鹰龙 `ch07`，小鹭鹰龙 `ch04_900_0000`，`sourceFormPrimary=ch07`。列表按锚点 EM 族编号显示；内部实际来源、动作和缓存身份不变。
 每项必须提供独立 GLB 文件、SHA、体积、发布标签，动作/骨骼/预设不继承。
 各模型仍参与独立缓存、动作和姿势保存；非 EM 动作只走本地，经真实来源 ID 和
 骨架指纹共同验证，不进入现有远程 EM 社区库。拒绝重复 ID 或 GLB 文件名。
-集成前用 `python validate_submission.py catalog.json --catalog-only`，
+集成前执行第 5 节完整目录生成及校验，
 提交源素材时对每个完整形态用同一验证器验证资产。旧端 Schema 1 会忽略整个
 额外组，继续读取其余目录，不把新角色误标成原 EM。
 
@@ -374,7 +424,7 @@ MOD 对象：`id`（唯一，`[a-z0-9][a-z0-9_-]{0,31}`）、`title`（功能显
 `palettePresets` 用实证源 MMI 对应材质的颜色集合；既定颜色只作用在对应材质/通道，
 未指定的颜色恢复该形态的原值，不向其他皮肤或羽毛通道传播。源额外项如遮罩软化范围、
 阈值及专有叠加公式尚未精确复现，不声称是游戏完全一致外观。
-重新引用不同 GLB 后需重新验目标、SHA 和遮罩。用户设置按形态 ID+SHA 保存在本机，
+重新引用不同 GLB 后需重新验目标、SHA 和遮罩。本机外观设置按当前模型及装扮范围保存。可分享外观码采用稳定模型、装扮及色槽身份指纹，而非模型 SHA；
 默认和恢复原样不触碰原始贴图，不会修改其他形态。非原生数据 不新增选项。
 
 ### 独立骨架挂载装备
@@ -422,7 +472,7 @@ prefab 无 socket 且 relative transform 真等于原根坐标时，才可写 pa
 
 - `bodyProfiles.schema:3` 才能接真实额外动作。目标完整 GLB 中仅允许 `nativeAux.animatedNodes` 的原生 TRS 轨道，动作名与主角色的原始动作逐字对应；`nativeAux.restNodes` 只保留实际绑定姿态、挂点和原真实父链，不得冒充动态。不要改写主骨或把 650 份主动画复制进目标。可先烘游戏真实 JCNS 的额外局部骨结果，再由客户端在共享骨驱动前应用；这种烘焙仅随已验证的原动作，手调姿势时使用绑定姿态，不对外宣称交互实时物理。不能确认的正权重骨不得忽略或随意接到 root。
 
-- 装备清单增长时，采用 `bodyConfiguration` 指向同项目公开 Release 中的真实 JSON 小文件，而不是任意远程网址。主目录指针须给 `schema:1, baseSha, releaseTag, file, size, sha`；独立文件根仅含 `schema:1, baseSha, bodyProfiles, bodyAttachments`。主目录限 512 KiB，独立文件限 768 KiB；旧客户端忽略指针并保留 11 套普通装备；加载失败不损坏已有模型或普通目录。验证 SHA 后再发布主指针，别将大 GLB、Base64 图片或私密材料塞进 JSON。
+- 装备清单增长时，采用 `bodyConfiguration` 指向同项目公开 Release 中的真实 JSON 小文件，而不是任意远程网址。主目录指针须给 `schema:1, baseSha, releaseTag, file, size, sha`；独立文件根仅含 `schema:1, baseSha, bodyProfiles, bodyAttachments`。索引、每个 EM 组与兼容完整目录各限 512 KiB，独立换装文件限 768 KiB；旧客户端忽略指针并保留 11 套普通装备；加载失败不损坏已有模型或普通目录。验证 SHA 后再发布主指针，别将大 GLB、Base64 图片或私密材料塞进 JSON。
 
 
 ### 薄毛片、Alpha Cutoff 与局部阴影
@@ -439,7 +489,7 @@ prefab 无 socket 且 relative transform 真等于原根坐标时，才可写 pa
 
 ## 目录维护
 
-按 EM 组编辑完整模型条目，使用 [目录生成和校验工具](../tools/catalog/README.md) 重建索引及兼容目录。着色、物理和预览规范见 [文档总览](../docs/README.md)。
+分别编辑 EM 的 info 身份数据及 features 功能数据，使用 [目录生成和校验工具](../tools/catalog/README.md) 重建索引及兼容目录。着色、物理和预览规范见 [文档总览](../docs/README.md)。
 
 补充接口：
 
@@ -450,3 +500,38 @@ prefab 无 socket 且 relative transform 真等于原根坐标时，才可写 pa
 - [鹭鹰龙材质](../docs/validation/SEIKRET_MATERIALS.md)与[物理验收](../docs/validation/SEIKRET_PHYSICS.md)
 
 外观自定义组合按本文色槽、原始 UV、遮罩及配件校准规范提交；不因文件重排改变现有外观码或原资源身份。
+
+
+## 7. 功能接口（26.12.24.1 起支持）
+
+### 7.1 原参数物理
+
+在独立换装配置内，基础体使用 `bodyProfiles.physics`，特殊身体使用 `bodyProfiles.variants[].physics`。引用字段必须恰好为：
+
+| 字段 | 类型及要求 |
+|---|---|
+| schema | 整数 1 |
+| assetSha | 当前实际 GLB 的 64 位小写 SHA-256 |
+| releaseTag | 已验证 Release 标签，长度 1–80 |
+| file | 合法 JSON 文件基本名，不含路径或外部 URL |
+| size | 整数 2–65536，配置实际字节数 |
+| sha | 配置实际 64 位小写 SHA-256 |
+| defaultEnabled | 布尔，必填，仅验证通过的链组可默认启用 |
+
+独立配置 `schema=1`、`mode=source-parameter-reconstruction-v1`，必须绑定实际 bodyId 与 assetSha；chains 1–32 组，每组实际节点 2–16，非末端驱动节点不得重复。仅对经原始层级、正权重和动画通道校验的骨链启用，不覆盖原动作骨骼；独立身体要求已核实的辅助静止骨。详细字段、阈值、原源文件版本、120Hz 求解及边界见 [物理投稿规范](../docs/physics/PHYSICS_CONTRIBUTOR_ADDENDUM.md)。下载、SHA、身份或骨架校验失败不应用；仅完全匹配的内置配置可作为后备。播放设置可关闭物理；暂停、姿势编辑、切换动作或模型及异常时间间隔时重置。当前仅已验证的普通体、0090、0100、0140，八组链。其他未证实的碰撞、布料、链接及专用引擎算法不宣称复刻。
+
+### 7.2 火焰材质及原始动作缩放
+
+`fireCards` 为可选 1–4 项数组，每项 `node`（实际可见节点）、`primitive`（0–31）、`baseImage/noiseImage`（0–255 且不同）、`baseSha/noiseSha`（64 位小写 SHA-256）、`tile`（0.01–8）、`rate`（−2–2）、`intensity`（0–8）、`alpha`（0–4）、`cutoff`（0–1）。原 primitive 的 UV0 与 baseColorTexture 必须精确对应；图像为内嵌 PNG，单边 2–1024 像素、每图≤4 MiB，不同图总解码量≤2,097,152 像素。仅作用于真实原纹理绑定，错误配置或设备不支持时保留静态外观。原纹理滚动是近似材质公式，和独立物理链不是同一功能。
+
+`previewScale` 可选对象包含 `baseSha`（实际 GLB）、`root`（唯一整模根骨）、`clips`（1–32 个唯一原动作内部名）。仅在源 glTF 可证明极端且恒定的整模缩放时使用；运行时要求正行列式、绑定相对均匀比例 0.005–0.02，仅预览恢复绑定缩放，保持原位移和旋转。「播放设置 → 原始动作缩放」开启停用校正，不修改文件、其他动作、社区动作或姿势。
+
+### 7.3 外观码 VCP1
+
+仅承载真实色槽，不传模型文件、装备、动作或个人信息。先选择匹配模型、身体及装备，再打开自定义外观的配色管理。码前缀 `VCP1-`，后为无填充 Base64URL，最长 110 字符（导入允许最多 8 个额外首尾空白字符）。
+
+二进制：12 字节身份指纹；1–20 个按色槽 ID 字典序排列的三字节 RGB；4 字节大端 CRC32。指纹为 SHA-256 的前 12 字节；依次处理固定字串 `Valstrax/VCP1`、实际模型 ID、当前身体/装备选择身份字串、排序后的色槽 ID；每段 UTF-8 前写 4 字节大端长度。仅资源 SHA 更新不失效。CRC32 用于检错，不是签名。导入必须符合当前身份、全部实际色槽和允许色限制；无效字符、非规范编码、错位或异常长度不会应用。
+
+本机配色 JSON 版本 1，包含 `version/model/revision/outfit/outfitRevision/colours` 六字段；revision 为 64 位十六进制 SHA，独立身体缺省时 outfitRevision 可为空；colours 为全部实际颜色槽的 `#RRGGBB`，无额外字段，最大 16384 字符。原始贴图、当前身体与装备不因默认颜色恢复而被修改。配色仅在真实外观控制配置存在时提供。
+
+实际转换与验证见 [渲染规范](../docs/rendering/FIRE_CARDS.md)、[物理规范](../docs/physics/SOURCE_PHYSICS.md)、[预览缩放](../docs/rendering/PREVIEW_SCALE.md)、[动作验证](../docs/validation/VALIDATION_20261224_ACTIONS.md)、[材质验证](../docs/validation/SEIKRET_MATERIALS.md)。普通用户操作见 [使用手册](../docs/USER_GUIDE.md)。

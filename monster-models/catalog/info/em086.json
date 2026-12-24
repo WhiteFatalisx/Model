@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em086_05",
+      "em": "em086",
+      "title": "神秘红光天彗龙",
+      "nameEn": "Crimson Glow Valstrax",
+      "nameJa": "奇しき赫耀のバルファルク",
+      "game": "怪物猎人：崛起",
+      "games": [
+        "怪物猎人：崛起"
+      ],
+      "species": "古龙种",
+      "detail": "烧彗彗",
+      "icon": "monster_em086",
+      "releaseTag": "valstrax-soft-reflection-v1",
+      "file": "Crimson_Glow_Valstrax_SoftReflection_EyeClose.glb",
+      "size": 46471568,
+      "sha": "6e1a74622f3493d3ebbeb6f99452205ed9f2434637e621c3d30ca9e742485063"
+    },
+    {
+      "id": "em086_08",
+      "em": "em086",
+      "variantOf": "em086_05",
+      "title": "怪异克服天彗龙",
+      "nameEn": "Risen Crimson Glow Valstrax",
+      "nameJa": "傀異克服バルファルク",
+      "game": "怪物猎人：崛起",
+      "games": [
+        "怪物猎人：崛起"
+      ],
+      "species": "古龙种",
+      "detail": "完整体 · 398 段原版动作",
+      "iconFile": "Risen_Valstrax_Icon.png",
+      "iconSize": 114950,
+      "iconSha": "9b2c825247ef64ccc70f258caaf353c03b81d86f4276222c8a8eb5420521fe44",
+      "releaseTag": "risen-valstrax-sunbreak-v1",
+      "file": "Risen_Crimson_Glow_Valstrax_All_Actions_EyeClose.glb",
+      "size": 51865960,
+      "sha": "bd23bc9ac514b27f699e04e6500c1d1d9e44676d79971163818769ea861e1879"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em162_00",
+      "sha": "a6630883bb849fa88ff8cb60e65ca42ff7c4484a10afa7453e605208dbfb42d1",
+      "cameraFollowDefault": false,
+      "defaultAnimation": "MAIN | em0162_00 | 0001 | em0162_00_001_Loop",
+      "displacementDefault": true,
+      "hiddenNodes": [],
+      "loopDefault": true,
+      "mods": []
+    }
+  ]
+}

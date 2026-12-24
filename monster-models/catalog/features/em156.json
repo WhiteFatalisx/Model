@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em156_00",
+      "sha": "4ad6844dcab3f5ad92ba47f801b5d8733476cb44a659d3d993039c12e6da8980",
+      "ambientLux": 38000,
+      "cameraAnchor": "Hip",
+      "cameraFollowDefault": false,
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "defaultAnimation": "MAIN | em0156_00 | 0001 | em0156_00_001_Loop",
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "gazeEyes": [
+        {
+          "forward": [
+            0.064045,
+            -0.012541,
+            0.997868
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.2314422,
+            -0.14637417,
+            0.96177394
+          ],
+          "neutralUp": [
+            0.05255426,
+            0.98905377,
+            0.13787923
+          ],
+          "node": "L_Eyeball",
+          "pitch": [
+            -9,
+            13
+          ],
+          "yaw": [
+            -16,
+            15
+          ]
+        },
+        {
+          "forward": [
+            -0.064045,
+            -0.012541,
+            0.997868
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.23377303,
+            -0.14337456,
+            0.96166205
+          ],
+          "neutralUp": [
+            -0.03515685,
+            0.98966763,
+            0.13900355
+          ],
+          "node": "R_Eyeball",
+          "pitch": [
+            -10,
+            11
+          ],
+          "yaw": [
+            -16,
+            17
+          ]
+        }
+      ],
+      "gazeHead": {
+        "forward": [
+          0,
+          0.04993769,
+          0.99875234
+        ],
+        "maxDegrees": 35,
+        "neutralForward": [
+          -0.00280203,
+          0.01146039,
+          0.9999304
+        ],
+        "neutralUp": [
+          0.01382839,
+          0.99983916,
+          -0.0114206
+        ],
+        "node": "Head",
+        "pitch": [
+          -84,
+          83
+        ],
+        "yaw": [
+          -60,
+          64
+        ]
+      },
+      "gazeLookUpDegrees": 13,
+      "gazeNeck": [
+        {
+          "forward": [
+            -0.00644175,
+            0.21403096,
+            0.97680564
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.01944378,
+            0.44689769,
+            0.89437375
+          ],
+          "neutralUp": [
+            0.0078907,
+            0.89444641,
+            -0.44710554
+          ],
+          "node": "Neck2",
+          "pitch": [
+            -86,
+            50
+          ],
+          "share": 0.18,
+          "yaw": [
+            -74,
+            79
+          ]
+        },
+        {
+          "forward": [
+            -0.00280203,
+            0.01146039,
+            0.9999304
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.00644175,
+            0.21403096,
+            0.97680564
+          ],
+          "neutralUp": [
+            0.01560384,
+            0.97672849,
+            -0.21391116
+          ],
+          "node": "Neck3",
+          "pitch": [
+            -82,
+            53
+          ],
+          "share": 0.22,
+          "yaw": [
+            -49,
+            58
+          ]
+        }
+      ],
+      "gazeNeckChain": [
+        {
+          "forward": [
+            -0.00644175,
+            0.21403096,
+            0.97680564
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.01944378,
+            0.44689769,
+            0.89437375
+          ],
+          "neutralUp": [
+            0.0078907,
+            0.89444641,
+            -0.44710554
+          ],
+          "node": "Neck2",
+          "pitch": [
+            -86,
+            50
+          ],
+          "share": 0.18,
+          "yaw": [
+            -74,
+            79
+          ]
+        },
+        {
+          "forward": [
+            -0.00280203,
+            0.01146039,
+            0.9999304
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.00644175,
+            0.21403096,
+            0.97680564
+          ],
+          "neutralUp": [
+            0.01560384,
+            0.97672849,
+            -0.21391116
+          ],
+          "node": "Neck3",
+          "pitch": [
+            -82,
+            53
+          ],
+          "share": 0.22,
+          "yaw": [
+            -49,
+            58
+          ]
+        }
+      ],
+      "hiddenNodes": [],
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": [],
+      "rootMotion": {
+        "baseSha": "4ad6844dcab3f5ad92ba47f801b5d8733476cb44a659d3d993039c12e6da8980",
+        "file": "ReyDau_RootMotion_Intact_EyeClose.vfm",
+        "releaseTag": "rey-dau-wilds-2026-12-22",
+        "sha": "df8f73edc7f9fee97e42831c7f575ad9cbb80d61e615b31de22fb81a7e6f6297",
+        "size": 693101
+      }
+    }
+  ]
+}

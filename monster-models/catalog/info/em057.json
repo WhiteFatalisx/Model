@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em057_00",
+      "em": "em057",
+      "title": "雷狼龙",
+      "nameEn": "Zinogre",
+      "nameJa": "ジンオウガ",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "牙龙种",
+      "detail": "烧雷狼",
+      "iconFile": "Zinogre_Icon.png",
+      "iconSize": 175703,
+      "iconSha": "ee2444f6a8d041a643b20b066eec7ef5d1e2d2d705489c2c90fce0c3c2705823",
+      "releaseTag": "zinogre-world-2026-12-22",
+      "file": "Zinogre_All_Actions.glb",
+      "size": 84231160,
+      "sha": "b9f8b3191f882f7681e74fec5e27754b64381f9162cb0386c78694c49371986d"
+    },
+    {
+      "id": "em057_01",
+      "em": "em057",
+      "variantOf": "em057_00",
+      "title": "狱狼龙",
+      "nameEn": "Stygian Zinogre",
+      "nameJa": "ジンオウガ亜種",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "牙龙种",
+      "detail": "423 个原版动作 · 完整体",
+      "iconFile": "StygianZinogre_Icon.png",
+      "iconSize": 188234,
+      "iconSha": "76aadec9bd5c5c06fa32a73aaeca8255f04b2f34fac892e654c906051299ef65",
+      "releaseTag": "zinogre-world-2026-12-22",
+      "file": "StygianZinogre_All_Actions.glb",
+      "size": 97143840,
+      "sha": "ad6c8e177534a1c0dc867bbdd94116496821a92f882beb2b04f6fd27c844917a"
+    }
+  ]
+}
