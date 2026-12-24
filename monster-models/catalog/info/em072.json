@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em072_00",
+      "em": "em072",
+      "title": "天廻龙",
+      "nameEn": "Shagaru Magala",
+      "nameJa": "シャガルマガラ",
+      "game": "怪物猎人：崛起",
+      "games": [
+        "怪物猎人：崛起"
+      ],
+      "species": "古龙种",
+      "detail": "完整体 · 342 个原版动作",
+      "detailEn": "Intact model · 342 original motion clips",
+      "iconFile": "em072_00_icon.png",
+      "iconSize": 123704,
+      "iconSha": "415facea54b7e70fe39715888a04aab90aa983bf982f8db1af4268a4018bd1a4",
+      "releaseTag": "shagaru-magala-sunbreak-2026-12-24",
+      "file": "Shagaru_Magala_Sunbreak_All_Actions.glb",
+      "size": 77620132,
+      "sha": "8d80685c5fc498adf14e9ae25d0ae9f966e77c2a293cd13b6753b735f64b3c3f"
+    },
+    {
+      "id": "em072_08",
+      "em": "em072",
+      "variantOf": "em072_00",
+      "title": "怪异克服天廻龙",
+      "nameEn": "Risen Shagaru Magala",
+      "nameJa": "傀異克服シャガルマガラ",
+      "game": "怪物猎人：崛起",
+      "games": [
+        "怪物猎人：崛起"
+      ],
+      "species": "古龙种",
+      "detail": "完整体 · 401 个原版动作",
+      "detailEn": "Intact model · 401 original motion clips",
+      "iconFile": "em072_08_icon.png",
+      "iconSize": 129750,
+      "iconSha": "7e2f14650d0c8ad4294667ba53e383941eac258b0002528422191b784af3a463",
+      "releaseTag": "shagaru-magala-sunbreak-2026-12-24",
+      "file": "Risen_Shagaru_Magala_Sunbreak_All_Actions.glb",
+      "size": 89484736,
+      "sha": "54a2c6085783c2430191803ef9488968ea58bfb8c0c9672ccf96933c1e18bbed"
+    }
+  ]
+}

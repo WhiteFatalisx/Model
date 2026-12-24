@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em071_00",
+      "em": "em071",
+      "title": "黑蚀龙",
+      "nameEn": "Gore Magala",
+      "nameJa": "ゴア・マガラ",
+      "game": "怪物猎人：崛起",
+      "games": [
+        "怪物猎人：崛起"
+      ],
+      "species": "不明",
+      "detail": "完整体 · 405 个原版动作",
+      "detailEn": "Intact model · 405 original motion clips",
+      "iconFile": "em071_00_icon.png",
+      "iconSize": 123139,
+      "iconSha": "2d6227315bf305a122900b25a35f272b3a40dc4915df25a6ca5f2470590b02f0",
+      "releaseTag": "gore-magala-sunbreak-2026-12-24",
+      "file": "Gore_Magala_Sunbreak_All_Actions.glb",
+      "size": 91869816,
+      "sha": "11b0a8778dcaa259b22322876851c9cc445b6d214b53e3ff49c97320056173ee",
+      "ambientLux": 38000,
+      "cameraAnchor": "Cog",
+      "cameraFollowDefault": false,
+      "cameraFollowTargets": {
+        "body": "Spine_01",
+        "head": "Head_00",
+        "hip": "Cog",
+        "leftArm": "L_Arm_02",
+        "leftFoot": "L_Foot_01",
+        "leftLeg": "L_Leg_02",
+        "leftWing": "L_WingArm_02",
+        "neck": "Neck_01",
+        "rightArm": "R_Arm_02",
+        "rightFoot": "R_Foot_01",
+        "rightLeg": "R_Leg_02",
+        "rightWing": "R_WingArm_02",
+        "tail": "Tail_01"
+      },
+      "cameraHome": [
+        2.7,
+        1.2,
+        4.0
+      ],
+      "defaultAnimation": "MAIN | em071_00_00 | 0001 | em071_00_00001_Loop",
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "hiddenNodes": [],
+      "inlineDisplacement": {
+        "baseSha": "11b0a8778dcaa259b22322876851c9cc445b6d214b53e3ff49c97320056173ee",
+        "nodes": [
+          "Root"
+        ]
+      },
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": []
+    },
+    {
+      "id": "em071_05",
+      "em": "em071",
+      "variantOf": "em071_00",
+      "title": "混沌黑蚀龙",
+      "nameEn": "Chaotic Gore Magala",
+      "nameJa": "渾沌に呻くゴア・マガラ",
+      "game": "怪物猎人：崛起",
+      "games": [
+        "怪物猎人：崛起"
+      ],
+      "species": "不明",
+      "detail": "完整体 · 528 个原版动作",
+      "detailEn": "Intact model · 528 original motion clips",
+      "iconFile": "em071_05_icon.png",
+      "iconSize": 125906,
+      "iconSha": "53295a6f9e52dbd0131d54956c4b57e8f332e7495c8e9f553d4a9b5b4a0b2a92",
+      "releaseTag": "gore-magala-sunbreak-2026-12-24",
+      "file": "Chaotic_Gore_Magala_Sunbreak_All_Actions.glb",
+      "size": 117519932,
+      "sha": "06085fca3c639fe74c87af68416f63b5e07472cff166b0688b81cf84aa41748d",
+      "ambientLux": 38000,
+      "cameraAnchor": "Cog",
+      "cameraFollowDefault": false,
+      "cameraFollowTargets": {
+        "body": "Spine_01",
+        "head": "Head_00",
+        "hip": "Cog",
+        "leftArm": "L_Arm_02",
+        "leftFoot": "L_Foot_01",
+        "leftLeg": "L_Leg_02",
+        "leftWing": "L_WingArm_02",
+        "neck": "Neck_01",
+        "rightArm": "R_Arm_02",
+        "rightFoot": "R_Foot_01",
+        "rightLeg": "R_Leg_02",
+        "rightWing": "R_WingArm_02",
+        "tail": "Tail_01"
+      },
+      "cameraHome": [
+        2.7,
+        1.2,
+        4.0
+      ],
+      "defaultAnimation": "MAIN | em071_05_00 | 0001 | em071_00_00001_Loop",
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "hiddenNodes": [],
+      "inlineDisplacement": {
+        "baseSha": "06085fca3c639fe74c87af68416f63b5e07472cff166b0688b81cf84aa41748d",
+        "nodes": [
+          "Root"
+        ]
+      },
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": []
+    }
+  ]
+}

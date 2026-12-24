@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em072_00",
+      "sha": "8d80685c5fc498adf14e9ae25d0ae9f966e77c2a293cd13b6753b735f64b3c3f",
+      "ambientLux": 38000,
+      "cameraAnchor": "Cog",
+      "cameraFollowDefault": false,
+      "cameraFollowTargets": {
+        "body": "Spine_01",
+        "head": "Head_00",
+        "hip": "Cog",
+        "leftArm": "L_Arm_02",
+        "leftFoot": "L_Foot_01",
+        "leftLeg": "L_Leg_02",
+        "leftWing": "L_WingArm_02",
+        "neck": "Neck_01",
+        "rightArm": "R_Arm_02",
+        "rightFoot": "R_Foot_01",
+        "rightLeg": "R_Leg_02",
+        "rightWing": "R_WingArm_02",
+        "tail": "Tail_01"
+      },
+      "cameraHome": [
+        2.7,
+        1.2,
+        4.0
+      ],
+      "defaultAnimation": "MAIN | em072_00_00 | 0003 | em071_00_00003_Loop",
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "hiddenNodes": [],
+      "inlineDisplacement": {
+        "baseSha": "8d80685c5fc498adf14e9ae25d0ae9f966e77c2a293cd13b6753b735f64b3c3f",
+        "nodes": [
+          "Root"
+        ]
+      },
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": []
+    },
+    {
+      "id": "em072_08",
+      "sha": "54a2c6085783c2430191803ef9488968ea58bfb8c0c9672ccf96933c1e18bbed",
+      "ambientLux": 38000,
+      "cameraAnchor": "Cog",
+      "cameraFollowDefault": false,
+      "cameraFollowTargets": {
+        "body": "Spine_01",
+        "head": "Head_00",
+        "hip": "Cog",
+        "leftArm": "L_Arm_02",
+        "leftFoot": "L_Foot_01",
+        "leftLeg": "L_Leg_02",
+        "leftWing": "L_WingArm_02",
+        "neck": "Neck_01",
+        "rightArm": "R_Arm_02",
+        "rightFoot": "R_Foot_01",
+        "rightLeg": "R_Leg_02",
+        "rightWing": "R_WingArm_02",
+        "tail": "Tail_01"
+      },
+      "cameraHome": [
+        2.7,
+        1.2,
+        4.0
+      ],
+      "defaultAnimation": "MAIN | em072_08_00 | 0003 | em071_00_00003_Loop",
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "hiddenNodes": [],
+      "inlineDisplacement": {
+        "baseSha": "54a2c6085783c2430191803ef9488968ea58bfb8c0c9672ccf96933c1e18bbed",
+        "nodes": [
+          "Root"
+        ]
+      },
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": []
+    }
+  ]
+}
