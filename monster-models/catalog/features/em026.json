@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em026_00",
+      "sha": "ca604f752c71c6e6a7e4fc69a3fc8e5761d7435e40f837ac5969b52d5d8075d5",
+      "ambientLux": 38000,
+      "cameraAnchor": "MhBone_000",
+      "cameraFollowDefault": false,
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "hiddenNodes": [],
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": []
+    }
+  ]
+}

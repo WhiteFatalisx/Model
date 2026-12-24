@@ -31,7 +31,9 @@
       "defaultAnimation": "MAIN | em081_00_00 | 0001 | em081_00_00001_Loop",
       "displacementDefault": true,
       "fillLux": 24000,
-      "hiddenNodes": [],
+      "hiddenNodes": [
+        "Group_90_Sub_0__em081_00_body"
+      ],
       "inlineDisplacement": {
         "baseSha": "03176b20a7980fdc294cab5cad493eb281f8d00ecfaa5a3353631da33550dfa8",
         "nodes": [

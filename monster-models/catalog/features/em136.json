@@ -30,7 +30,9 @@
       "defaultAnimation": "MAIN | em136_00_00 | 0001 | em002_00_00001_Loop",
       "displacementDefault": true,
       "fillLux": 24000,
-      "hiddenNodes": [],
+      "hiddenNodes": [
+        "Group_90_Sub_0__em136_base"
+      ],
       "inlineDisplacement": {
         "baseSha": "e3d76bdce90232b91303c186d3ea5794db4446647147ec497793790e1d5bc9b6",
         "nodes": [
@@ -70,7 +72,9 @@
       "defaultAnimation": "MAIN | em136_01_00 | 0001 | em002_00_00001_Loop",
       "displacementDefault": true,
       "fillLux": 24000,
-      "hiddenNodes": [],
+      "hiddenNodes": [
+        "Group_90_Sub_0__em136_base"
+      ],
       "inlineDisplacement": {
         "baseSha": "65a9f38cbad552b58581fd678e386bdd613950547e77e6f565cefc4e8bf25d57",
         "nodes": [

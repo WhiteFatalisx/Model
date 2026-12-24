@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em026_00",
+      "em": "em026",
+      "title": "炎妃龙",
+      "nameEn": "Lunastra",
+      "nameJa": "ナナ・テスカトリ",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "古龙种",
+      "detail": "374 个原版动作 · 完整体 · 未移植CTC实时物理、原版材质特效及事件",
+      "detailEn": "Original skeletal actions; original real-time CTC, material effects and events not simulated.",
+      "iconFile": "Lunastra_Icon.png",
+      "iconSize": 72622,
+      "iconSha": "29b3f500185f10102ee96537f1995f7efe33b70da6ffc7e4d600524221034577",
+      "releaseTag": "lunastra-world-2026-12-24",
+      "file": "Lunastra_All_Actions.glb",
+      "size": 89035260,
+      "sha": "ca604f752c71c6e6a7e4fc69a3fc8e5761d7435e40f837ac5969b52d5d8075d5"
+    }
+  ]
+}
