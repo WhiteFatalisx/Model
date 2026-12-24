@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em136_00",
+      "em": "em136",
+      "title": "棘龙",
+      "nameEn": "Espinas",
+      "nameJa": "エスピナス",
+      "game": "怪物猎人：崛起",
+      "games": [
+        "怪物猎人：崛起"
+      ],
+      "species": "飞龙种",
+      "detail": "完整体 · 436 个原版动作",
+      "detailEn": "Intact model · 436 original motion clips",
+      "iconFile": "em136_00_icon.png",
+      "iconSize": 130039,
+      "iconSha": "821fa45525719ce31cee60f86250c088d43dc7efb07870e00ee9d91e61bc8530",
+      "releaseTag": "espinas-sunbreak-2026-12-24",
+      "file": "Espinas_Sunbreak_All_Actions.glb",
+      "size": 78790620,
+      "sha": "e3d76bdce90232b91303c186d3ea5794db4446647147ec497793790e1d5bc9b6",
+      "ambientLux": 38000,
+      "cameraAnchor": "Cog",
+      "cameraFollowDefault": false,
+      "cameraFollowTargets": {
+        "body": "Spine_01",
+        "head": "Head_00",
+        "hip": "Cog",
+        "leftArm": "L_Arm_02",
+        "leftFoot": "L_Foot_01",
+        "leftLeg": "L_Leg_02",
+        "leftWing": "L_Wing_04",
+        "neck": "Neck_01",
+        "rightArm": "R_Arm_02",
+        "rightFoot": "R_Foot_01",
+        "rightLeg": "R_Leg_02",
+        "rightWing": "R_Wing_04",
+        "tail": "Tail_01"
+      },
+      "cameraHome": [
+        2.7,
+        1.2,
+        4.0
+      ],
+      "defaultAnimation": "MAIN | em136_00_00 | 0001 | em002_00_00001_Loop",
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "hiddenNodes": [],
+      "inlineDisplacement": {
+        "baseSha": "e3d76bdce90232b91303c186d3ea5794db4446647147ec497793790e1d5bc9b6",
+        "nodes": [
+          "Root"
+        ]
+      },
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": []
+    },
+    {
+      "id": "em136_01",
+      "em": "em136",
+      "variantOf": "em136_00",
+      "title": "棘茶龙",
+      "nameEn": "Flaming Espinas",
+      "nameJa": "エスピナス亜種",
+      "game": "怪物猎人：崛起",
+      "games": [
+        "怪物猎人：崛起"
+      ],
+      "species": "飞龙种",
+      "detail": "完整体 · 487 个原版动作",
+      "detailEn": "Intact model · 487 original motion clips",
+      "iconFile": "em136_01_icon.png",
+      "iconSize": 127705,
+      "iconSha": "5b57d4731f4654b7ceca4a7e642c18bc2136f75e79aef51e8c44d3ecafc3afb8",
+      "releaseTag": "espinas-sunbreak-2026-12-24",
+      "file": "Flaming_Espinas_Sunbreak_All_Actions.glb",
+      "size": 90036072,
+      "sha": "65a9f38cbad552b58581fd678e386bdd613950547e77e6f565cefc4e8bf25d57",
+      "ambientLux": 38000,
+      "cameraAnchor": "Cog",
+      "cameraFollowDefault": false,
+      "cameraFollowTargets": {
+        "body": "Spine_01",
+        "head": "Head_00",
+        "hip": "Cog",
+        "leftArm": "L_Arm_02",
+        "leftFoot": "L_Foot_01",
+        "leftLeg": "L_Leg_02",
+        "leftWing": "L_Wing_04",
+        "neck": "Neck_01",
+        "rightArm": "R_Arm_02",
+        "rightFoot": "R_Foot_01",
+        "rightLeg": "R_Leg_02",
+        "rightWing": "R_Wing_04",
+        "tail": "Tail_01"
+      },
+      "cameraHome": [
+        2.7,
+        1.2,
+        4.0
+      ],
+      "defaultAnimation": "MAIN | em136_01_00 | 0001 | em002_00_00001_Loop",
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "hiddenNodes": [],
+      "inlineDisplacement": {
+        "baseSha": "65a9f38cbad552b58581fd678e386bdd613950547e77e6f565cefc4e8bf25d57",
+        "nodes": [
+          "Root"
+        ]
+      },
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": []
+    }
+  ]
+}
