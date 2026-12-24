@@ -3,7 +3,7 @@
 资源维护应遵循当前目录接口及下列投稿规范。普通用户参阅 [使用手册](USER_GUIDE.md)。
 
 1. 确认来源与使用许可，记录原始作品、EM 编号、形态及实际资源来源。
-2. 推荐使用独立的 [MH-studio](https://github.com/OLYJNO/MH-studio) 本地解包及转换，并先按 [源参数保全与导入流程](../tools/source-intake/SOURCE_INTAKE.md) 核验真实源文件、原动作、材质、骨骼及物理参数；保留原始文件，不发布私人源清单。按 [模型接入规范](../monster-models/CONTRIBUTING.md) 导出并验证文件。不得用猜测的骨架、贴图、动作或参数替代缺失资源。
+2. 推荐使用独立的 [MH-studio](https://github.com/OLYJNO/MH-studio) 本地解包及转换，并先按 [源参数保全与导入流程](../tools/source-intake/SOURCE_INTAKE.md) 核验真实源文件、原动作、材质、骨骼及物理参数；保留原始文件，不发布私人源清单。按 [模型接入规范](../monster-models/CONTRIBUTING.md) 导出并验证文件。转换前后执行 [原模型选择核验](../tools/source-intake/PRIMARY_MODEL_GUARD.md)，防止自动扫描误选痕迹或独立部件。不得用猜测的骨架、贴图、动作或参数替代缺失资源。
 3. 将经过校验的资产放入对应 GitHub Release；文件名保持稳定，内容变更使用新的不可变文件名，重新计算大小与 SHA-256。
 4. 分别编辑对应 EM 的 info 和 features 源文件，执行 [目录生成工具](../tools/catalog/README.md) 重建索引和兼容目录，并验证。
 5. 同一次提交包含全部必要数据和配置，说明具体变更、兼容性及验证结果。只移除明确需要废弃的内容，不覆盖无关模型与社区数据。
