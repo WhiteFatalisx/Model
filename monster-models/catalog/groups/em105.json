@@ -1,0 +1,435 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em105_00",
+      "em": "em105",
+      "title": "冥灯龙",
+      "nameEn": "Xeno'jiiva",
+      "nameJa": "ゼノ・ジーヴァ",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "古龙种",
+      "detail": "该电",
+      "iconFile": "Xenojiiva_Icon.png",
+      "iconSize": 96162,
+      "iconSha": "92ebd833c67acc8d687877ce89da204b14797c520dde60bd121dd95cb8c9bcd9",
+      "releaseTag": "xenojiiva-mesh-rig-2026-12-22",
+      "file": "Xenojiiva_Ordinary_BalancedGlow.glb",
+      "size": 97665080,
+      "sha": "12a0fdae414331c4e4ea6d43deb068c3122959bbbc93e55b5a46d82347e279b4",
+      "ambientLux": 26000,
+      "cameraAnchor": "MhBone_000",
+      "cameraFollowDefault": false,
+      "cameraFollowTargets": {
+        "body": "MhBone_002",
+        "head": "MhBone_003",
+        "leftArm": "MhBone_007",
+        "leftClaw": "MhBone_084",
+        "leftFoot": "MhBone_080",
+        "leftLeg": "MhBone_014",
+        "leftWing": "MhBone_023",
+        "neck": "MhBone_101",
+        "rightArm": "MhBone_011",
+        "rightClaw": "MhBone_094",
+        "rightFoot": "MhBone_090",
+        "rightLeg": "MhBone_018",
+        "rightWing": "MhBone_027",
+        "tail": "MhBone_143"
+      },
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "displacementDefault": true,
+      "fillLux": 14500,
+      "gazeEyes": [],
+      "gazeHead": {
+        "forward": [
+          0,
+          0.173648,
+          0.984808
+        ],
+        "maxDegrees": 35,
+        "neutralForward": [
+          0.03360149,
+          0.23379726,
+          0.97170457
+        ],
+        "neutralUp": [
+          -0.01323136,
+          0.97227245,
+          -0.23347636
+        ],
+        "node": "MhBone_003",
+        "pitch": [
+          -68,
+          68
+        ],
+        "yaw": [
+          -69,
+          79
+        ]
+      },
+      "gazeNeckChain": [
+        {
+          "forward": [
+            0.02410702,
+            -0.02899868,
+            0.99928871
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.01486642,
+            -0.18457454,
+            0.98270607
+          ],
+          "neutralUp": [
+            -0.00249588,
+            0.98281847,
+            0.1845579
+          ],
+          "node": "MhBone_100",
+          "pitch": [
+            -27.4,
+            36.1
+          ],
+          "share": 0.25,
+          "yaw": [
+            -17.4,
+            29.4
+          ]
+        },
+        {
+          "forward": [
+            0.07047498,
+            0.19363841,
+            0.97853842
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.02410702,
+            -0.02899868,
+            0.99928871
+          ],
+          "neutralUp": [
+            -0.00486189,
+            0.99956398,
+            0.02912396
+          ],
+          "node": "MhBone_101",
+          "pitch": [
+            -36.5,
+            39.9
+          ],
+          "share": 0.25,
+          "yaw": [
+            -24.1,
+            46.6
+          ]
+        },
+        {
+          "forward": [
+            0.07148987,
+            0.27434544,
+            0.95897017
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.07047498,
+            0.19363841,
+            0.97853842
+          ],
+          "neutralUp": [
+            -0.01015248,
+            0.98106601,
+            -0.19340739
+          ],
+          "node": "MhBone_102",
+          "pitch": [
+            -49.4,
+            42.5
+          ],
+          "share": 0.25,
+          "yaw": [
+            -35.7,
+            46
+          ]
+        },
+        {
+          "forward": [
+            0.03360149,
+            0.23379726,
+            0.97170457
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.07148987,
+            0.27434544,
+            0.95897017
+          ],
+          "neutralUp": [
+            -0.01713429,
+            0.96162607,
+            -0.27382791
+          ],
+          "node": "MhBone_103",
+          "pitch": [
+            -54.9,
+            38.3
+          ],
+          "share": 0.25,
+          "yaw": [
+            -57.3,
+            45.4
+          ]
+        }
+      ],
+      "hiddenNodes": [],
+      "keyLux": 41000,
+      "loopDefault": true,
+      "mods": [
+        {
+          "id": "critical_glow",
+          "title": "地脉能量 · 临界发光",
+          "releaseTag": "xenojiiva-mesh-rig-2026-12-22",
+          "file": "Xenojiiva_CriticalGlow_Balanced.glb",
+          "size": 42807716,
+          "sha": "0fae936cf378d6648c73c772cc47859e9eb0f52f5e220788dadbc0a7dded3b21",
+          "baseSha": "12a0fdae414331c4e4ea6d43deb068c3122959bbbc93e55b5a46d82347e279b4",
+          "defaultEnabled": false,
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_22__Ch_EM105_Mt__body",
+            "LOD_0_Group_0_Sub_23__Ch_EM105_Mt__body",
+            "LOD_0_Group_0_Sub_91__Ch_EM105_Mt__wing",
+            "LOD_0_Group_100_Sub_24__Ch_EM105_Mt__body",
+            "LOD_0_Group_101_Sub_109__Ch_EM105_Mt__wing",
+            "LOD_0_Group_10_Sub_103__Ch_EM105_Mt__wing",
+            "LOD_0_Group_10_Sub_104__Ch_EM105_Mt__wing",
+            "LOD_0_Group_110_Sub_25__Ch_EM105_Mt__body",
+            "LOD_0_Group_111_Sub_26__Ch_EM105_Mt__body",
+            "LOD_0_Group_112_Sub_27__Ch_EM105_Mt__body",
+            "LOD_0_Group_113_Sub_28__Ch_EM105_Mt__body",
+            "LOD_0_Group_19_Sub_105__Ch_EM105_Mt__wing",
+            "LOD_0_Group_19_Sub_106__Ch_EM105_Mt__wing",
+            "LOD_0_Group_1_Sub_92__Ch_EM105_Mt__wing",
+            "LOD_0_Group_3_Sub_94__Ch_EM105_Mt__wing",
+            "LOD_0_Group_3_Sub_95__Ch_EM105_Mt__wing",
+            "LOD_0_Group_5_Sub_98__Ch_EM105_Mt__wing",
+            "LOD_0_Group_7_Sub_100__Ch_EM105_Mt__wing"
+          ],
+          "jointCount": 226,
+          "kind": "mesh",
+          "meshPriority": 10,
+          "meshReplacements": [
+            {
+              "base": "LOD_0_Group_0_Sub_22__Ch_EM105_Mt__body",
+              "show": [
+                "Critical_LOD_0_Group_0_Sub_22__Ch_EM105_Mt__body"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_23__Ch_EM105_Mt__body",
+              "show": [
+                "Critical_LOD_0_Group_0_Sub_23__Ch_EM105_Mt__body"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_91__Ch_EM105_Mt__wing",
+              "show": [
+                "Critical_LOD_0_Group_0_Sub_91__Ch_EM105_Mt__wing"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_100_Sub_24__Ch_EM105_Mt__body",
+              "show": [
+                "Critical_LOD_0_Group_100_Sub_24__Ch_EM105_Mt__body"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_101_Sub_109__Ch_EM105_Mt__wing",
+              "show": [
+                "Critical_LOD_0_Group_101_Sub_109__Ch_EM105_Mt__wing"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_10_Sub_103__Ch_EM105_Mt__wing",
+              "show": [
+                "Critical_LOD_0_Group_10_Sub_103__Ch_EM105_Mt__wing"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_10_Sub_104__Ch_EM105_Mt__wing",
+              "show": [
+                "Critical_LOD_0_Group_10_Sub_104__Ch_EM105_Mt__wing"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_110_Sub_25__Ch_EM105_Mt__body",
+              "show": [
+                "Critical_LOD_0_Group_110_Sub_25__Ch_EM105_Mt__body"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_111_Sub_26__Ch_EM105_Mt__body",
+              "show": [
+                "Critical_LOD_0_Group_111_Sub_26__Ch_EM105_Mt__body"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_112_Sub_27__Ch_EM105_Mt__body",
+              "show": [
+                "Critical_LOD_0_Group_112_Sub_27__Ch_EM105_Mt__body"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_113_Sub_28__Ch_EM105_Mt__body",
+              "show": [
+                "Critical_LOD_0_Group_113_Sub_28__Ch_EM105_Mt__body"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_19_Sub_105__Ch_EM105_Mt__wing",
+              "show": [
+                "Critical_LOD_0_Group_19_Sub_105__Ch_EM105_Mt__wing"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_19_Sub_106__Ch_EM105_Mt__wing",
+              "show": [
+                "Critical_LOD_0_Group_19_Sub_106__Ch_EM105_Mt__wing"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_1_Sub_92__Ch_EM105_Mt__wing",
+              "show": [
+                "Critical_LOD_0_Group_1_Sub_92__Ch_EM105_Mt__wing"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_3_Sub_94__Ch_EM105_Mt__wing",
+              "show": [
+                "Critical_LOD_0_Group_3_Sub_94__Ch_EM105_Mt__wing"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_3_Sub_95__Ch_EM105_Mt__wing",
+              "show": [
+                "Critical_LOD_0_Group_3_Sub_95__Ch_EM105_Mt__wing"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_5_Sub_98__Ch_EM105_Mt__wing",
+              "show": [
+                "Critical_LOD_0_Group_5_Sub_98__Ch_EM105_Mt__wing"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_7_Sub_100__Ch_EM105_Mt__wing",
+              "show": [
+                "Critical_LOD_0_Group_7_Sub_100__Ch_EM105_Mt__wing"
+              ]
+            }
+          ],
+          "refraction": true,
+          "showNodes": [
+            "Critical_LOD_0_Group_0_Sub_22__Ch_EM105_Mt__body",
+            "Critical_LOD_0_Group_0_Sub_23__Ch_EM105_Mt__body",
+            "Critical_LOD_0_Group_0_Sub_91__Ch_EM105_Mt__wing",
+            "Critical_LOD_0_Group_100_Sub_24__Ch_EM105_Mt__body",
+            "Critical_LOD_0_Group_101_Sub_109__Ch_EM105_Mt__wing",
+            "Critical_LOD_0_Group_10_Sub_103__Ch_EM105_Mt__wing",
+            "Critical_LOD_0_Group_10_Sub_104__Ch_EM105_Mt__wing",
+            "Critical_LOD_0_Group_110_Sub_25__Ch_EM105_Mt__body",
+            "Critical_LOD_0_Group_111_Sub_26__Ch_EM105_Mt__body",
+            "Critical_LOD_0_Group_112_Sub_27__Ch_EM105_Mt__body",
+            "Critical_LOD_0_Group_113_Sub_28__Ch_EM105_Mt__body",
+            "Critical_LOD_0_Group_19_Sub_105__Ch_EM105_Mt__wing",
+            "Critical_LOD_0_Group_19_Sub_106__Ch_EM105_Mt__wing",
+            "Critical_LOD_0_Group_1_Sub_92__Ch_EM105_Mt__wing",
+            "Critical_LOD_0_Group_3_Sub_94__Ch_EM105_Mt__wing",
+            "Critical_LOD_0_Group_3_Sub_95__Ch_EM105_Mt__wing",
+            "Critical_LOD_0_Group_5_Sub_98__Ch_EM105_Mt__wing",
+            "Critical_LOD_0_Group_7_Sub_100__Ch_EM105_Mt__wing"
+          ]
+        },
+        {
+          "id": "desktop-mesh",
+          "title": "龙缝模式",
+          "releaseTag": "xenojiiva-mesh-rig-2026-12-22",
+          "file": "Xenojiiva_Desktop_Mesh.glb",
+          "size": 43119552,
+          "sha": "72f60f22c0cc39955edb069b3a82c120cfe965d8698a23f2bccb03e1683d4f20",
+          "baseSha": "12a0fdae414331c4e4ea6d43deb068c3122959bbbc93e55b5a46d82347e279b4",
+          "defaultEnabled": false,
+          "disableEmissive": true,
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_0__Ch_EM105_Mt__nakami",
+            "LOD_0_Group_0_Sub_6__Ch_EM105_Mt__kekkan",
+            "LOD_0_Group_0_Sub_22__Ch_EM105_Mt__body",
+            "LOD_0_Group_0_Sub_23__Ch_EM105_Mt__body",
+            "LOD_0_Group_0_Sub_91__Ch_EM105_Mt__wing"
+          ],
+          "inheritSurfaceNodes": [
+            "Xenojiiva_DesktopMesh_01",
+            "Xenojiiva_DesktopMesh_02",
+            "Xenojiiva_DesktopMesh_03",
+            "Xenojiiva_DesktopMesh_04",
+            "Xenojiiva_DesktopMesh_05"
+          ],
+          "jointCount": 226,
+          "kind": "mesh",
+          "meshPriority": 100,
+          "meshReplacements": [
+            {
+              "base": "LOD_0_Group_0_Sub_0__Ch_EM105_Mt__nakami",
+              "show": [
+                "Xenojiiva_DesktopMesh_01"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_6__Ch_EM105_Mt__kekkan",
+              "show": [
+                "Xenojiiva_DesktopMesh_02"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_22__Ch_EM105_Mt__body",
+              "show": [
+                "Xenojiiva_DesktopMesh_03"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_23__Ch_EM105_Mt__body",
+              "show": [
+                "Xenojiiva_DesktopMesh_04",
+                "Xenojiiva_DesktopMesh_06",
+                "Xenojiiva_DesktopMesh_07"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_91__Ch_EM105_Mt__wing",
+              "show": [
+                "Xenojiiva_DesktopMesh_05"
+              ]
+            }
+          ],
+          "refraction": true,
+          "showNodes": [
+            "Xenojiiva_DesktopMesh_01",
+            "Xenojiiva_DesktopMesh_02",
+            "Xenojiiva_DesktopMesh_03",
+            "Xenojiiva_DesktopMesh_04",
+            "Xenojiiva_DesktopMesh_05",
+            "Xenojiiva_DesktopMesh_06",
+            "Xenojiiva_DesktopMesh_07"
+          ],
+          "surfaceStateFrom": "critical_glow"
+        }
+      ]
+    }
+  ]
+}

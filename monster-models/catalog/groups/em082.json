@@ -1,0 +1,274 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em082_00",
+      "em": "em082",
+      "title": "泡狐龙",
+      "nameEn": "Mizutsune",
+      "nameJa": "タマミツネ",
+      "game": "怪物猎人：荒野",
+      "games": [
+        "怪物猎人：荒野"
+      ],
+      "species": "海龙种",
+      "detail": "烧泡狐",
+      "iconFile": "Mizutsune_Icon.png",
+      "iconSize": 103655,
+      "iconSha": "b55a6277f5f47249ebaa6b83bc93df0c3e435acdd5e476a938217ef5293a6ca6",
+      "releaseTag": "mizutsune-wilds-v1",
+      "file": "Mizutsune_All_Actions_FurRootV2_EyeClose.glb",
+      "size": 174131052,
+      "sha": "6a85292c83a293ce5e935451e4c1cfdfc8d52cdbc740275f0a1a9ba4d7c7223e",
+      "cameraFollowDefault": false,
+      "defaultAnimation": "em0082_00_003_Loop",
+      "displacementDefault": true,
+      "gazeEyes": [
+        {
+          "forward": [
+            0.986845,
+            0.161299,
+            0.010962
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.97302919,
+            -0.02478418,
+            -0.22934675
+          ],
+          "neutralUp": [
+            -0.12211839,
+            0.78813237,
+            -0.60326982
+          ],
+          "node": "L_Eyeball",
+          "pitch": [
+            -8,
+            11
+          ],
+          "yaw": [
+            -8,
+            11
+          ]
+        },
+        {
+          "forward": [
+            0.079424,
+            0.31392,
+            0.946121
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.08229723,
+            0.14916853,
+            0.9853811
+          ],
+          "neutralUp": [
+            -0.42221717,
+            0.89040136,
+            -0.17005316
+          ],
+          "node": "R_Eyeball",
+          "pitch": [
+            -6,
+            9
+          ],
+          "yaw": [
+            -11,
+            7
+          ]
+        }
+      ],
+      "gazeHead": {
+        "forward": [
+          0,
+          0.24253563,
+          0.9701425
+        ],
+        "maxDegrees": 35,
+        "neutralForward": [
+          -0.03820404,
+          0.23950779,
+          0.9701425
+        ],
+        "neutralUp": [
+          -0.10821619,
+          0.96414982,
+          -0.24228986
+        ],
+        "node": "Head",
+        "pitch": [
+          -83,
+          78
+        ],
+        "yaw": [
+          -97,
+          81
+        ]
+      },
+      "gazeLookUpDegrees": 20,
+      "gazeNeck": [
+        {
+          "forward": [
+            0.04137165,
+            0.03931559,
+            0.99837001
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.17007212,
+            -0.66549014,
+            0.72677255
+          ],
+          "neutralUp": [
+            -0.00916256,
+            0.73641718,
+            0.67646565
+          ],
+          "node": "Neck3",
+          "pitch": [
+            -37,
+            88
+          ],
+          "share": 0.18,
+          "yaw": [
+            -94,
+            66
+          ]
+        },
+        {
+          "forward": [
+            -0.03820404,
+            0.23950779,
+            0.9701425
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.04137165,
+            0.03931559,
+            0.99837001
+          ],
+          "neutralUp": [
+            -0.11782652,
+            0.99244511,
+            -0.03419963
+          ],
+          "node": "Neck4",
+          "pitch": [
+            -58,
+            75
+          ],
+          "share": 0.22,
+          "yaw": [
+            -76,
+            92
+          ]
+        }
+      ],
+      "gazeNeckChain": [
+        {
+          "forward": [
+            0.04137165,
+            0.03931559,
+            0.99837001
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.17007212,
+            -0.66549014,
+            0.72677255
+          ],
+          "neutralUp": [
+            -0.00916256,
+            0.73641718,
+            0.67646565
+          ],
+          "node": "Neck3",
+          "pitch": [
+            -37,
+            88
+          ],
+          "share": 0.18,
+          "yaw": [
+            -94,
+            66
+          ]
+        },
+        {
+          "forward": [
+            -0.03820404,
+            0.23950779,
+            0.9701425
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.04137165,
+            0.03931559,
+            0.99837001
+          ],
+          "neutralUp": [
+            -0.11782652,
+            0.99244511,
+            -0.03419963
+          ],
+          "node": "Neck4",
+          "pitch": [
+            -58,
+            75
+          ],
+          "share": 0.22,
+          "yaw": [
+            -76,
+            92
+          ]
+        }
+      ],
+      "hiddenNodes": [],
+      "loopDefault": true,
+      "mods": [],
+      "previewLayers": [
+        {
+          "additiveRotationNodes": [
+            "Neck0",
+            "Neck1",
+            "Neck2",
+            "Neck3",
+            "Neck4",
+            "Head"
+          ],
+          "baseAnimation": "em0082_00_003_Loop",
+          "clips": [
+            "em0082_06_001_Loop",
+            "em0082_06_002_Loop",
+            "em0082_06_003_Loop"
+          ],
+          "replaceNodes": [
+            "R_EyelidU",
+            "R_EyelidL",
+            "R_Membrane",
+            "L_EyelidU",
+            "L_EyelidL",
+            "L_Membrane"
+          ]
+        },
+        {
+          "baseAnimation": "em0082_00_003_Loop",
+          "clips": [
+            "em0082_06_030",
+            "em0082_06_031",
+            "em0082_06_032_Loop",
+            "em0082_06_033"
+          ],
+          "replaceNodes": [
+            "R_EyelidU",
+            "R_EyelidL",
+            "R_Membrane",
+            "L_EyelidU",
+            "L_EyelidL",
+            "L_Membrane"
+          ]
+        }
+      ]
+    }
+  ]
+}

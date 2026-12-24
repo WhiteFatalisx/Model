@@ -1,0 +1,444 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em111_00",
+      "em": "em111",
+      "title": "风漂龙",
+      "nameEn": "Legiana",
+      "nameJa": "レイギエナ",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "飞龙种",
+      "detail": "山歌对唱一号",
+      "iconFile": "Legiana_Icon.png",
+      "iconSize": 89478,
+      "iconSha": "40ec1ead7d6e54c0cf1ac20e56eea83b93aecefc0abc099750952740d9a15f0b",
+      "releaseTag": "legiana-world-2026-12-22",
+      "file": "Legiana_All_Actions.glb",
+      "size": 98181300,
+      "sha": "1e53c3147f886eb6d2229dfc4963e153d9d7819251d545bbc0789cb6c8dbfc87",
+      "ambientLux": 38000,
+      "cameraAnchor": "MhBone_000",
+      "cameraFollowDefault": false,
+      "cameraFollowTargets": {
+        "body": "MhBone_002",
+        "head": "MhBone_003",
+        "leftClaw": "MhBone_084",
+        "leftFoot": "MhBone_080",
+        "leftLeg": "MhBone_014",
+        "leftWing": "MhBone_023",
+        "neck": "MhBone_101",
+        "rightClaw": "MhBone_094",
+        "rightFoot": "MhBone_090",
+        "rightLeg": "MhBone_018",
+        "rightWing": "MhBone_027",
+        "tail": "MhBone_143"
+      },
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "defaultAnimation": "MAIN | em111_00 | 0003",
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "gazeEyes": [],
+      "gazeHead": {
+        "forward": [
+          0,
+          0.028931,
+          0.999581
+        ],
+        "maxDegrees": 35,
+        "neutralForward": [
+          -0.17668174,
+          0.22239137,
+          0.95881471
+        ],
+        "neutralUp": [
+          0.08749648,
+          0.97383196,
+          -0.20975147
+        ],
+        "node": "MhBone_003",
+        "pitch": [
+          -77,
+          75
+        ],
+        "yaw": [
+          -40,
+          71
+        ]
+      },
+      "gazeNeckChain": [
+        {
+          "forward": [
+            0.1486099,
+            0.42082584,
+            0.89488586
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.24300784,
+            0.54144589,
+            0.80485001
+          ],
+          "neutralUp": [
+            -0.05196185,
+            0.83579617,
+            -0.54657546
+          ],
+          "node": "MhBone_100",
+          "pitch": [
+            -45.6,
+            34.6
+          ],
+          "share": 0.25,
+          "yaw": [
+            -29.4,
+            20.4
+          ]
+        },
+        {
+          "forward": [
+            -0.12916042,
+            0.3632841,
+            0.92268209
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.1486099,
+            0.42082584,
+            0.89488586
+          ],
+          "neutralUp": [
+            -0.01781023,
+            0.90592656,
+            -0.42306013
+          ],
+          "node": "MhBone_101",
+          "pitch": [
+            -64,
+            28.9
+          ],
+          "share": 0.25,
+          "yaw": [
+            -48.5,
+            22
+          ]
+        },
+        {
+          "forward": [
+            -0.19866675,
+            0.10230541,
+            0.97471284
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.12916042,
+            0.3632841,
+            0.92268209
+          ],
+          "neutralUp": [
+            0.06333106,
+            0.93159848,
+            -0.3579294
+          ],
+          "node": "MhBone_102",
+          "pitch": [
+            -69.5,
+            16.6
+          ],
+          "share": 0.25,
+          "yaw": [
+            -43.7,
+            37.1
+          ]
+        },
+        {
+          "forward": [
+            -0.17668174,
+            0.22239137,
+            0.95881471
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.19866675,
+            0.10230541,
+            0.97471284
+          ],
+          "neutralUp": [
+            0.08467235,
+            0.99260993,
+            -0.0869259
+          ],
+          "node": "MhBone_103",
+          "pitch": [
+            -32.5,
+            41.7
+          ],
+          "share": 0.25,
+          "yaw": [
+            -30.2,
+            32
+          ]
+        }
+      ],
+      "hiddenNodes": [],
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": [
+        {
+          "id": "desktop-mesh",
+          "title": "龙缝模式",
+          "releaseTag": "legiana-mesh-2026-12-22",
+          "file": "Legiana_Desktop_Mesh.glb",
+          "size": 21450620,
+          "sha": "274bb575f69010dc218e85370661bb64bb8a106bb8c94201e00652790b44c347",
+          "baseSha": "1e53c3147f886eb6d2229dfc4963e153d9d7819251d545bbc0789cb6c8dbfc87",
+          "defaultEnabled": false,
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_0__Ch_EM111_Mt__3",
+            "LOD_0_Group_0_Sub_1__Ch_EM111_Mt__3"
+          ],
+          "jointCount": 201,
+          "kind": "mesh",
+          "refraction": false,
+          "showNodes": [
+            "Legiana_Desktop_BodyDetail",
+            "Legiana_Desktop_Body",
+            "Legiana_Desktop_AddedDetail",
+            "Legiana_Desktop_AddedFur"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "em111_05",
+      "em": "em111",
+      "variantOf": "em111_00",
+      "title": "霜翼风漂龙",
+      "nameEn": "Shrieking Legiana",
+      "nameJa": "凍て刺すレイギエナ",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "飞龙种",
+      "detail": "山歌对唱2号",
+      "iconFile": "ShriekingLegiana_Icon.png",
+      "iconSize": 90403,
+      "iconSha": "d37d933a6695a36b83da3a529f5cdc23c7f27c986472588f499f8a9d71aba7c7",
+      "releaseTag": "legiana-world-2026-12-22",
+      "file": "ShriekingLegiana_All_Actions.glb",
+      "size": 130684112,
+      "sha": "d624aa8a0a7645299d896c1d8903b91b7eb2136459882c8a4ff1d04862eea216",
+      "ambientLux": 38000,
+      "cameraAnchor": "MhBone_000",
+      "cameraFollowDefault": false,
+      "cameraFollowTargets": {
+        "body": "MhBone_002",
+        "head": "MhBone_003",
+        "leftClaw": "MhBone_084",
+        "leftFoot": "MhBone_080",
+        "leftLeg": "MhBone_014",
+        "leftWing": "MhBone_023",
+        "neck": "MhBone_101",
+        "rightClaw": "MhBone_094",
+        "rightFoot": "MhBone_090",
+        "rightLeg": "MhBone_018",
+        "rightWing": "MhBone_027",
+        "tail": "MhBone_143"
+      },
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "defaultAnimation": "MAIN | em111_00 | 0003",
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "gazeEyes": [],
+      "gazeHead": {
+        "forward": [
+          0,
+          0.028931,
+          0.999581
+        ],
+        "maxDegrees": 35,
+        "neutralForward": [
+          -0.17668174,
+          0.22239137,
+          0.95881471
+        ],
+        "neutralUp": [
+          0.08749648,
+          0.97383196,
+          -0.20975147
+        ],
+        "node": "MhBone_003",
+        "pitch": [
+          -77,
+          75
+        ],
+        "yaw": [
+          -40,
+          71
+        ]
+      },
+      "gazeNeckChain": [
+        {
+          "forward": [
+            0.1486099,
+            0.42082584,
+            0.89488586
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.24300784,
+            0.54144589,
+            0.80485001
+          ],
+          "neutralUp": [
+            -0.05196185,
+            0.83579617,
+            -0.54657546
+          ],
+          "node": "MhBone_100",
+          "pitch": [
+            -44,
+            32.9
+          ],
+          "share": 0.25,
+          "yaw": [
+            -28.8,
+            20.4
+          ]
+        },
+        {
+          "forward": [
+            -0.12916042,
+            0.3632841,
+            0.92268209
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.1486099,
+            0.42082584,
+            0.89488586
+          ],
+          "neutralUp": [
+            -0.01781023,
+            0.90592656,
+            -0.42306013
+          ],
+          "node": "MhBone_101",
+          "pitch": [
+            -63.2,
+            29
+          ],
+          "share": 0.25,
+          "yaw": [
+            -47.8,
+            22.3
+          ]
+        },
+        {
+          "forward": [
+            -0.19866675,
+            0.10230541,
+            0.97471284
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.12916042,
+            0.3632841,
+            0.92268209
+          ],
+          "neutralUp": [
+            0.06333106,
+            0.93159848,
+            -0.3579294
+          ],
+          "node": "MhBone_102",
+          "pitch": [
+            -69.2,
+            15.9
+          ],
+          "share": 0.25,
+          "yaw": [
+            -40.9,
+            36.5
+          ]
+        },
+        {
+          "forward": [
+            -0.17668174,
+            0.22239137,
+            0.95881471
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.19866675,
+            0.10230541,
+            0.97471284
+          ],
+          "neutralUp": [
+            0.08467235,
+            0.99260993,
+            -0.0869259
+          ],
+          "node": "MhBone_103",
+          "pitch": [
+            -32.9,
+            41.5
+          ],
+          "share": 0.25,
+          "yaw": [
+            -29.1,
+            32.9
+          ]
+        }
+      ],
+      "hiddenNodes": [],
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": [
+        {
+          "id": "desktop-mesh",
+          "title": "龙缝模式",
+          "releaseTag": "shrieking-legiana-mesh-2026-12-22",
+          "file": "ShriekingLegiana_Desktop_Mesh.glb",
+          "size": 44348152,
+          "sha": "222dce22cf363813d6b9ea805187d08e14fb11519a56582162b4beb7a8d3c5c0",
+          "baseSha": "d624aa8a0a7645299d896c1d8903b91b7eb2136459882c8a4ff1d04862eea216",
+          "defaultEnabled": false,
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_0__Ch_EM111_Mt__3",
+            "LOD_0_Group_0_Sub_1__Ch_EM111_Mt__3",
+            "LOD_0_Group_0_Sub_181__Ch_Fur_Mt__5",
+            "LOD_0_Group_0_Sub_182__Ch_Fur_Mt__5",
+            "LOD_0_Group_0_Sub_208__Ch_Fur_Mt__3",
+            "LOD_0_Group_0_Sub_209__Ch_Fur_Mt__3"
+          ],
+          "jointCount": 201,
+          "kind": "mesh",
+          "refraction": false,
+          "showNodes": [
+            "ShriekingLegiana_Desktop_BodyDetail",
+            "ShriekingLegiana_Desktop_Body",
+            "ShriekingLegiana_Desktop_FurTail",
+            "ShriekingLegiana_Desktop_FurLegs",
+            "ShriekingLegiana_Desktop_FurBack",
+            "ShriekingLegiana_Desktop_FurWings",
+            "ShriekingLegiana_Desktop_AddedFur",
+            "ShriekingLegiana_Desktop_AddedDetail"
+          ]
+        }
+      ]
+    }
+  ]
+}

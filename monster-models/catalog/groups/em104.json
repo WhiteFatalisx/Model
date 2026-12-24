@@ -1,0 +1,579 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em104_00",
+      "em": "em104",
+      "title": "冥赤龙",
+      "nameEn": "Safi'jiiva",
+      "nameJa": "ムフェト・ジーヴァ",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "古龙种",
+      "detail": "吸多了",
+      "iconFile": "SafiJiiva_Icon.png",
+      "iconSize": 177699,
+      "iconSha": "9dde42b6dc590382a97b745db734eaeeca0c456d333cb50740c5f80868ae68f8",
+      "releaseTag": "safijiiva-mesh-rig-2026-12-22",
+      "file": "SafiJiiva_All_Actions_ModRig.glb",
+      "size": 162508836,
+      "sha": "cc684af76a257dfed8ba21e7e180d0360a1aa22b77e53e4796a336228b62f73e",
+      "ambientLux": 38000,
+      "cameraAnchor": "MhBone_000",
+      "cameraFollowDefault": false,
+      "cameraFollowTargets": {
+        "body": "MhBone_002",
+        "head": "MhBone_003",
+        "leftArm": "MhBone_007",
+        "leftClaw": "MhBone_084",
+        "leftFoot": "MhBone_080",
+        "leftLeg": "MhBone_014",
+        "leftWing": "MhBone_023",
+        "neck": "MhBone_101",
+        "rightArm": "MhBone_011",
+        "rightClaw": "MhBone_094",
+        "rightFoot": "MhBone_090",
+        "rightLeg": "MhBone_018",
+        "rightWing": "MhBone_027",
+        "tail": "MhBone_143"
+      },
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "defaultAnimation": "MAIN | em104_00 | 0001",
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "gazeEyes": [],
+      "gazeHead": {
+        "forward": [
+          0,
+          0.089284,
+          0.996006
+        ],
+        "maxDegrees": 35,
+        "neutralForward": [
+          0.03282469,
+          0.15029079,
+          0.98809677
+        ],
+        "neutralUp": [
+          -0.01084494,
+          0.98862487,
+          -0.15001084
+        ],
+        "node": "MhBone_003",
+        "pitch": [
+          -77,
+          76
+        ],
+        "yaw": [
+          -59,
+          60
+        ]
+      },
+      "gazeNeckChain": [
+        {
+          "forward": [
+            0.02265242,
+            -0.11387452,
+            0.99323686
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.01638141,
+            -0.26745326,
+            0.96343158
+          ],
+          "neutralUp": [
+            -0.00426872,
+            0.9635708,
+            0.26741932
+          ],
+          "node": "MhBone_100",
+          "pitch": [
+            -25.9,
+            29.1
+          ],
+          "share": 0.25,
+          "yaw": [
+            -13.3,
+            20.5
+          ]
+        },
+        {
+          "forward": [
+            0.06930628,
+            0.10954542,
+            0.99156263
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.02265242,
+            -0.11387452,
+            0.99323686
+          ],
+          "neutralUp": [
+            -0.00331303,
+            0.99347778,
+            0.11397771
+          ],
+          "node": "MhBone_101",
+          "pitch": [
+            -30.5,
+            43.6
+          ],
+          "share": 0.25,
+          "yaw": [
+            -20.7,
+            29.5
+          ]
+        },
+        {
+          "forward": [
+            0.07091099,
+            0.19161176,
+            0.9789058
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.06930628,
+            0.10954542,
+            0.99156263
+          ],
+          "neutralUp": [
+            -0.00464171,
+            0.99397731,
+            -0.10948775
+          ],
+          "node": "MhBone_102",
+          "pitch": [
+            -52,
+            40.6
+          ],
+          "share": 0.25,
+          "yaw": [
+            -33.1,
+            54.7
+          ]
+        },
+        {
+          "forward": [
+            0.03282469,
+            0.15029079,
+            0.98809677
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.07091099,
+            0.19161176,
+            0.9789058
+          ],
+          "neutralUp": [
+            -0.01151184,
+            0.98146812,
+            -0.1912794
+          ],
+          "node": "MhBone_103",
+          "pitch": [
+            -54.8,
+            36.4
+          ],
+          "share": 0.25,
+          "yaw": [
+            -38.4,
+            47.4
+          ]
+        }
+      ],
+      "hiddenNodes": [],
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": [
+        {
+          "id": "supercritical",
+          "title": "超临界形态",
+          "releaseTag": "safijiiva-mesh-rig-2026-12-22",
+          "file": "SafiJiiva_Supercritical_ModRig.glb",
+          "size": 45563268,
+          "sha": "ad977fc5b0d53c95464382dd05241137908b0085358085d5d23f34ebf6d14743",
+          "baseSha": "cc684af76a257dfed8ba21e7e180d0360a1aa22b77e53e4796a336228b62f73e",
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_0__Ch_EM105_Mt__2",
+            "LOD_0_Group_0_Sub_123__Ch_EM104_Mt__3",
+            "LOD_0_Group_0_Sub_1__Ch_EM105_Mt__2",
+            "LOD_0_Group_0_Sub_2__Ch_EM105_Mt__2",
+            "LOD_0_Group_0_Sub_3__Ch_EM105_Mt__2",
+            "LOD_0_Group_0_Sub_4__Ch_EM105_Mt__2",
+            "LOD_0_Group_0_Sub_5__Ch_EM105_Mt__2",
+            "LOD_0_Group_100_Sub_7__Ch_EM105_Mt__2",
+            "LOD_0_Group_101_Sub_8__Ch_EM105_Mt__2",
+            "LOD_0_Group_101_Sub_9__Ch_EM105_Mt__2",
+            "LOD_0_Group_102_Sub_10__Ch_EM105_Mt__2",
+            "LOD_0_Group_103_Sub_11__Ch_EM105_Mt__2",
+            "LOD_0_Group_104_Sub_124__Ch_EM104_Mt__3",
+            "LOD_0_Group_105_Sub_125__Ch_EM104_Mt__3",
+            "LOD_0_Group_106_Sub_12__Ch_EM105_Mt__2",
+            "LOD_0_Group_107_Sub_13__Ch_EM105_Mt__2",
+            "LOD_0_Group_108_Sub_14__Ch_EM105_Mt__2",
+            "LOD_0_Group_109_Sub_15__Ch_EM105_Mt__2",
+            "LOD_0_Group_111_Sub_16__Ch_EM105_Mt__2",
+            "LOD_0_Group_111_Sub_17__Ch_EM105_Mt__2",
+            "LOD_0_Group_111_Sub_18__Ch_EM105_Mt__2",
+            "LOD_0_Group_2_Sub_149__Ch_FakeEye_Mt__2",
+            "LOD_0_Group_2_Sub_161__Ch_FakeEye_Mt__3"
+          ],
+          "jointCount": 252,
+          "kind": "mesh",
+          "meshPriority": 10,
+          "meshReplacements": [
+            {
+              "base": "LOD_0_Group_0_Sub_0__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_0_Sub_0__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_123__Ch_EM104_Mt__3",
+              "show": [
+                "Supercritical__LOD_0_Group_0_Sub_123__Ch_EM104_Mt__3"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_1__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_0_Sub_1__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_2__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_0_Sub_2__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_3__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_0_Sub_3__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_4__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_0_Sub_4__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_5__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_0_Sub_5__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_100_Sub_7__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_100_Sub_7__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_101_Sub_8__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_101_Sub_8__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_101_Sub_9__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_101_Sub_9__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_102_Sub_10__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_102_Sub_10__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_103_Sub_11__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_103_Sub_11__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_104_Sub_124__Ch_EM104_Mt__3",
+              "show": [
+                "Supercritical__LOD_0_Group_104_Sub_124__Ch_EM104_Mt__3"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_105_Sub_125__Ch_EM104_Mt__3",
+              "show": [
+                "Supercritical__LOD_0_Group_105_Sub_125__Ch_EM104_Mt__3"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_106_Sub_12__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_106_Sub_12__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_107_Sub_13__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_107_Sub_13__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_108_Sub_14__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_108_Sub_14__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_109_Sub_15__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_109_Sub_15__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_111_Sub_16__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_111_Sub_16__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_111_Sub_17__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_111_Sub_17__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_111_Sub_18__Ch_EM105_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_111_Sub_18__Ch_EM105_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_2_Sub_149__Ch_FakeEye_Mt__2",
+              "show": [
+                "Supercritical__LOD_0_Group_2_Sub_149__Ch_FakeEye_Mt__2"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_2_Sub_161__Ch_FakeEye_Mt__3",
+              "show": [
+                "Supercritical__LOD_0_Group_2_Sub_161__Ch_FakeEye_Mt__3"
+              ]
+            }
+          ],
+          "showNodes": [
+            "Supercritical__LOD_0_Group_0_Sub_0__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_0_Sub_123__Ch_EM104_Mt__3",
+            "Supercritical__LOD_0_Group_0_Sub_1__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_0_Sub_2__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_0_Sub_3__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_0_Sub_4__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_0_Sub_5__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_100_Sub_7__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_101_Sub_8__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_101_Sub_9__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_102_Sub_10__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_103_Sub_11__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_104_Sub_124__Ch_EM104_Mt__3",
+            "Supercritical__LOD_0_Group_105_Sub_125__Ch_EM104_Mt__3",
+            "Supercritical__LOD_0_Group_106_Sub_12__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_107_Sub_13__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_108_Sub_14__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_109_Sub_15__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_111_Sub_16__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_111_Sub_17__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_111_Sub_18__Ch_EM105_Mt__2",
+            "Supercritical__LOD_0_Group_2_Sub_149__Ch_FakeEye_Mt__2",
+            "Supercritical__LOD_0_Group_2_Sub_161__Ch_FakeEye_Mt__3"
+          ]
+        },
+        {
+          "id": "desktop-mesh",
+          "title": "龙缝模式",
+          "releaseTag": "safijiiva-mesh-rig-2026-12-22",
+          "file": "SafiJiiva_Desktop_Mesh.glb",
+          "size": 60600888,
+          "sha": "5bcf2bf032cc31ff61d7cd9fbc3d4911bf3b426ad012d856dc61a1c8b8ec4419",
+          "baseSha": "cc684af76a257dfed8ba21e7e180d0360a1aa22b77e53e4796a336228b62f73e",
+          "defaultEnabled": false,
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_0__Ch_EM105_Mt__2",
+            "LOD_0_Group_0_Sub_1__Ch_EM105_Mt__2",
+            "LOD_0_Group_0_Sub_2__Ch_EM105_Mt__2",
+            "LOD_0_Group_0_Sub_3__Ch_EM105_Mt__2",
+            "LOD_0_Group_0_Sub_4__Ch_EM105_Mt__2",
+            "LOD_0_Group_0_Sub_5__Ch_EM105_Mt__2",
+            "LOD_0_Group_0_Sub_123__Ch_EM104_Mt__3",
+            "LOD_0_Group_100_Sub_7__Ch_EM105_Mt__2",
+            "LOD_0_Group_101_Sub_8__Ch_EM105_Mt__2",
+            "LOD_0_Group_101_Sub_9__Ch_EM105_Mt__2",
+            "LOD_0_Group_102_Sub_10__Ch_EM105_Mt__2",
+            "LOD_0_Group_103_Sub_11__Ch_EM105_Mt__2",
+            "LOD_0_Group_106_Sub_12__Ch_EM105_Mt__2",
+            "LOD_0_Group_107_Sub_13__Ch_EM105_Mt__2",
+            "LOD_0_Group_108_Sub_14__Ch_EM105_Mt__2",
+            "LOD_0_Group_109_Sub_15__Ch_EM105_Mt__2",
+            "LOD_0_Group_111_Sub_16__Ch_EM105_Mt__2",
+            "LOD_0_Group_111_Sub_17__Ch_EM105_Mt__2",
+            "LOD_0_Group_111_Sub_18__Ch_EM105_Mt__2"
+          ],
+          "inheritEmissiveFrom": "supercritical",
+          "inheritSharedAtlas": true,
+          "jointCount": 252,
+          "kind": "mesh",
+          "meshPriority": 100,
+          "meshReplacements": [
+            {
+              "base": "LOD_0_Group_0_Sub_0__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_01"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_1__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_02"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_2__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_03"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_3__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_04"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_4__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_05"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_5__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_06",
+                "SafiJiiva_DesktopMesh_08",
+                "SafiJiiva_DesktopMesh_09"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_123__Ch_EM104_Mt__3",
+              "show": [
+                "SafiJiiva_DesktopMesh_07"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_100_Sub_7__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_10"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_101_Sub_8__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_11"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_101_Sub_9__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_12"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_102_Sub_10__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_13"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_103_Sub_11__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_14"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_106_Sub_12__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_15"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_107_Sub_13__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_16"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_108_Sub_14__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_17"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_109_Sub_15__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_18"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_111_Sub_16__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_19"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_111_Sub_17__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_20"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_111_Sub_18__Ch_EM105_Mt__2",
+              "show": [
+                "SafiJiiva_DesktopMesh_21"
+              ]
+            }
+          ],
+          "refraction": true,
+          "showNodes": [
+            "SafiJiiva_DesktopMesh_01",
+            "SafiJiiva_DesktopMesh_02",
+            "SafiJiiva_DesktopMesh_03",
+            "SafiJiiva_DesktopMesh_04",
+            "SafiJiiva_DesktopMesh_05",
+            "SafiJiiva_DesktopMesh_06",
+            "SafiJiiva_DesktopMesh_07",
+            "SafiJiiva_DesktopMesh_08",
+            "SafiJiiva_DesktopMesh_09",
+            "SafiJiiva_DesktopMesh_10",
+            "SafiJiiva_DesktopMesh_11",
+            "SafiJiiva_DesktopMesh_12",
+            "SafiJiiva_DesktopMesh_13",
+            "SafiJiiva_DesktopMesh_14",
+            "SafiJiiva_DesktopMesh_15",
+            "SafiJiiva_DesktopMesh_16",
+            "SafiJiiva_DesktopMesh_17",
+            "SafiJiiva_DesktopMesh_18",
+            "SafiJiiva_DesktopMesh_19",
+            "SafiJiiva_DesktopMesh_20",
+            "SafiJiiva_DesktopMesh_21"
+          ]
+        }
+      ]
+    }
+  ]
+}

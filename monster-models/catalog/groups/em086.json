@@ -1,0 +1,562 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em086_05",
+      "em": "em086",
+      "title": "神秘红光天彗龙",
+      "nameEn": "Crimson Glow Valstrax",
+      "nameJa": "奇しき赫耀のバルファルク",
+      "game": "怪物猎人：崛起",
+      "games": [
+        "怪物猎人：崛起"
+      ],
+      "species": "古龙种",
+      "detail": "烧彗彗",
+      "icon": "monster_em086",
+      "releaseTag": "valstrax-soft-reflection-v1",
+      "file": "Crimson_Glow_Valstrax_SoftReflection_EyeClose.glb",
+      "size": 46471568,
+      "sha": "6e1a74622f3493d3ebbeb6f99452205ed9f2434637e621c3d30ca9e742485063",
+      "ambientLux": 28000,
+      "cameraAnchor": "Cog",
+      "cameraFollowDefault": false,
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "displacementDefault": true,
+      "fillLux": 16000,
+      "gazeEyes": [],
+      "gazeHead": {
+        "forward": [
+          0,
+          -0.081446,
+          0.996678
+        ],
+        "maxDegrees": 35,
+        "neutralForward": [
+          -0.04651736,
+          0.10333054,
+          0.99355872
+        ],
+        "neutralUp": [
+          -0.06020852,
+          0.99253704,
+          -0.10604318
+        ],
+        "node": "Head_00",
+        "pitch": [
+          -71,
+          65
+        ],
+        "yaw": [
+          -71,
+          75
+        ]
+      },
+      "gazeLookUpDegrees": 20,
+      "gazeNeckChain": [
+        {
+          "forward": [
+            -0.11013293,
+            0.28207484,
+            0.95305012
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.10291805,
+            0.06733247,
+            0.99240829
+          ],
+          "neutralUp": [
+            0.01815094,
+            0.99766728,
+            -0.06580693
+          ],
+          "node": "Neck_00",
+          "pitch": [
+            -20.9,
+            47.4
+          ],
+          "share": 0.25,
+          "yaw": [
+            -26.4,
+            29.1
+          ]
+        },
+        {
+          "forward": [
+            -0.08610402,
+            0.22506933,
+            0.97053073
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.11013293,
+            0.28207484,
+            0.95305012
+          ],
+          "neutralUp": [
+            -0.01827075,
+            0.95814654,
+            -0.28569457
+          ],
+          "node": "Neck_01",
+          "pitch": [
+            -45,
+            24.6
+          ],
+          "share": 0.25,
+          "yaw": [
+            -27.7,
+            34.8
+          ]
+        },
+        {
+          "forward": [
+            -0.04651736,
+            0.10333054,
+            0.99355872
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.08610402,
+            0.22506933,
+            0.97053073
+          ],
+          "neutralUp": [
+            -0.03858803,
+            0.97266421,
+            -0.22898757
+          ],
+          "node": "Neck_02",
+          "pitch": [
+            -50.3,
+            24.6
+          ],
+          "share": 0.25,
+          "yaw": [
+            -29,
+            33.7
+          ]
+        }
+      ],
+      "hiddenNodes": [
+        "LOD_0_Group_90_Sub_0__body_00"
+      ],
+      "keyLux": 45000,
+      "loopDefault": true,
+      "mods": [
+        {
+          "id": "dragon_energy",
+          "title": "龙气活性",
+          "releaseTag": "valstrax-soft-reflection-v1",
+          "file": "Crimson_Glow_Valstrax_DragonEnergy_Patterned.glb",
+          "size": 29354408,
+          "sha": "70878ca54a4f5a77674fc9a3f1c284b3d165b93c85b2fbb02d831133c5433c42",
+          "baseSha": "6e1a74622f3493d3ebbeb6f99452205ed9f2434637e621c3d30ca9e742485063",
+          "defaultEnabled": false,
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_1__film_00",
+            "LOD_0_Group_0_Sub_2__body_00",
+            "LOD_0_Group_0_Sub_3__jet_00",
+            "LOD_0_Group_100_Sub_0__body_00",
+            "LOD_0_Group_102_Sub_0__body_00",
+            "LOD_0_Group_103_Sub_0__jet_00",
+            "LOD_0_Group_104_Sub_0__jet_00",
+            "LOD_0_Group_104_Sub_1__body_00",
+            "LOD_0_Group_105_Sub_0__body_00",
+            "LOD_0_Group_106_Sub_0__body_00",
+            "LOD_0_Group_107_Sub_0__body_00"
+          ],
+          "jointCount": 111,
+          "kind": "mesh",
+          "refraction": false,
+          "showNodes": [
+            "DragonEnergy__LOD_0_Group_0_Sub_1__film_00",
+            "DragonEnergy__LOD_0_Group_0_Sub_2__body_00",
+            "DragonEnergy__LOD_0_Group_0_Sub_3__jet_00",
+            "DragonEnergy__LOD_0_Group_100_Sub_0__body_00",
+            "DragonEnergy__LOD_0_Group_102_Sub_0__body_00",
+            "DragonEnergy__LOD_0_Group_103_Sub_0__jet_00",
+            "DragonEnergy__LOD_0_Group_104_Sub_0__jet_00",
+            "DragonEnergy__LOD_0_Group_104_Sub_1__body_00",
+            "DragonEnergy__LOD_0_Group_105_Sub_0__body_00",
+            "DragonEnergy__LOD_0_Group_106_Sub_0__body_00",
+            "DragonEnergy__LOD_0_Group_107_Sub_0__body_00"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "em086_08",
+      "em": "em086",
+      "variantOf": "em086_05",
+      "title": "怪异克服天彗龙",
+      "nameEn": "Risen Crimson Glow Valstrax",
+      "nameJa": "傀異克服バルファルク",
+      "game": "怪物猎人：崛起",
+      "games": [
+        "怪物猎人：崛起"
+      ],
+      "species": "古龙种",
+      "detail": "完整体 · 398 段原版动作",
+      "iconFile": "Risen_Valstrax_Icon.png",
+      "iconSize": 114950,
+      "iconSha": "9b2c825247ef64ccc70f258caaf353c03b81d86f4276222c8a8eb5420521fe44",
+      "releaseTag": "risen-valstrax-sunbreak-v1",
+      "file": "Risen_Crimson_Glow_Valstrax_All_Actions_EyeClose.glb",
+      "size": 51865960,
+      "sha": "bd23bc9ac514b27f699e04e6500c1d1d9e44676d79971163818769ea861e1879",
+      "ambientLux": 28000,
+      "cameraAnchor": "Cog",
+      "cameraFollowDefault": false,
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "defaultAnimation": "em086_05_00003_Loop",
+      "displacementDefault": true,
+      "fillLux": 16000,
+      "gazeEyes": [],
+      "gazeHead": {
+        "forward": [
+          0,
+          -0.081446,
+          0.996678
+        ],
+        "maxDegrees": 35,
+        "neutralForward": [
+          -0.04651734,
+          0.10333035,
+          0.99355874
+        ],
+        "neutralUp": [
+          -0.06020846,
+          0.99253706,
+          -0.10604299
+        ],
+        "node": "Head_00",
+        "pitch": [
+          -74,
+          73
+        ],
+        "yaw": [
+          -71,
+          79
+        ]
+      },
+      "gazeLookUpDegrees": 20,
+      "gazeNeckChain": [
+        {
+          "forward": [
+            -0.11013292,
+            0.28207462,
+            0.95305018
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.10291805,
+            0.06733229,
+            0.9924083
+          ],
+          "neutralUp": [
+            0.01815094,
+            0.99766729,
+            -0.06580675
+          ],
+          "node": "Neck_00",
+          "pitch": [
+            -21.3,
+            51.2
+          ],
+          "share": 0.25,
+          "yaw": [
+            -29.7,
+            29.5
+          ]
+        },
+        {
+          "forward": [
+            -0.086104,
+            0.22506911,
+            0.97053078
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.11013292,
+            0.28207462,
+            0.95305018
+          ],
+          "neutralUp": [
+            -0.01827071,
+            0.95814661,
+            -0.28569435
+          ],
+          "node": "Neck_01",
+          "pitch": [
+            -46.7,
+            27.3
+          ],
+          "share": 0.25,
+          "yaw": [
+            -37.2,
+            34.7
+          ]
+        },
+        {
+          "forward": [
+            -0.04651734,
+            0.10333035,
+            0.99355874
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.086104,
+            0.22506911,
+            0.97053078
+          ],
+          "neutralUp": [
+            -0.03858798,
+            0.97266426,
+            -0.22898734
+          ],
+          "node": "Neck_02",
+          "pitch": [
+            -53.2,
+            31.5
+          ],
+          "share": 0.25,
+          "yaw": [
+            -34.8,
+            38.3
+          ]
+        }
+      ],
+      "hiddenNodes": [],
+      "keyLux": 45000,
+      "loopDefault": true,
+      "mods": [
+        {
+          "id": "energy",
+          "title": "龙气活性",
+          "releaseTag": "risen-valstrax-sunbreak-v1",
+          "file": "Risen_Valstrax_DragonEnergy.glb",
+          "size": 8007544,
+          "sha": "ae57dabca8dce02c55cdfa783d00a8f8a99e73fe850cd711193d9e8cfe42dec9",
+          "baseSha": "bd23bc9ac514b27f699e04e6500c1d1d9e44676d79971163818769ea861e1879",
+          "defaultEnabled": false,
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_1__film_00",
+            "LOD_0_Group_0_Sub_2__body_00",
+            "LOD_0_Group_0_Sub_3__jet_00",
+            "LOD_0_Group_100_Sub_0__body_00",
+            "LOD_0_Group_102_Sub_0__body_00",
+            "LOD_0_Group_103_Sub_0__jet_00",
+            "LOD_0_Group_104_Sub_0__jet_00",
+            "LOD_0_Group_104_Sub_1__body_00",
+            "LOD_0_Group_105_Sub_0__body_00",
+            "LOD_0_Group_106_Sub_0__body_00",
+            "LOD_0_Group_107_Sub_0__body_00"
+          ],
+          "jointCount": 111,
+          "kind": "mesh",
+          "meshPriority": 10,
+          "meshReplacements": [
+            {
+              "base": "LOD_0_Group_0_Sub_1__film_00",
+              "show": [
+                "energy__LOD_0_Group_0_Sub_1__film_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_2__body_00",
+              "show": [
+                "energy__LOD_0_Group_0_Sub_2__body_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_3__jet_00",
+              "show": [
+                "energy__LOD_0_Group_0_Sub_3__jet_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_100_Sub_0__body_00",
+              "show": [
+                "energy__LOD_0_Group_100_Sub_0__body_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_102_Sub_0__body_00",
+              "show": [
+                "energy__LOD_0_Group_102_Sub_0__body_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_103_Sub_0__jet_00",
+              "show": [
+                "energy__LOD_0_Group_103_Sub_0__jet_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_104_Sub_0__jet_00",
+              "show": [
+                "energy__LOD_0_Group_104_Sub_0__jet_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_104_Sub_1__body_00",
+              "show": [
+                "energy__LOD_0_Group_104_Sub_1__body_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_105_Sub_0__body_00",
+              "show": [
+                "energy__LOD_0_Group_105_Sub_0__body_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_106_Sub_0__body_00",
+              "show": [
+                "energy__LOD_0_Group_106_Sub_0__body_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_107_Sub_0__body_00",
+              "show": [
+                "energy__LOD_0_Group_107_Sub_0__body_00"
+              ]
+            }
+          ],
+          "refraction": false,
+          "showNodes": [
+            "energy__LOD_0_Group_0_Sub_1__film_00",
+            "energy__LOD_0_Group_0_Sub_2__body_00",
+            "energy__LOD_0_Group_0_Sub_3__jet_00",
+            "energy__LOD_0_Group_100_Sub_0__body_00",
+            "energy__LOD_0_Group_102_Sub_0__body_00",
+            "energy__LOD_0_Group_103_Sub_0__jet_00",
+            "energy__LOD_0_Group_104_Sub_0__jet_00",
+            "energy__LOD_0_Group_104_Sub_1__body_00",
+            "energy__LOD_0_Group_105_Sub_0__body_00",
+            "energy__LOD_0_Group_106_Sub_0__body_00",
+            "energy__LOD_0_Group_107_Sub_0__body_00"
+          ]
+        },
+        {
+          "id": "overcome",
+          "title": "怪异克服活性",
+          "releaseTag": "risen-valstrax-sunbreak-v1",
+          "file": "Risen_Valstrax_Overcome.glb",
+          "size": 8136568,
+          "sha": "b57ee23b69388673e5935ef5888066176ddab54f29af6ea4cf2e4d171bb9d8c4",
+          "baseSha": "bd23bc9ac514b27f699e04e6500c1d1d9e44676d79971163818769ea861e1879",
+          "defaultEnabled": false,
+          "hideNodes": [
+            "LOD_0_Group_0_Sub_1__film_00",
+            "LOD_0_Group_0_Sub_2__body_00",
+            "LOD_0_Group_0_Sub_3__jet_00",
+            "LOD_0_Group_100_Sub_0__body_00",
+            "LOD_0_Group_102_Sub_0__body_00",
+            "LOD_0_Group_103_Sub_0__jet_00",
+            "LOD_0_Group_104_Sub_0__jet_00",
+            "LOD_0_Group_104_Sub_1__body_00",
+            "LOD_0_Group_105_Sub_0__body_00",
+            "LOD_0_Group_106_Sub_0__body_00",
+            "LOD_0_Group_107_Sub_0__body_00"
+          ],
+          "jointCount": 111,
+          "kind": "mesh",
+          "meshPriority": 100,
+          "meshReplacements": [
+            {
+              "base": "LOD_0_Group_0_Sub_1__film_00",
+              "show": [
+                "overcome__LOD_0_Group_0_Sub_1__film_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_2__body_00",
+              "show": [
+                "overcome__LOD_0_Group_0_Sub_2__body_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_0_Sub_3__jet_00",
+              "show": [
+                "overcome__LOD_0_Group_0_Sub_3__jet_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_100_Sub_0__body_00",
+              "show": [
+                "overcome__LOD_0_Group_100_Sub_0__body_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_102_Sub_0__body_00",
+              "show": [
+                "overcome__LOD_0_Group_102_Sub_0__body_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_103_Sub_0__jet_00",
+              "show": [
+                "overcome__LOD_0_Group_103_Sub_0__jet_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_104_Sub_0__jet_00",
+              "show": [
+                "overcome__LOD_0_Group_104_Sub_0__jet_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_104_Sub_1__body_00",
+              "show": [
+                "overcome__LOD_0_Group_104_Sub_1__body_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_105_Sub_0__body_00",
+              "show": [
+                "overcome__LOD_0_Group_105_Sub_0__body_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_106_Sub_0__body_00",
+              "show": [
+                "overcome__LOD_0_Group_106_Sub_0__body_00"
+              ]
+            },
+            {
+              "base": "LOD_0_Group_107_Sub_0__body_00",
+              "show": [
+                "overcome__LOD_0_Group_107_Sub_0__body_00"
+              ]
+            }
+          ],
+          "refraction": false,
+          "showNodes": [
+            "overcome__LOD_0_Group_0_Sub_1__film_00",
+            "overcome__LOD_0_Group_0_Sub_2__body_00",
+            "overcome__LOD_0_Group_0_Sub_3__jet_00",
+            "overcome__LOD_0_Group_100_Sub_0__body_00",
+            "overcome__LOD_0_Group_102_Sub_0__body_00",
+            "overcome__LOD_0_Group_103_Sub_0__jet_00",
+            "overcome__LOD_0_Group_104_Sub_0__jet_00",
+            "overcome__LOD_0_Group_104_Sub_1__body_00",
+            "overcome__LOD_0_Group_105_Sub_0__body_00",
+            "overcome__LOD_0_Group_106_Sub_0__body_00",
+            "overcome__LOD_0_Group_107_Sub_0__body_00"
+          ]
+        }
+      ]
+    }
+  ]
+}

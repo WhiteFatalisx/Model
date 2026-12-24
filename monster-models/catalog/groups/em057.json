@@ -1,0 +1,503 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em057_00",
+      "em": "em057",
+      "title": "雷狼龙",
+      "nameEn": "Zinogre",
+      "nameJa": "ジンオウガ",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "牙龙种",
+      "detail": "烧雷狼",
+      "iconFile": "Zinogre_Icon.png",
+      "iconSize": 175703,
+      "iconSha": "ee2444f6a8d041a643b20b066eec7ef5d1e2d2d705489c2c90fce0c3c2705823",
+      "releaseTag": "zinogre-world-2026-12-22",
+      "file": "Zinogre_All_Actions.glb",
+      "size": 84231160,
+      "sha": "b9f8b3191f882f7681e74fec5e27754b64381f9162cb0386c78694c49371986d",
+      "ambientLux": 38000,
+      "cameraAnchor": "MhBone_000",
+      "cameraFollowDefault": false,
+      "cameraFollowTargets": {
+        "body": "MhBone_002",
+        "head": "MhBone_003",
+        "leftArm": "MhBone_007",
+        "leftClaw": "MhBone_084",
+        "leftFoot": "MhBone_080",
+        "leftLeg": "MhBone_014",
+        "neck": "MhBone_100",
+        "rightArm": "MhBone_011",
+        "rightClaw": "MhBone_094",
+        "rightFoot": "MhBone_090",
+        "rightLeg": "MhBone_018",
+        "tail": "MhBone_143"
+      },
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "gazeEyes": [
+        {
+          "forward": [
+            8.4e-05,
+            -5.1e-05,
+            1
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.58155678,
+            -0.0948701,
+            0.80795506
+          ],
+          "neutralUp": [
+            0.39313571,
+            0.90227768,
+            -0.17702911
+          ],
+          "node": "MhBone_030",
+          "pitch": [
+            -8,
+            11
+          ],
+          "yaw": [
+            -8,
+            15
+          ]
+        },
+        {
+          "forward": [
+            -8.4e-05,
+            -5.1e-05,
+            1
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.5531542,
+            -0.1040694,
+            0.82655308
+          ],
+          "neutralUp": [
+            -0.23833261,
+            0.97046665,
+            -0.03731013
+          ],
+          "node": "MhBone_031",
+          "pitch": [
+            -7,
+            8
+          ],
+          "yaw": [
+            -21,
+            11
+          ]
+        }
+      ],
+      "gazeHead": {
+        "forward": [
+          0,
+          0.29221789,
+          0.95635177
+        ],
+        "maxDegrees": 35,
+        "neutralForward": [
+          0.05197087,
+          0.31188106,
+          0.94869871
+        ],
+        "neutralUp": [
+          0.10097389,
+          0.94347295,
+          -0.31569458
+        ],
+        "node": "MhBone_003",
+        "pitch": [
+          -87,
+          67
+        ],
+        "yaw": [
+          -100,
+          86
+        ]
+      },
+      "gazeLookUpDegrees": 20,
+      "gazeNeck": [
+        {
+          "forward": [
+            0.01155291,
+            0.37521754,
+            0.92686478
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.26434152,
+            0.07328596,
+            0.96164065
+          ],
+          "neutralUp": [
+            0.05156546,
+            0.99675639,
+            -0.06178748
+          ],
+          "node": "MhBone_101",
+          "pitch": [
+            -40,
+            64
+          ],
+          "share": 0.18,
+          "yaw": [
+            -44,
+            64
+          ]
+        },
+        {
+          "forward": [
+            0.05197087,
+            0.31188106,
+            0.94869871
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.01155291,
+            0.37521754,
+            0.92686478
+          ],
+          "neutralUp": [
+            0.07262145,
+            0.92416399,
+            -0.37502938
+          ],
+          "node": "MhBone_102",
+          "pitch": [
+            -70,
+            38
+          ],
+          "share": 0.22,
+          "yaw": [
+            -56,
+            72
+          ]
+        }
+      ],
+      "gazeNeckChain": [
+        {
+          "forward": [
+            0.01155291,
+            0.37521754,
+            0.92686478
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.26434152,
+            0.07328596,
+            0.96164065
+          ],
+          "neutralUp": [
+            0.05156546,
+            0.99675639,
+            -0.06178748
+          ],
+          "node": "MhBone_101",
+          "pitch": [
+            -40,
+            64
+          ],
+          "share": 0.18,
+          "yaw": [
+            -44,
+            64
+          ]
+        },
+        {
+          "forward": [
+            0.05197087,
+            0.31188106,
+            0.94869871
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.01155291,
+            0.37521754,
+            0.92686478
+          ],
+          "neutralUp": [
+            0.07262145,
+            0.92416399,
+            -0.37502938
+          ],
+          "node": "MhBone_102",
+          "pitch": [
+            -70,
+            38
+          ],
+          "share": 0.22,
+          "yaw": [
+            -56,
+            72
+          ]
+        }
+      ],
+      "hiddenNodes": [],
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": []
+    },
+    {
+      "id": "em057_01",
+      "em": "em057",
+      "variantOf": "em057_00",
+      "title": "狱狼龙",
+      "nameEn": "Stygian Zinogre",
+      "nameJa": "ジンオウガ亜種",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "牙龙种",
+      "detail": "423 个原版动作 · 完整体",
+      "iconFile": "StygianZinogre_Icon.png",
+      "iconSize": 188234,
+      "iconSha": "76aadec9bd5c5c06fa32a73aaeca8255f04b2f34fac892e654c906051299ef65",
+      "releaseTag": "zinogre-world-2026-12-22",
+      "file": "StygianZinogre_All_Actions.glb",
+      "size": 97143840,
+      "sha": "ad6c8e177534a1c0dc867bbdd94116496821a92f882beb2b04f6fd27c844917a",
+      "ambientLux": 38000,
+      "cameraAnchor": "MhBone_000",
+      "cameraFollowDefault": false,
+      "cameraFollowTargets": {
+        "body": "MhBone_002",
+        "head": "MhBone_003",
+        "leftArm": "MhBone_007",
+        "leftClaw": "MhBone_084",
+        "leftFoot": "MhBone_080",
+        "leftLeg": "MhBone_014",
+        "neck": "MhBone_100",
+        "rightArm": "MhBone_011",
+        "rightClaw": "MhBone_094",
+        "rightFoot": "MhBone_090",
+        "rightLeg": "MhBone_018",
+        "tail": "MhBone_143"
+      },
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "defaultAnimation": "MAIN | em057_00 | 0003",
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "gazeEyes": [
+        {
+          "forward": [
+            8.4e-05,
+            -5.1e-05,
+            1
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.58155678,
+            -0.0948701,
+            0.80795506
+          ],
+          "neutralUp": [
+            0.39313571,
+            0.90227768,
+            -0.17702911
+          ],
+          "node": "MhBone_030",
+          "pitch": [
+            -8,
+            11
+          ],
+          "yaw": [
+            -8,
+            15
+          ]
+        },
+        {
+          "forward": [
+            -8.4e-05,
+            -5.1e-05,
+            1
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.5531542,
+            -0.1040694,
+            0.82655308
+          ],
+          "neutralUp": [
+            -0.23833261,
+            0.97046665,
+            -0.03731013
+          ],
+          "node": "MhBone_031",
+          "pitch": [
+            -7,
+            8
+          ],
+          "yaw": [
+            -21,
+            11
+          ]
+        }
+      ],
+      "gazeHead": {
+        "forward": [
+          0,
+          0.29221789,
+          0.95635177
+        ],
+        "maxDegrees": 35,
+        "neutralForward": [
+          0.05197087,
+          0.31188106,
+          0.94869871
+        ],
+        "neutralUp": [
+          0.10097389,
+          0.94347295,
+          -0.31569458
+        ],
+        "node": "MhBone_003",
+        "pitch": [
+          -87,
+          67
+        ],
+        "yaw": [
+          -100,
+          86
+        ]
+      },
+      "gazeLookUpDegrees": 20,
+      "gazeNeck": [
+        {
+          "forward": [
+            0.01155291,
+            0.37521754,
+            0.92686478
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.26434152,
+            0.07328596,
+            0.96164065
+          ],
+          "neutralUp": [
+            0.05156546,
+            0.99675639,
+            -0.06178748
+          ],
+          "node": "MhBone_101",
+          "pitch": [
+            -40,
+            64
+          ],
+          "share": 0.18,
+          "yaw": [
+            -44,
+            64
+          ]
+        },
+        {
+          "forward": [
+            0.05197087,
+            0.31188106,
+            0.94869871
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.01155291,
+            0.37521754,
+            0.92686478
+          ],
+          "neutralUp": [
+            0.07262145,
+            0.92416399,
+            -0.37502938
+          ],
+          "node": "MhBone_102",
+          "pitch": [
+            -70,
+            41
+          ],
+          "share": 0.22,
+          "yaw": [
+            -56,
+            72
+          ]
+        }
+      ],
+      "gazeNeckChain": [
+        {
+          "forward": [
+            0.01155291,
+            0.37521754,
+            0.92686478
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.26434152,
+            0.07328596,
+            0.96164065
+          ],
+          "neutralUp": [
+            0.05156546,
+            0.99675639,
+            -0.06178748
+          ],
+          "node": "MhBone_101",
+          "pitch": [
+            -40,
+            64
+          ],
+          "share": 0.18,
+          "yaw": [
+            -44,
+            64
+          ]
+        },
+        {
+          "forward": [
+            0.05197087,
+            0.31188106,
+            0.94869871
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.01155291,
+            0.37521754,
+            0.92686478
+          ],
+          "neutralUp": [
+            0.07262145,
+            0.92416399,
+            -0.37502938
+          ],
+          "node": "MhBone_102",
+          "pitch": [
+            -70,
+            41
+          ],
+          "share": 0.22,
+          "yaw": [
+            -56,
+            72
+          ]
+        }
+      ],
+      "hiddenNodes": [],
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": []
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em013_00",
+      "em": "em013",
+      "title": "黑龙",
+      "nameEn": "Fatalis",
+      "nameJa": "ミラボレアス",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "古龙种",
+      "detail": "烧米拉",
+      "iconFile": "Fatalis_Kiranico_Icon_Compat.png",
+      "iconSize": 247462,
+      "iconSha": "2842e0178a61aaf41b9178680666bae3f9a7933e05eaba20a3be010497eaa1f6",
+      "releaseTag": "fatalis",
+      "file": "Fatalis_Iceborne_All_Actions.glb",
+      "size": 243755644,
+      "sha": "b194ac8d6d2b4572dd7ef3508211549a925594d6884e0e0b8348b84c300a2989",
+      "ambientLux": 38000,
+      "cameraAnchor": "MhBone_000",
+      "cameraFollowDefault": false,
+      "cameraFollowTargets": {
+        "body": "MhBone_002",
+        "head": "MhBone_003",
+        "leftArm": "MhBone_007",
+        "leftClaw": "MhBone_084",
+        "leftFoot": "MhBone_080",
+        "leftLeg": "MhBone_014",
+        "leftWing": "MhBone_023",
+        "neck": "MhBone_103",
+        "rightArm": "MhBone_011",
+        "rightClaw": "MhBone_094",
+        "rightFoot": "MhBone_090",
+        "rightLeg": "MhBone_018",
+        "rightWing": "MhBone_027",
+        "tail": "MhBone_143"
+      },
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "gazeEyes": [],
+      "gazeHead": {
+        "forward": [
+          0,
+          0.2599,
+          0.965636
+        ],
+        "maxDegrees": 35,
+        "neutralForward": [
+          0.06636392,
+          0.51910223,
+          0.85213186
+        ],
+        "neutralUp": [
+          -0.06806385,
+          0.85438044,
+          -0.51517121
+        ],
+        "node": "MhBone_003",
+        "pitch": [
+          -86,
+          71
+        ],
+        "yaw": [
+          -74,
+          63
+        ]
+      },
+      "gazeLookUpDegrees": 18,
+      "gazeNeckChain": [
+        {
+          "forward": [
+            0.02445022,
+            -0.94084932,
+            0.33794192
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.05040454,
+            -0.99375469,
+            -0.09955399
+          ],
+          "neutralUp": [
+            -0.16763172,
+            -0.10668458,
+            0.98006021
+          ],
+          "node": "MhBone_102",
+          "pitch": [
+            -32.4,
+            45.8
+          ],
+          "share": 0.25,
+          "yaw": [
+            -15.4,
+            16.8
+          ]
+        },
+        {
+          "forward": [
+            0.05077564,
+            -0.26142272,
+            0.96388796
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.02445022,
+            -0.94084932,
+            0.33794192
+          ],
+          "neutralUp": [
+            -0.18220525,
+            0.32818695,
+            0.92687355
+          ],
+          "node": "MhBone_103",
+          "pitch": [
+            -11.7,
+            66.7
+          ],
+          "share": 0.25,
+          "yaw": [
+            -32.2,
+            45.2
+          ]
+        },
+        {
+          "forward": [
+            0.09078761,
+            0.65717307,
+            0.74825208
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.05077564,
+            -0.26142272,
+            0.96388796
+          ],
+          "neutralUp": [
+            -0.12915948,
+            0.95530892,
+            0.26589979
+          ],
+          "node": "MhBone_104",
+          "pitch": [
+            -20.5,
+            72.3
+          ],
+          "share": 0.25,
+          "yaw": [
+            -33.1,
+            52.1
+          ]
+        },
+        {
+          "forward": [
+            0.06636392,
+            0.51910223,
+            0.85213186
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.09078761,
+            0.65717307,
+            0.74825208
+          ],
+          "neutralUp": [
+            -0.11598756,
+            0.75321923,
+            -0.6474625
+          ],
+          "node": "MhBone_105",
+          "pitch": [
+            -59.6,
+            39.1
+          ],
+          "share": 0.25,
+          "yaw": [
+            -42.2,
+            36.2
+          ]
+        }
+      ],
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": [
+        {
+          "baseSha": "b194ac8d6d2b4572dd7ef3508211549a925594d6884e0e0b8348b84c300a2989",
+          "defaultEnabled": false,
+          "id": "eye",
+          "kind": "legacyFatalisEye",
+          "title": "烧龙模式"
+        },
+        {
+          "baseSha": "b194ac8d6d2b4572dd7ef3508211549a925594d6884e0e0b8348b84c300a2989",
+          "defaultEnabled": false,
+          "id": "mesh",
+          "kind": "legacyFatalisMesh",
+          "title": "龙缝模式"
+        }
+      ]
+    }
+  ]
+}

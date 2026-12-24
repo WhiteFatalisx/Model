@@ -1,0 +1,36 @@
+material {
+    name : SeikretFireCards,
+    shadingModel : unlit,
+    blending : transparent,
+    depthWrite : false,
+    doubleSided : true,
+    culling : none,
+    requires : [ uv0 ],
+    parameters : [
+        { type : sampler2d, name : baseColorMap },
+        { type : sampler2d, name : scAlphaNoise },
+        { type : float, name : uvTile },
+        { type : float, name : uvRate },
+        { type : float, name : noiseIntensity },
+        { type : float, name : alphaAdjust },
+        { type : float, name : authorCutoff }
+    ]
+}
+fragment {
+    void material(inout MaterialInputs material) {
+        prepareMaterial(material);
+        highp float2 uv = getUV0();
+        // Original authored tile/rate. Scroll only the second source noise image;
+        // the near-silhouette atlas and dye colors must stay on the native UV.
+        highp float t = getUserTime().x;
+        highp float2 u = uv * materialParams.uvTile + float2(0.0, t * materialParams.uvRate);
+        float4 base = texture(materialParams_baseColorMap, uv);
+        float n = texture(materialParams_scAlphaNoise, u).r;
+        // Explicit glTF/Filament fallback equation, not claimed as the RE proprietary blend.
+        float a = clamp(base.a * materialParams.alphaAdjust *
+                clamp(n * materialParams.noiseIntensity, 0.0, 1.0), 0.0, 1.0);
+        if (a < materialParams.authorCutoff) a = 0.0;
+        material.baseColor = float4(base.rgb * a, a);
+        // For unlit materials, RGB uses actual original tinted base as emission.
+    }
+}

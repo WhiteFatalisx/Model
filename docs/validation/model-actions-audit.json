@@ -1,0 +1,3158 @@
+[
+  {
+    "auditVersion": 2,
+    "id": "em001_00",
+    "name": "雌火龙",
+    "file": "Rathian_All_Actions_ModRig.glb",
+    "sha": "cd37558fb45fef9dd5106b03f564836e32a77748a8e71a506c7a8797c0529b98",
+    "size": 85797444,
+    "clipCount": 476,
+    "joints": 142,
+    "channelsRead": 62744,
+    "rootNames": [
+      "em001_00 Armature",
+      "MhBone_000"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "122": 37,
+      "121": 1,
+      "120": 175,
+      "126": 234,
+      "119": 2,
+      "140": 2,
+      "102": 20,
+      "13": 1,
+      "4": 3,
+      "7": 1
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | em001_00 | 0001",
+        "active": 15,
+        "targets": 122
+      },
+      {
+        "clip": "MAIN | em001_02 | 0027",
+        "active": 6,
+        "targets": 122
+      },
+      {
+        "clip": "MAIN | em001_05 | 0139",
+        "active": 7,
+        "targets": 13
+      },
+      {
+        "clip": "MAIN | em001_05 | 0213",
+        "active": 1,
+        "targets": 102
+      },
+      {
+        "clip": "MAIN | em001_06 | 0030",
+        "active": 4,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em001_06 | 0031",
+        "active": 0,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em001_06 | 0032",
+        "active": 4,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em001_06 | 0050",
+        "active": 6,
+        "targets": 7
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em001_01",
+    "name": "樱火龙",
+    "file": "PinkRathian_All_Actions.glb",
+    "sha": "f537a555719f04f828e790d8fc7e80015ccbebf308949703f92c9e6ddeae64e7",
+    "size": 89277508,
+    "clipCount": 505,
+    "joints": 140,
+    "channelsRead": 66586,
+    "rootNames": [
+      "em001_01 Armature",
+      "MhBone_000"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "122": 37,
+      "121": 1,
+      "120": 175,
+      "126": 257,
+      "119": 2,
+      "140": 2,
+      "102": 26,
+      "13": 1,
+      "4": 3,
+      "7": 1
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | em001_00 | 0001",
+        "active": 15,
+        "targets": 122
+      },
+      {
+        "clip": "MAIN | em001_02 | 0027",
+        "active": 6,
+        "targets": 122
+      },
+      {
+        "clip": "MAIN | em001_05 | 0139",
+        "active": 7,
+        "targets": 13
+      },
+      {
+        "clip": "MAIN | em001_05 | 0213",
+        "active": 1,
+        "targets": 102
+      },
+      {
+        "clip": "MAIN | em001_06 | 0030",
+        "active": 4,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em001_06 | 0031",
+        "active": 0,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em001_06 | 0032",
+        "active": 4,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em001_06 | 0050",
+        "active": 6,
+        "targets": 7
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em001_02",
+    "name": "金火龙",
+    "file": "GoldRathian_All_Actions.glb",
+    "sha": "b3dfc0f10829f7a307321580bd0443630b18898655cbf3272fe39848cfa10936",
+    "size": 115203320,
+    "clipCount": 616,
+    "joints": 140,
+    "channelsRead": 81186,
+    "rootNames": [
+      "em001_02 Armature",
+      "MhBone_000"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "122": 40,
+      "121": 1,
+      "120": 184,
+      "126": 275,
+      "119": 2,
+      "140": 11,
+      "102": 86,
+      "13": 1,
+      "104": 11,
+      "4": 3,
+      "7": 1,
+      "136": 1
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | em001_00 | 0001",
+        "active": 15,
+        "targets": 122
+      },
+      {
+        "clip": "MAIN | em001_02 | 0027",
+        "active": 6,
+        "targets": 122
+      },
+      {
+        "clip": "MAIN | em001_05 | 0139",
+        "active": 7,
+        "targets": 13
+      },
+      {
+        "clip": "MAIN | em001_05 | 0213",
+        "active": 1,
+        "targets": 102
+      },
+      {
+        "clip": "MAIN | em001_06 | 0030",
+        "active": 4,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em001_06 | 0031",
+        "active": 0,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em001_06 | 0032",
+        "active": 4,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em001_06 | 0050",
+        "active": 6,
+        "targets": 7
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em002_00",
+    "name": "火龙",
+    "file": "Rathalos_All_Actions.glb",
+    "sha": "867f8bc08ef573408895075a1f4f52a03d56de359b8700fc00d4abb354898512",
+    "size": 86607012,
+    "clipCount": 526,
+    "joints": 140,
+    "channelsRead": 70748,
+    "rootNames": [
+      "em002_00 Armature",
+      "MhBone_000"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "122": 43,
+      "121": 1,
+      "120": 186,
+      "126": 196,
+      "119": 2,
+      "140": 20,
+      "102": 58,
+      "13": 1,
+      "104": 15,
+      "4": 3,
+      "7": 1
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | em002_00 | 0001",
+        "active": 15,
+        "targets": 122
+      },
+      {
+        "clip": "MAIN | em002_02 | 0027",
+        "active": 6,
+        "targets": 122
+      },
+      {
+        "clip": "MAIN | em002_05 | 0139",
+        "active": 7,
+        "targets": 13
+      },
+      {
+        "clip": "MAIN | em002_05 | 0213",
+        "active": 1,
+        "targets": 102
+      },
+      {
+        "clip": "MAIN | em002_06 | 0030",
+        "active": 4,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em002_06 | 0031",
+        "active": 0,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em002_06 | 0032",
+        "active": 4,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em002_06 | 0050",
+        "active": 6,
+        "targets": 7
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em002_01",
+    "name": "苍火龙",
+    "file": "AzureRathalos_All_Actions.glb",
+    "sha": "7641a09992bb0f2ac106edbdd6441d79d67963d0c5f36f76f6d556ca12cccdb9",
+    "size": 87507568,
+    "clipCount": 480,
+    "joints": 140,
+    "channelsRead": 63884,
+    "rootNames": [
+      "em002_01 Armature",
+      "MhBone_000"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "122": 41,
+      "121": 1,
+      "120": 192,
+      "126": 187,
+      "119": 2,
+      "140": 11,
+      "102": 40,
+      "13": 1,
+      "104": 1,
+      "4": 3,
+      "7": 1
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | em002_00 | 0001",
+        "active": 15,
+        "targets": 122
+      },
+      {
+        "clip": "MAIN | em002_02 | 0027",
+        "active": 6,
+        "targets": 122
+      },
+      {
+        "clip": "MAIN | em002_05 | 0139",
+        "active": 7,
+        "targets": 13
+      },
+      {
+        "clip": "MAIN | em002_05 | 0213",
+        "active": 1,
+        "targets": 102
+      },
+      {
+        "clip": "MAIN | em002_06 | 0030",
+        "active": 4,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em002_06 | 0031",
+        "active": 0,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em002_06 | 0032",
+        "active": 4,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em002_06 | 0050",
+        "active": 6,
+        "targets": 7
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em002_02",
+    "name": "银火龙",
+    "file": "SilverRathalos_All_Actions.glb",
+    "sha": "f21ee7ed449e73800dd9f747afbb791e9183bae1bd517f79a8865e67eaf6591c",
+    "size": 107858220,
+    "clipCount": 591,
+    "joints": 140,
+    "channelsRead": 76418,
+    "rootNames": [
+      "em002_02 Armature",
+      "MhBone_000"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "122": 41,
+      "121": 1,
+      "120": 195,
+      "126": 188,
+      "119": 2,
+      "140": 11,
+      "102": 136,
+      "13": 1,
+      "104": 11,
+      "4": 3,
+      "7": 1,
+      "136": 1
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | em002_00 | 0001",
+        "active": 15,
+        "targets": 122
+      },
+      {
+        "clip": "MAIN | em002_02 | 0027",
+        "active": 6,
+        "targets": 122
+      },
+      {
+        "clip": "MAIN | em002_05 | 0139",
+        "active": 7,
+        "targets": 13
+      },
+      {
+        "clip": "MAIN | em002_05 | 0213",
+        "active": 1,
+        "targets": 102
+      },
+      {
+        "clip": "MAIN | em002_06 | 0030",
+        "active": 4,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em002_06 | 0031",
+        "active": 0,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em002_06 | 0032",
+        "active": 4,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em002_06 | 0050",
+        "active": 6,
+        "targets": 7
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em013_00",
+    "name": "黑龙",
+    "file": "Fatalis_Iceborne_All_Actions.glb",
+    "sha": "b194ac8d6d2b4572dd7ef3508211549a925594d6884e0e0b8348b84c300a2989",
+    "size": 243755644,
+    "clipCount": 604,
+    "joints": 246,
+    "channelsRead": 445752,
+    "rootNames": [
+      "MhBone_000",
+      "em013_00 Armature",
+      "MHW_RootMotion"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "246": 604
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | em013_08 | 0219",
+        "active": 0,
+        "targets": 246
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em037_00",
+    "name": "迅龙",
+    "file": "Nargacuga_All_Actions.glb",
+    "sha": "f54fe747deb4d25cccf3e233f93ce5d55af723cbdc4f341e87d72ca60f8e34f3",
+    "size": 85716884,
+    "clipCount": 517,
+    "joints": 142,
+    "channelsRead": 65314,
+    "rootNames": [
+      "em037_00 Armature",
+      "MhBone_000"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "105": 141,
+      "104": 141,
+      "103": 36,
+      "10": 1,
+      "112": 125,
+      "106": 27,
+      "141": 11,
+      "111": 19,
+      "114": 2,
+      "2": 4,
+      "4": 10
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | em037_01 | 0082",
+        "active": 14,
+        "targets": 104
+      },
+      {
+        "clip": "MAIN | em037_05 | 0160",
+        "active": 6,
+        "targets": 10
+      },
+      {
+        "clip": "MAIN | em037_09 | 0200",
+        "active": 2,
+        "targets": 2
+      },
+      {
+        "clip": "MAIN | em037_09 | 0201",
+        "active": 2,
+        "targets": 2
+      },
+      {
+        "clip": "MAIN | em037_09 | 0202",
+        "active": 0,
+        "targets": 2
+      },
+      {
+        "clip": "MAIN | em037_09 | 0203",
+        "active": 0,
+        "targets": 2
+      },
+      {
+        "clip": "MAIN | em037_09 | 0208",
+        "active": 4,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em037_09 | 0209",
+        "active": 4,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em037_09 | 0210",
+        "active": 0,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em037_09 | 0211",
+        "active": 0,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em037_09 | 0213",
+        "active": 4,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em037_09 | 0214",
+        "active": 4,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em037_09 | 0215",
+        "active": 4,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em037_09 | 0216",
+        "active": 0,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em037_09 | 0218",
+        "active": 4,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em037_09 | 0220",
+        "active": 4,
+        "targets": 4
+      },
+      {
+        "clip": "MAIN | em037_10 | 0396",
+        "active": 2,
+        "targets": 111
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em046_00",
+    "name": "海龙",
+    "file": "Lagiacrus_All_Actions_EyeClose.glb",
+    "sha": "91ec88aa07ab07f85ecb93be06b3455a603d64d3bd36f3425b015effe3339253",
+    "size": 129596644,
+    "clipCount": 452,
+    "joints": 213,
+    "channelsRead": 68764,
+    "rootNames": [
+      "root",
+      "ch90_046_0000 Armature"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "101": 1,
+      "127": 20,
+      "128": 26,
+      "133": 19,
+      "129": 39,
+      "125": 6,
+      "131": 51,
+      "132": 119,
+      "130": 47,
+      "124": 4,
+      "112": 3,
+      "111": 3,
+      "126": 12,
+      "108": 9,
+      "109": 3,
+      "90": 1,
+      "89": 1,
+      "117": 8,
+      "107": 2,
+      "119": 5,
+      "105": 4,
+      "104": 2,
+      "123": 10,
+      "121": 5,
+      "120": 6,
+      "134": 4,
+      "122": 2,
+      "115": 3,
+      "114": 6,
+      "116": 4,
+      "110": 6,
+      "138": 2,
+      "97": 1,
+      "118": 5,
+      "103": 1,
+      "113": 2,
+      "72": 7,
+      "68": 1,
+      "91": 1,
+      "106": 1
+    },
+    "lowMotion": [
+      {
+        "clip": "em0046_06_001",
+        "active": 6,
+        "targets": 72
+      },
+      {
+        "clip": "em0046_06_002",
+        "active": 6,
+        "targets": 72
+      },
+      {
+        "clip": "em0046_06_003_Loop",
+        "active": 0,
+        "targets": 72
+      },
+      {
+        "clip": "em0046_06_004",
+        "active": 6,
+        "targets": 72
+      },
+      {
+        "clip": "em0046_06_005_Loop",
+        "active": 0,
+        "targets": 68
+      },
+      {
+        "clip": "em0046_06_006",
+        "active": 4,
+        "targets": 72
+      },
+      {
+        "clip": "em0046_06_007_Loop",
+        "active": 0,
+        "targets": 72
+      },
+      {
+        "clip": "em0046_06_008",
+        "active": 4,
+        "targets": 72
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em050_00",
+    "name": "煌黑龙",
+    "file": "Alatreon_All_Actions_Intact.glb",
+    "sha": "b31f46aad5e1ee9b39df66ce44fcd9a5646a8d27c0c3aa456e9d31372a658305",
+    "size": 156564680,
+    "clipCount": 613,
+    "joints": 185,
+    "channelsRead": 342054,
+    "rootNames": [
+      "MhBone_000",
+      "em050_00 Armature"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "185": 613
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | em050_05 | 0126",
+        "active": 7,
+        "targets": 185
+      },
+      {
+        "clip": "MAIN | em050_05 | 0127",
+        "active": 7,
+        "targets": 185
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em057_00",
+    "name": "雷狼龙",
+    "file": "Zinogre_All_Actions.glb",
+    "sha": "b9f8b3191f882f7681e74fec5e27754b64381f9162cb0386c78694c49371986d",
+    "size": 84231160,
+    "clipCount": 331,
+    "joints": 228,
+    "channelsRead": 31219,
+    "rootNames": [
+      "em057_00 Armature",
+      "MhBone_000"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "84": 311,
+      "9": 1,
+      "82": 5,
+      "80": 6,
+      "12": 4,
+      "24": 4
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | em057_02 | 0089",
+        "active": 25,
+        "targets": 84
+      },
+      {
+        "clip": "MAIN | em057_02 | 0391",
+        "active": 2,
+        "targets": 84
+      },
+      {
+        "clip": "MAIN | em057_03 | 0076",
+        "active": 1,
+        "targets": 84
+      },
+      {
+        "clip": "MAIN | em057_04 | 0103",
+        "active": 17,
+        "targets": 84
+      },
+      {
+        "clip": "MAIN | em057_05 | 0160",
+        "active": 5,
+        "targets": 9
+      },
+      {
+        "clip": "MAIN | em057_06 | 0001",
+        "active": 12,
+        "targets": 12
+      },
+      {
+        "clip": "MAIN | em057_06 | 0002",
+        "active": 0,
+        "targets": 12
+      },
+      {
+        "clip": "MAIN | em057_06 | 0003",
+        "active": 12,
+        "targets": 12
+      },
+      {
+        "clip": "MAIN | em057_06 | 0004",
+        "active": 0,
+        "targets": 12
+      },
+      {
+        "clip": "MAIN | em057_06 | 0011",
+        "active": 24,
+        "targets": 24
+      },
+      {
+        "clip": "MAIN | em057_06 | 0012",
+        "active": 0,
+        "targets": 24
+      },
+      {
+        "clip": "MAIN | em057_06 | 0013",
+        "active": 24,
+        "targets": 24
+      },
+      {
+        "clip": "MAIN | em057_06 | 0014",
+        "active": 0,
+        "targets": 24
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em057_01",
+    "name": "狱狼龙",
+    "file": "StygianZinogre_All_Actions.glb",
+    "sha": "ad6c8e177534a1c0dc867bbdd94116496821a92f882beb2b04f6fd27c844917a",
+    "size": 97143840,
+    "clipCount": 423,
+    "joints": 228,
+    "channelsRead": 40051,
+    "rootNames": [
+      "em057_01 Armature",
+      "MhBone_000"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "84": 403,
+      "9": 1,
+      "82": 5,
+      "80": 6,
+      "12": 4,
+      "24": 4
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | em057_02 | 0089",
+        "active": 25,
+        "targets": 84
+      },
+      {
+        "clip": "MAIN | em057_02 | 0391",
+        "active": 2,
+        "targets": 84
+      },
+      {
+        "clip": "MAIN | em057_03 | 0076",
+        "active": 1,
+        "targets": 84
+      },
+      {
+        "clip": "MAIN | em057_04 | 0103",
+        "active": 17,
+        "targets": 84
+      },
+      {
+        "clip": "MAIN | em057_05 | 0160",
+        "active": 5,
+        "targets": 9
+      },
+      {
+        "clip": "MAIN | em057_06 | 0001",
+        "active": 12,
+        "targets": 12
+      },
+      {
+        "clip": "MAIN | em057_06 | 0002",
+        "active": 0,
+        "targets": 12
+      },
+      {
+        "clip": "MAIN | em057_06 | 0003",
+        "active": 12,
+        "targets": 12
+      },
+      {
+        "clip": "MAIN | em057_06 | 0004",
+        "active": 0,
+        "targets": 12
+      },
+      {
+        "clip": "MAIN | em057_06 | 0011",
+        "active": 24,
+        "targets": 24
+      },
+      {
+        "clip": "MAIN | em057_06 | 0012",
+        "active": 0,
+        "targets": 24
+      },
+      {
+        "clip": "MAIN | em057_06 | 0013",
+        "active": 24,
+        "targets": 24
+      },
+      {
+        "clip": "MAIN | em057_06 | 0014",
+        "active": 0,
+        "targets": 24
+      },
+      {
+        "clip": "MAIN | em057_07 | 0162",
+        "active": 2,
+        "targets": 84
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em058_00",
+    "name": "岚龙",
+    "file": "Amatsu_All_Actions_GravityBeard_EyeClose.glb",
+    "sha": "4e61fa9951544572dc30eb66104a8df122786c9b78218e86f8b339fc04d56f4d",
+    "size": 36386164,
+    "clipCount": 185,
+    "joints": 204,
+    "channelsRead": 17958,
+    "rootNames": [
+      "Root",
+      "Cog"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "94": 182,
+      "95": 2,
+      "103": 1
+    },
+    "lowMotion": [],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em082_00",
+    "name": "泡狐龙",
+    "file": "Mizutsune_All_Actions_FurRootV2_EyeClose.glb",
+    "sha": "6a85292c83a293ce5e935451e4c1cfdfc8d52cdbc740275f0a1a9ba4d7c7223e",
+    "size": 174131052,
+    "clipCount": 554,
+    "joints": 281,
+    "channelsRead": 109692,
+    "rootNames": [
+      "root",
+      "Hip"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "189": 554
+    },
+    "lowMotion": [
+      {
+        "clip": "em0082_02_358_Loop",
+        "active": 34,
+        "targets": 189
+      },
+      {
+        "clip": "em0082_03_026_Loop",
+        "active": 24,
+        "targets": 189
+      },
+      {
+        "clip": "em0082_03_045_Loop",
+        "active": 30,
+        "targets": 189
+      },
+      {
+        "clip": "em0082_04_008_Loop",
+        "active": 26,
+        "targets": 189
+      },
+      {
+        "clip": "em0082_04_121_Loop",
+        "active": 29,
+        "targets": 189
+      },
+      {
+        "clip": "em0082_06_001_Loop",
+        "active": 0,
+        "targets": 189
+      },
+      {
+        "clip": "em0082_06_002_Loop",
+        "active": 0,
+        "targets": 189
+      },
+      {
+        "clip": "em0082_06_003_Loop",
+        "active": 2,
+        "targets": 189
+      },
+      {
+        "clip": "em0082_06_030",
+        "active": 6,
+        "targets": 189
+      },
+      {
+        "clip": "em0082_06_031",
+        "active": 6,
+        "targets": 189
+      },
+      {
+        "clip": "em0082_06_032_Loop",
+        "active": 0,
+        "targets": 189
+      },
+      {
+        "clip": "em0082_06_033",
+        "active": 6,
+        "targets": 189
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em086_05",
+    "name": "神秘红光天彗龙",
+    "file": "Crimson_Glow_Valstrax_SoftReflection_EyeClose.glb",
+    "sha": "6e1a74622f3493d3ebbeb6f99452205ed9f2434637e621c3d30ca9e742485063",
+    "size": 46471568,
+    "clipCount": 353,
+    "joints": 111,
+    "channelsRead": 117549,
+    "rootNames": [
+      "Cog",
+      "em086_05 Armature",
+      "Root"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "111": 353
+    },
+    "lowMotion": [
+      {
+        "clip": "动作 02 · 02345（循环）",
+        "active": 0,
+        "targets": 111
+      },
+      {
+        "clip": "动作 03 · 03133",
+        "active": 10,
+        "targets": 111
+      },
+      {
+        "clip": "动作 03 · 03134",
+        "active": 10,
+        "targets": 111
+      },
+      {
+        "clip": "动作 03 · 03135",
+        "active": 11,
+        "targets": 111
+      },
+      {
+        "clip": "动作 03 · 03136",
+        "active": 11,
+        "targets": 111
+      },
+      {
+        "clip": "动作 03 · 03137",
+        "active": 11,
+        "targets": 111
+      },
+      {
+        "clip": "动作 03 · 03138",
+        "active": 10,
+        "targets": 111
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em086_08",
+    "name": "怪异克服天彗龙",
+    "file": "Risen_Crimson_Glow_Valstrax_All_Actions_EyeClose.glb",
+    "sha": "bd23bc9ac514b27f699e04e6500c1d1d9e44676d79971163818769ea861e1879",
+    "size": 51865960,
+    "clipCount": 398,
+    "joints": 111,
+    "channelsRead": 41884,
+    "rootNames": [
+      "Root",
+      "Cog"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "94": 354,
+      "92": 4,
+      "91": 34,
+      "11": 6
+    },
+    "lowMotion": [
+      {
+        "clip": "em086_05_02345_Loop",
+        "active": 0,
+        "targets": 91
+      },
+      {
+        "clip": "em086_05_03133",
+        "active": 10,
+        "targets": 11
+      },
+      {
+        "clip": "em086_05_03134",
+        "active": 10,
+        "targets": 11
+      },
+      {
+        "clip": "em086_05_03135",
+        "active": 11,
+        "targets": 11
+      },
+      {
+        "clip": "em086_05_03136",
+        "active": 11,
+        "targets": 11
+      },
+      {
+        "clip": "em086_05_03137",
+        "active": 11,
+        "targets": 11
+      },
+      {
+        "clip": "em086_05_03138",
+        "active": 10,
+        "targets": 11
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em103_00",
+    "name": "灭尽龙",
+    "file": "Nergigante_All_Actions_FilamentFix.glb",
+    "sha": "f43ec6e4fa5dcad2e09b6d428f637a7214de59b9355c7562fc8078c135d34162",
+    "size": 107152844,
+    "clipCount": 492,
+    "joints": 183,
+    "channelsRead": 62906,
+    "rootNames": [
+      "MhBone_000",
+      "em103_00 Armature"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "143": 9,
+      "142": 342,
+      "7": 1,
+      "1": 4,
+      "68": 136
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | em103_01 | 0045",
+        "active": 11,
+        "targets": 142
+      },
+      {
+        "clip": "MAIN | em103_01 | 0055",
+        "active": 17,
+        "targets": 142
+      },
+      {
+        "clip": "MAIN | em103_05 | 0200",
+        "active": 6,
+        "targets": 7
+      },
+      {
+        "clip": "MAIN | em103_05 | 0239",
+        "active": 0,
+        "targets": 1
+      },
+      {
+        "clip": "MAIN | em103_05 | 0240",
+        "active": 0,
+        "targets": 1
+      },
+      {
+        "clip": "MAIN | em103_05 | 0241",
+        "active": 0,
+        "targets": 1
+      },
+      {
+        "clip": "MAIN | em103_05 | 0242",
+        "active": 0,
+        "targets": 1
+      },
+      {
+        "clip": "MAIN | em103_06 | 0047",
+        "active": 14,
+        "targets": 68
+      },
+      {
+        "clip": "MAIN | em103_15 | 0006",
+        "active": 11,
+        "targets": 142
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em103_05",
+    "name": "歼世灭尽龙",
+    "file": "RuinerNergigante_All_Actions_SteelSpikes.glb",
+    "sha": "2d4393eb68d6adaff69f7ed1d1f37c6cf1a961e7ab1880a8d98ea48ccd7d9007",
+    "size": 144095512,
+    "clipCount": 580,
+    "joints": 187,
+    "channelsRead": 76282,
+    "rootNames": [
+      "MhBone_000",
+      "em103_05 Armature"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "143": 9,
+      "142": 430,
+      "7": 1,
+      "1": 4,
+      "68": 136
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | em103_01 | 0045",
+        "active": 11,
+        "targets": 142
+      },
+      {
+        "clip": "MAIN | em103_01 | 0055",
+        "active": 17,
+        "targets": 142
+      },
+      {
+        "clip": "MAIN | em103_05 | 0200",
+        "active": 6,
+        "targets": 7
+      },
+      {
+        "clip": "MAIN | em103_05 | 0239",
+        "active": 0,
+        "targets": 1
+      },
+      {
+        "clip": "MAIN | em103_05 | 0240",
+        "active": 0,
+        "targets": 1
+      },
+      {
+        "clip": "MAIN | em103_05 | 0241",
+        "active": 0,
+        "targets": 1
+      },
+      {
+        "clip": "MAIN | em103_05 | 0242",
+        "active": 0,
+        "targets": 1
+      },
+      {
+        "clip": "MAIN | em103_06 | 0047",
+        "active": 14,
+        "targets": 68
+      },
+      {
+        "clip": "MAIN | em103_06 | 0218",
+        "active": 23,
+        "targets": 68
+      },
+      {
+        "clip": "MAIN | em103_15 | 0006",
+        "active": 11,
+        "targets": 142
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em104_00",
+    "name": "冥赤龙",
+    "file": "SafiJiiva_All_Actions_ModRig.glb",
+    "sha": "cc684af76a257dfed8ba21e7e180d0360a1aa22b77e53e4796a336228b62f73e",
+    "size": 162508836,
+    "clipCount": 412,
+    "joints": 252,
+    "channelsRead": 116327,
+    "rootNames": [
+      "em104_00 Armature",
+      "MhBone_000"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "181": 78,
+      "200": 29,
+      "180": 44,
+      "201": 150,
+      "203": 98,
+      "220": 4,
+      "6": 3,
+      "5": 6
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | em104_01 | 0045",
+        "active": 11,
+        "targets": 181
+      },
+      {
+        "clip": "MAIN | em104_06 | 0001",
+        "active": 6,
+        "targets": 6
+      },
+      {
+        "clip": "MAIN | em104_06 | 0011",
+        "active": 5,
+        "targets": 5
+      },
+      {
+        "clip": "MAIN | em104_06 | 0012",
+        "active": 0,
+        "targets": 5
+      },
+      {
+        "clip": "MAIN | em104_06 | 0013",
+        "active": 5,
+        "targets": 5
+      },
+      {
+        "clip": "MAIN | em104_06 | 0014",
+        "active": 5,
+        "targets": 5
+      },
+      {
+        "clip": "MAIN | em104_06 | 0015",
+        "active": 0,
+        "targets": 5
+      },
+      {
+        "clip": "MAIN | em104_06 | 0016",
+        "active": 5,
+        "targets": 5
+      },
+      {
+        "clip": "MAIN | em104_07 | 0189",
+        "active": 6,
+        "targets": 6
+      },
+      {
+        "clip": "MAIN | em104_07 | 0192",
+        "active": 6,
+        "targets": 6
+      },
+      {
+        "clip": "MAIN | em104_08 | 0166",
+        "active": 8,
+        "targets": 181
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em105_00",
+    "name": "冥灯龙",
+    "file": "Xenojiiva_Ordinary_BalancedGlow.glb",
+    "sha": "12a0fdae414331c4e4ea6d43deb068c3122959bbbc93e55b5a46d82347e279b4",
+    "size": 97665080,
+    "clipCount": 226,
+    "joints": 226,
+    "channelsRead": 59167,
+    "rootNames": [
+      "em105_00 Armature",
+      "MhBone_000"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "185": 221,
+      "58": 4,
+      "10": 1
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | em105_01 | 0045",
+        "active": 11,
+        "targets": 185
+      },
+      {
+        "clip": "MAIN | em105_08 | 0081",
+        "active": 27,
+        "targets": 58
+      },
+      {
+        "clip": "MAIN | em105_08 | 0082",
+        "active": 27,
+        "targets": 58
+      },
+      {
+        "clip": "MAIN | em105_08 | 0084",
+        "active": 26,
+        "targets": 58
+      },
+      {
+        "clip": "MAIN | em105_08 | 0085",
+        "active": 26,
+        "targets": 58
+      },
+      {
+        "clip": "MAIN | em105_08 | 0166",
+        "active": 7,
+        "targets": 10
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em111_00",
+    "name": "风漂龙",
+    "file": "Legiana_All_Actions.glb",
+    "sha": "1e53c3147f886eb6d2229dfc4963e153d9d7819251d545bbc0789cb6c8dbfc87",
+    "size": 98181300,
+    "clipCount": 385,
+    "joints": 201,
+    "channelsRead": 110837,
+    "rootNames": [
+      "MhBone_000",
+      "em111_00 Armature"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "201": 298,
+      "167": 8,
+      "177": 35,
+      "169": 41,
+      "200": 1,
+      "121": 1,
+      "7": 1
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | em111_08 | 0162",
+        "active": 6,
+        "targets": 201
+      },
+      {
+        "clip": "MAIN | em111_08 | 0300",
+        "active": 24,
+        "targets": 169
+      },
+      {
+        "clip": "MAIN | em111_08 | 0330",
+        "active": 6,
+        "targets": 7
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em111_05",
+    "name": "霜翼风漂龙",
+    "file": "ShriekingLegiana_All_Actions.glb",
+    "sha": "d624aa8a0a7645299d896c1d8903b91b7eb2136459882c8a4ff1d04862eea216",
+    "size": 130684112,
+    "clipCount": 430,
+    "joints": 201,
+    "channelsRead": 118810,
+    "rootNames": [
+      "em111_05 Armature",
+      "MhBone_000"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "201": 298,
+      "167": 8,
+      "177": 36,
+      "169": 85,
+      "200": 1,
+      "121": 1,
+      "7": 1
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | em111_08 | 0162",
+        "active": 6,
+        "targets": 201
+      },
+      {
+        "clip": "MAIN | em111_08 | 0300",
+        "active": 24,
+        "targets": 169
+      },
+      {
+        "clip": "MAIN | em111_08 | 0330",
+        "active": 6,
+        "targets": 7
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em124_00",
+    "name": "冰呪龙",
+    "file": "Velkhana_All_Actions_Intact.glb",
+    "sha": "285529f1fb0c86bd6fb4889254d3a8b29e78db5b2808e8243f5762b4964434d4",
+    "size": 148366420,
+    "clipCount": 705,
+    "joints": 157,
+    "channelsRead": 334170,
+    "rootNames": [
+      "MhBone_000",
+      "em124_00 Armature"
+    ],
+    "rootFindings": [
+      {
+        "clip": "MAIN | em124_05 | 0020",
+        "roots": [
+          {
+            "root": "MhBone_000",
+            "node": 150,
+            "keys": 2,
+            "min": [
+              0.009999999776482582,
+              0.009999999776482582,
+              0.009999999776482582
+            ],
+            "max": [
+              0.009999999776482582,
+              0.009999999776482582,
+              0.009999999776482582
+            ],
+            "constantTiny": true,
+            "covers": 151,
+            "totalJoints": 157
+          }
+        ]
+      },
+      {
+        "clip": "MAIN | em124_05 | 0022",
+        "roots": [
+          {
+            "root": "MhBone_000",
+            "node": 150,
+            "keys": 2,
+            "min": [
+              0.009999999776482582,
+              0.009999999776482582,
+              0.009999999776482582
+            ],
+            "max": [
+              0.009999999776482582,
+              0.009999999776482582,
+              0.009999999776482582
+            ],
+            "constantTiny": true,
+            "covers": 151,
+            "totalJoints": 157
+          }
+        ]
+      },
+      {
+        "clip": "MAIN | em124_05 | 0023",
+        "roots": [
+          {
+            "root": "MhBone_000",
+            "node": 150,
+            "keys": 2,
+            "min": [
+              0.009999999776482582,
+              0.009999999776482582,
+              0.009999999776482582
+            ],
+            "max": [
+              0.009999999776482582,
+              0.009999999776482582,
+              0.009999999776482582
+            ],
+            "constantTiny": true,
+            "covers": 151,
+            "totalJoints": 157
+          }
+        ]
+      },
+      {
+        "clip": "MAIN | em124_05 | 0025",
+        "roots": [
+          {
+            "root": "MhBone_000",
+            "node": 150,
+            "keys": 2,
+            "min": [
+              0.009999999776482582,
+              0.009999999776482582,
+              0.009999999776482582
+            ],
+            "max": [
+              0.009999999776482582,
+              0.009999999776482582,
+              0.009999999776482582
+            ],
+            "constantTiny": true,
+            "covers": 151,
+            "totalJoints": 157
+          }
+        ]
+      },
+      {
+        "clip": "MAIN | em124_05 | 0027",
+        "roots": [
+          {
+            "root": "MhBone_000",
+            "node": 150,
+            "keys": 2,
+            "min": [
+              0.009999999776482582,
+              0.009999999776482582,
+              0.009999999776482582
+            ],
+            "max": [
+              0.009999999776482582,
+              0.009999999776482582,
+              0.009999999776482582
+            ],
+            "constantTiny": true,
+            "covers": 151,
+            "totalJoints": 157
+          }
+        ]
+      },
+      {
+        "clip": "MAIN | em124_05 | 0028",
+        "roots": [
+          {
+            "root": "MhBone_000",
+            "node": 150,
+            "keys": 2,
+            "min": [
+              0.009999999776482582,
+              0.009999999776482582,
+              0.009999999776482582
+            ],
+            "max": [
+              0.009999999776482582,
+              0.009999999776482582,
+              0.009999999776482582
+            ],
+            "constantTiny": true,
+            "covers": 151,
+            "totalJoints": 157
+          }
+        ]
+      }
+    ],
+    "coverage": {
+      "157": 705
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | em124_04 | 0039",
+        "active": 7,
+        "targets": 157
+      },
+      {
+        "clip": "MAIN | em124_05 | 0126",
+        "active": 7,
+        "targets": 157
+      },
+      {
+        "clip": "MAIN | em124_05 | 0127",
+        "active": 7,
+        "targets": 157
+      },
+      {
+        "clip": "MAIN | em124_08 | 0059",
+        "active": 17,
+        "targets": 157
+      },
+      {
+        "clip": "MAIN | em124_08 | 0060",
+        "active": 17,
+        "targets": 157
+      },
+      {
+        "clip": "MAIN | em124_08 | 0077",
+        "active": 17,
+        "targets": 157
+      },
+      {
+        "clip": "MAIN | em124_08 | 0078",
+        "active": 17,
+        "targets": 157
+      },
+      {
+        "clip": "MAIN | em124_08 | 0083",
+        "active": 17,
+        "targets": 157
+      },
+      {
+        "clip": "MAIN | em124_08 | 0084",
+        "active": 17,
+        "targets": 157
+      },
+      {
+        "clip": "MAIN | em124_08 | 0085",
+        "active": 17,
+        "targets": 157
+      },
+      {
+        "clip": "MAIN | em124_08 | 0086",
+        "active": 17,
+        "targets": 157
+      },
+      {
+        "clip": "MAIN | em124_08 | 0087",
+        "active": 17,
+        "targets": 157
+      },
+      {
+        "clip": "MAIN | em124_08 | 0088",
+        "active": 17,
+        "targets": 157
+      },
+      {
+        "clip": "MAIN | em124_08 | 0283",
+        "active": 17,
+        "targets": 157
+      },
+      {
+        "clip": "MAIN | em124_08 | 0284",
+        "active": 17,
+        "targets": 157
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em125_00",
+    "name": "溟波龙",
+    "file": "Namielle_All_Actions_ModRig.glb",
+    "sha": "192741d864ee2ec822889849c1c20fdb293f0bc8d1eaad5a260132d0e8dae1cf",
+    "size": 121994680,
+    "clipCount": 367,
+    "joints": 219,
+    "channelsRead": 72830,
+    "rootNames": [
+      "em125_00 Armature",
+      "MhBone_000"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "164": 197,
+      "156": 108,
+      "160": 32,
+      "215": 3,
+      "126": 14,
+      "208": 3,
+      "140": 7,
+      "51": 1,
+      "40": 1,
+      "74": 1
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | em125_03 | 0029",
+        "active": 24,
+        "targets": 156
+      },
+      {
+        "clip": "MAIN | em125_04 | 0039",
+        "active": 11,
+        "targets": 164
+      },
+      {
+        "clip": "MAIN | em125_06 | 0005",
+        "active": 0,
+        "targets": 40
+      },
+      {
+        "clip": "MAIN | em125_06 | 0006",
+        "active": 0,
+        "targets": 74
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em132_05",
+    "name": "原初爵银龙",
+    "file": "Primordial_Malzeno_All_Actions_OriginalIntact.glb",
+    "sha": "4d986222c4f38db4e020fed110fbcbce5f7a35931d9d55241891f814f7eb22e2",
+    "size": 222162056,
+    "clipCount": 1435,
+    "joints": 179,
+    "channelsRead": 243739,
+    "rootNames": [
+      "Cog",
+      "em132_05 Armature",
+      "Root"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "138": 762,
+      "137": 626,
+      "141": 42,
+      "23": 1,
+      "49": 4
+    },
+    "lowMotion": [
+      {
+        "clip": "em132_05_02 | em132_00_02212_Loop",
+        "active": 1,
+        "targets": 138
+      },
+      {
+        "clip": "em132_05_02 | em132_00_02614_Loop",
+        "active": 1,
+        "targets": 138
+      },
+      {
+        "clip": "em132_05_02 | em132_00_02661_Loop",
+        "active": 1,
+        "targets": 138
+      },
+      {
+        "clip": "em132_05_02 | em132_00_02661_Loop | 662",
+        "active": 1,
+        "targets": 138
+      },
+      {
+        "clip": "em132_05_02 | em132_00_02614_Loop | 694",
+        "active": 1,
+        "targets": 138
+      },
+      {
+        "clip": "em132_05_02 | em132_00_02724_Loop",
+        "active": 0,
+        "targets": 138
+      },
+      {
+        "clip": "em132_05_02 | em132_00_02724_Loop | 725",
+        "active": 0,
+        "targets": 138
+      },
+      {
+        "clip": "em132_05_02 | em132_00_02866_Loop",
+        "active": 0,
+        "targets": 138
+      },
+      {
+        "clip": "em132_05_02 | em132_00_02866_Loop | 875",
+        "active": 0,
+        "targets": 138
+      },
+      {
+        "clip": "em132_05_03 | em132_00_03051_Loop",
+        "active": 17,
+        "targets": 137
+      },
+      {
+        "clip": "em132_05_04 | em132_00_04039_Loop",
+        "active": 4,
+        "targets": 138
+      },
+      {
+        "clip": "em132_05_09 | em132_05_09155_Loop",
+        "active": 1,
+        "targets": 137
+      },
+      {
+        "clip": "em132_05_09 | em132_05_09155_Loop | 156",
+        "active": 1,
+        "targets": 137
+      },
+      {
+        "clip": "em132_05_09 | em132_05_09166_Loop",
+        "active": 0,
+        "targets": 137
+      },
+      {
+        "clip": "em132_05_09 | em132_05_09166_Loop | 166",
+        "active": 0,
+        "targets": 137
+      },
+      {
+        "clip": "em132_05_09 | em132_05_09210_Loop",
+        "active": 0,
+        "targets": 137
+      },
+      {
+        "clip": "em132_05_09 | em132_05_09213_Loop",
+        "active": 1,
+        "targets": 137
+      },
+      {
+        "clip": "em132_05_09 | em132_05_09244_Loop",
+        "active": 1,
+        "targets": 137
+      },
+      {
+        "clip": "em132_05_09 | em132_05_09244_Loop | 245",
+        "active": 1,
+        "targets": 137
+      },
+      {
+        "clip": "em132_05_09 | em132_05_09266_Loop",
+        "active": 0,
+        "targets": 137
+      },
+      {
+        "clip": "em132_05_09 | em132_05_09266_Loop | 267",
+        "active": 0,
+        "targets": 137
+      },
+      {
+        "clip": "em132_05_09 | em132_05_09280_Loop",
+        "active": 0,
+        "targets": 141
+      },
+      {
+        "clip": "em132_05_09 | em132_05_09393_Loop",
+        "active": 1,
+        "targets": 137
+      },
+      {
+        "clip": "em132_05_09 | em132_05_09393_Loop | 395",
+        "active": 1,
+        "targets": 137
+      },
+      {
+        "clip": "em132_05_09 | em132_05_09403_Loop",
+        "active": 6,
+        "targets": 23
+      },
+      {
+        "clip": "em132_05_29 | em132_05_09155_Loop_w",
+        "active": 1,
+        "targets": 137
+      },
+      {
+        "clip": "em132_05_29 | em132_05_09155_Loop_w | 156",
+        "active": 1,
+        "targets": 137
+      },
+      {
+        "clip": "em132_05_29 | em132_05_09166_Loop_w",
+        "active": 0,
+        "targets": 137
+      },
+      {
+        "clip": "em132_05_29 | em132_05_09166_Loop_w | 166",
+        "active": 0,
+        "targets": 137
+      },
+      {
+        "clip": "em132_05_29 | em132_05_09210_Loop_w",
+        "active": 0,
+        "targets": 137
+      },
+      {
+        "clip": "em132_05_29 | em132_05_09213_Loop_w",
+        "active": 1,
+        "targets": 137
+      },
+      {
+        "clip": "em132_05_29 | em132_05_09244_Loop_w",
+        "active": 1,
+        "targets": 137
+      },
+      {
+        "clip": "em132_05_29 | em132_05_09244_Loop_w | 245",
+        "active": 1,
+        "targets": 137
+      },
+      {
+        "clip": "em132_05_29 | em132_05_09266_Loop_w",
+        "active": 0,
+        "targets": 137
+      },
+      {
+        "clip": "em132_05_29 | em132_05_09266_Loop_w | 267",
+        "active": 0,
+        "targets": 137
+      },
+      {
+        "clip": "em132_05_29 | em132_05_09280_Loop_w",
+        "active": 0,
+        "targets": 141
+      },
+      {
+        "clip": "em132_05_29 | em132_05_09393_Loop_w",
+        "active": 1,
+        "targets": 137
+      },
+      {
+        "clip": "em132_05_29 | em132_05_09393_Loop_w | 395",
+        "active": 1,
+        "targets": 137
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em156_00",
+    "name": "煌雷龙",
+    "file": "ReyDau_All_Actions_Intact_EyeClose.glb",
+    "sha": "4ad6844dcab3f5ad92ba47f801b5d8733476cb44a659d3d993039c12e6da8980",
+    "size": 149869152,
+    "clipCount": 461,
+    "joints": 196,
+    "channelsRead": 44323,
+    "rootNames": [
+      "Hip",
+      "root",
+      "ch90_156_0000 Armature"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "94": 32,
+      "81": 24,
+      "86": 16,
+      "87": 66,
+      "89": 22,
+      "90": 20,
+      "83": 71,
+      "82": 23,
+      "92": 16,
+      "88": 14,
+      "91": 28,
+      "93": 8,
+      "79": 18,
+      "96": 11,
+      "84": 13,
+      "104": 4,
+      "101": 5,
+      "85": 15,
+      "116": 6,
+      "99": 2,
+      "98": 8,
+      "100": 7,
+      "95": 9,
+      "80": 4,
+      "102": 4,
+      "106": 1,
+      "105": 2,
+      "103": 3,
+      "78": 1,
+      "97": 2,
+      "8": 4,
+      "75": 2
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | em0156_00 | 0001 | em0156_00_001_Loop",
+        "active": 12,
+        "targets": 94
+      },
+      {
+        "clip": "MAIN | em0156_02 | 0062 | em0156_02_062_Loop",
+        "active": 22,
+        "targets": 87
+      },
+      {
+        "clip": "MAIN | em0156_02 | 0246 | em0156_02_246_Loop",
+        "active": 22,
+        "targets": 87
+      },
+      {
+        "clip": "MAIN | em0156_06 | 0001 | em0156_06_001",
+        "active": 6,
+        "targets": 8
+      },
+      {
+        "clip": "MAIN | em0156_06 | 0002 | em0156_06_002",
+        "active": 6,
+        "targets": 8
+      },
+      {
+        "clip": "MAIN | em0156_06 | 0003 | em0156_06_003_Loop",
+        "active": 0,
+        "targets": 8
+      },
+      {
+        "clip": "MAIN | em0156_06 | 0004 | em0156_06_004",
+        "active": 6,
+        "targets": 8
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em160_00",
+    "name": "锁刃龙",
+    "file": "Arkveld_All_Actions_HairMaterial_EyeClose.glb",
+    "sha": "64d2d51cc8a218c243c740b4e7f4635da85997ffcf53ff2110bebfdf3ac61807",
+    "size": 379088816,
+    "clipCount": 618,
+    "joints": 612,
+    "channelsRead": 210152,
+    "rootNames": [
+      "Hip",
+      "ch90_160_0000 Armature",
+      "root"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "208": 4,
+      "217": 6,
+      "220": 3,
+      "221": 12,
+      "240": 55,
+      "241": 53,
+      "238": 42,
+      "239": 47,
+      "244": 30,
+      "215": 3,
+      "216": 6,
+      "224": 17,
+      "242": 28,
+      "223": 18,
+      "233": 17,
+      "235": 31,
+      "218": 5,
+      "234": 23,
+      "222": 15,
+      "243": 46,
+      "236": 19,
+      "229": 5,
+      "204": 1,
+      "237": 23,
+      "228": 8,
+      "189": 1,
+      "230": 9,
+      "219": 7,
+      "231": 31,
+      "232": 18,
+      "209": 1,
+      "248": 1,
+      "214": 2,
+      "211": 1,
+      "213": 6,
+      "226": 8,
+      "227": 3,
+      "212": 1,
+      "225": 2,
+      "246": 1,
+      "112": 3,
+      "114": 1,
+      "247": 1,
+      "210": 3,
+      "245": 1
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | em0160_04 | 0034 | em0160_04_034_Loop",
+        "active": 53,
+        "targets": 236
+      },
+      {
+        "clip": "MAIN | em0160_06 | 0077 | em0160_06_077_Loop",
+        "active": 52,
+        "targets": 232
+      },
+      {
+        "clip": "MAIN | em0160_06 | 0200 | em0160_06_200",
+        "active": 4,
+        "targets": 112
+      },
+      {
+        "clip": "MAIN | em0160_06 | 0201 | em0160_06_201",
+        "active": 4,
+        "targets": 112
+      },
+      {
+        "clip": "MAIN | em0160_06 | 0202 | em0160_06_202_Loop",
+        "active": 0,
+        "targets": 112
+      },
+      {
+        "clip": "MAIN | em0160_06 | 0203 | em0160_06_203",
+        "active": 6,
+        "targets": 114
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em160_50",
+    "name": "护锁刃龙",
+    "file": "GuardianArkveld_All_Actions_HairMaterial_EyeClose.glb",
+    "sha": "8d2d1d39a79a6a4c45541b6e75fcdc80ecdb99a8628469b068523b4a030bbf27",
+    "size": 379351624,
+    "clipCount": 618,
+    "joints": 612,
+    "channelsRead": 210124,
+    "rootNames": [
+      "Hip",
+      "ch90_160_5000 Armature",
+      "root"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "208": 4,
+      "217": 6,
+      "220": 3,
+      "221": 12,
+      "240": 56,
+      "241": 53,
+      "238": 42,
+      "239": 47,
+      "244": 29,
+      "215": 3,
+      "216": 6,
+      "224": 18,
+      "242": 29,
+      "223": 18,
+      "233": 17,
+      "235": 31,
+      "218": 5,
+      "234": 23,
+      "222": 15,
+      "243": 46,
+      "236": 20,
+      "229": 5,
+      "204": 1,
+      "237": 23,
+      "228": 7,
+      "189": 1,
+      "230": 9,
+      "219": 7,
+      "231": 30,
+      "232": 18,
+      "209": 1,
+      "227": 4,
+      "214": 2,
+      "211": 1,
+      "213": 6,
+      "226": 8,
+      "212": 1,
+      "225": 2,
+      "112": 3,
+      "114": 1,
+      "247": 1,
+      "210": 3,
+      "245": 1
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | em0160_50_04 | 0034 | em0160_04_034_Loop",
+        "active": 53,
+        "targets": 236
+      },
+      {
+        "clip": "MAIN | em0160_50_06 | 0077 | em0160_06_077_Loop",
+        "active": 52,
+        "targets": 232
+      },
+      {
+        "clip": "MAIN | em0160_50_06 | 0200 | em0160_06_200",
+        "active": 4,
+        "targets": 112
+      },
+      {
+        "clip": "MAIN | em0160_50_06 | 0201 | em0160_06_201",
+        "active": 4,
+        "targets": 112
+      },
+      {
+        "clip": "MAIN | em0160_50_06 | 0202 | em0160_06_202_Loop",
+        "active": 0,
+        "targets": 112
+      },
+      {
+        "clip": "MAIN | em0160_50_06 | 0203 | em0160_06_203",
+        "active": 6,
+        "targets": 114
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em1164_50",
+    "name": "护鹭鹰龙",
+    "file": "GuardianSeikret_All_Actions.glb",
+    "sha": "98d5e7506d85dd0534ad00b40a908fc1a21c46cd1cf5747aa655390e0445a2ab",
+    "size": 106270388,
+    "clipCount": 524,
+    "joints": 187,
+    "channelsRead": 52178,
+    "rootNames": [
+      "ch91_164_5000 Armature",
+      "Hip",
+      "root"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "84": 7,
+      "96": 18,
+      "98": 42,
+      "99": 94,
+      "95": 12,
+      "97": 61,
+      "101": 36,
+      "100": 22,
+      "102": 13,
+      "86": 3,
+      "93": 4,
+      "69": 26,
+      "77": 1,
+      "136": 2,
+      "137": 4,
+      "135": 8,
+      "105": 11,
+      "75": 3,
+      "73": 5,
+      "63": 2,
+      "67": 2,
+      "78": 4,
+      "104": 21,
+      "90": 4,
+      "85": 3,
+      "72": 5,
+      "71": 8,
+      "66": 12,
+      "94": 5,
+      "81": 11,
+      "70": 1,
+      "80": 1,
+      "83": 6,
+      "74": 1,
+      "87": 4,
+      "92": 2,
+      "79": 2,
+      "82": 1,
+      "107": 8,
+      "106": 18,
+      "112": 4,
+      "113": 7,
+      "109": 3,
+      "108": 4,
+      "76": 1,
+      "103": 6,
+      "110": 3,
+      "91": 1,
+      "111": 2
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | pt00_Base | 0000 | pt00_Base_000_Loop",
+        "active": 17,
+        "targets": 84
+      },
+      {
+        "clip": "MAIN | pt00_Agility | 0058 | pt00_Agility_058",
+        "active": 17,
+        "targets": 69
+      },
+      {
+        "clip": "MAIN | pt00_Agility | 0068 | pt00_Agility_068",
+        "active": 23,
+        "targets": 69
+      },
+      {
+        "clip": "MAIN | pt00_Agility | 0138 | pt00_Agility_138",
+        "active": 23,
+        "targets": 69
+      },
+      {
+        "clip": "MAIN | pt00_Agility | 0148 | pt00_Agility_148",
+        "active": 20,
+        "targets": 69
+      },
+      {
+        "clip": "MAIN | pt00_Agility | 0198 | pt00_Agility_198",
+        "active": 23,
+        "targets": 69
+      },
+      {
+        "clip": "MAIN | pt00_Agility2 | 0006 | pt00_Agility2_006",
+        "active": 23,
+        "targets": 73
+      },
+      {
+        "clip": "MAIN | pt00_Agility2 | 0105 | pt00_Agility2_105_Loop",
+        "active": 2,
+        "targets": 63
+      },
+      {
+        "clip": "MAIN | pt00_Agility2 | 0106 | pt00_Agility2_106_Loop",
+        "active": 2,
+        "targets": 63
+      },
+      {
+        "clip": "MAIN | em1164_50_06 | 0000 | em1164_06_000",
+        "active": 4,
+        "targets": 78
+      },
+      {
+        "clip": "MAIN | em1164_50_06 | 0001 | em1164_06_001",
+        "active": 4,
+        "targets": 78
+      },
+      {
+        "clip": "MAIN | em1164_50_06 | 0002 | em1164_06_002_Loop",
+        "active": 0,
+        "targets": 78
+      },
+      {
+        "clip": "MAIN | em1164_50_06 | 0003 | em1164_06_003",
+        "active": 4,
+        "targets": 78
+      },
+      {
+        "clip": "MAIN | pt00_Damage | 0301 | pt00_Damage_301_Loop",
+        "active": 19,
+        "targets": 90
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0002 | pt00_Gesture_002",
+        "active": 7,
+        "targets": 84
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0003 | pt00_Gesture_003_Loop",
+        "active": 0,
+        "targets": 84
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0004 | pt00_Gesture_004",
+        "active": 10,
+        "targets": 84
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0005 | pt00_Gesture_005",
+        "active": 11,
+        "targets": 84
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0030 | pt00_Gesture_030",
+        "active": 13,
+        "targets": 66
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0031 | pt00_Gesture_031",
+        "active": 13,
+        "targets": 66
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0032 | pt00_Gesture_032_Loop",
+        "active": 0,
+        "targets": 66
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0033 | pt00_Gesture_033_Loop",
+        "active": 0,
+        "targets": 66
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0034 | pt00_Gesture_034",
+        "active": 13,
+        "targets": 66
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0035 | pt00_Gesture_035",
+        "active": 13,
+        "targets": 66
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0036 | pt00_Gesture_036",
+        "active": 12,
+        "targets": 66
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0037 | pt00_Gesture_037",
+        "active": 12,
+        "targets": 66
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0038 | pt00_Gesture_038_Loop",
+        "active": 0,
+        "targets": 66
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0039 | pt00_Gesture_039_Loop",
+        "active": 0,
+        "targets": 66
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0040 | pt00_Gesture_040",
+        "active": 14,
+        "targets": 66
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0041 | pt00_Gesture_041",
+        "active": 14,
+        "targets": 66
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0043 | pt00_Gesture_043_Loop",
+        "active": 0,
+        "targets": 71
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0044 | pt00_Gesture_044",
+        "active": 23,
+        "targets": 75
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0080 | pt00_Gesture_080",
+        "active": 16,
+        "targets": 69
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0081 | pt00_Gesture_081_Loop",
+        "active": 23,
+        "targets": 69
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0082 | pt00_Gesture_082",
+        "active": 21,
+        "targets": 69
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0210 | pt00_Gesture_210_Loop",
+        "active": 19,
+        "targets": 83
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0431 | pt00_Gesture_431_Loop",
+        "active": 21,
+        "targets": 97
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0443 | pt00_Gesture_443_Loop",
+        "active": 0,
+        "targets": 73
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0444 | pt00_Gesture_444_Loop",
+        "active": 0,
+        "targets": 71
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0445 | pt00_Gesture_445_Loop",
+        "active": 0,
+        "targets": 71
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0447 | pt00_Gesture_447_Loop",
+        "active": 0,
+        "targets": 79
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0448 | pt00_Gesture_448_Loop",
+        "active": 0,
+        "targets": 79
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0456 | pt00_Gesture_456_Loop",
+        "active": 6,
+        "targets": 82
+      },
+      {
+        "clip": "MAIN | em1164_50_13 | 0039 | em1164_13_039_Loop",
+        "active": 17,
+        "targets": 90
+      },
+      {
+        "clip": "MAIN | em1164_50_13 | 0040 | em1164_13_040_Loop",
+        "active": 16,
+        "targets": 83
+      },
+      {
+        "clip": "MAIN | em1164_50_13 | 0041 | em1164_13_041_Loop",
+        "active": 0,
+        "targets": 76
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "ch07",
+    "name": "鹭鹰龙",
+    "file": "Seikret_AlphaFixed.glb",
+    "sha": "5ac5dc2d2d130f10e6540ec20818f7496fa73f41f6b6f5c3e3122d7cdaf02295",
+    "size": 145038784,
+    "clipCount": 650,
+    "joints": 177,
+    "channelsRead": 91924,
+    "rootNames": [
+      "ch07_000_0000 Armature",
+      "Hip",
+      "root"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "122": 7,
+      "134": 49,
+      "135": 96,
+      "106": 5,
+      "131": 24,
+      "133": 84,
+      "128": 14,
+      "123": 5,
+      "89": 17,
+      "132": 45,
+      "91": 3,
+      "129": 7,
+      "127": 8,
+      "137": 28,
+      "99": 9,
+      "90": 2,
+      "136": 31,
+      "139": 8,
+      "140": 6,
+      "152": 5,
+      "103": 7,
+      "101": 3,
+      "97": 6,
+      "83": 2,
+      "120": 12,
+      "138": 15,
+      "153": 3,
+      "151": 1,
+      "154": 2,
+      "148": 2,
+      "147": 3,
+      "93": 9,
+      "145": 6,
+      "119": 12,
+      "144": 3,
+      "143": 3,
+      "126": 6,
+      "150": 1,
+      "118": 16,
+      "125": 6,
+      "130": 4,
+      "115": 2,
+      "117": 7,
+      "109": 5,
+      "96": 4,
+      "95": 4,
+      "86": 12,
+      "113": 3,
+      "105": 3,
+      "102": 1,
+      "92": 1,
+      "156": 1,
+      "141": 3,
+      "142": 1,
+      "104": 1,
+      "110": 5,
+      "108": 5,
+      "111": 3,
+      "98": 4,
+      "100": 3,
+      "121": 5,
+      "116": 2
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | pt00_Agility | 0058 | pt00_Agility_058",
+        "active": 16,
+        "targets": 89
+      },
+      {
+        "clip": "MAIN | pt00_Agility | 0068 | pt00_Agility_068",
+        "active": 22,
+        "targets": 89
+      },
+      {
+        "clip": "MAIN | pt00_Agility | 0138 | pt00_Agility_138",
+        "active": 22,
+        "targets": 89
+      },
+      {
+        "clip": "MAIN | pt00_Agility | 0148 | pt00_Agility_148",
+        "active": 19,
+        "targets": 89
+      },
+      {
+        "clip": "MAIN | pt00_Agility2 | 0105 | pt00_Agility2_105_Loop",
+        "active": 2,
+        "targets": 83
+      },
+      {
+        "clip": "MAIN | pt00_Agility2 | 0106 | pt00_Agility2_106_Loop",
+        "active": 2,
+        "targets": 83
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0870 | pt00_Comms_870_Loop",
+        "active": 0,
+        "targets": 118
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0871 | pt00_Comms_871_Loop",
+        "active": 0,
+        "targets": 133
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0872 | pt00_Comms_872_Loop",
+        "active": 0,
+        "targets": 119
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0873 | pt00_Comms_873_Loop",
+        "active": 0,
+        "targets": 125
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0874 | pt00_Comms_874_Loop",
+        "active": 0,
+        "targets": 126
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0875 | pt00_Comms_875_Loop",
+        "active": 0,
+        "targets": 136
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0876 | pt00_Comms_876_Loop",
+        "active": 0,
+        "targets": 130
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0877 | pt00_Comms_877_Loop",
+        "active": 0,
+        "targets": 118
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0878 | pt00_Comms_878_Loop",
+        "active": 0,
+        "targets": 118
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0879 | pt00_Comms_879_Loop",
+        "active": 0,
+        "targets": 126
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0880 | pt00_Comms_880_Loop",
+        "active": 0,
+        "targets": 119
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0881 | pt00_Comms_881_Loop",
+        "active": 0,
+        "targets": 125
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0882 | pt00_Comms_882_Loop",
+        "active": 0,
+        "targets": 118
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0883 | pt00_Comms_883_Loop",
+        "active": 0,
+        "targets": 115
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0884 | pt00_Comms_884_Loop",
+        "active": 0,
+        "targets": 117
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0885 | pt00_Comms_885_Loop",
+        "active": 0,
+        "targets": 115
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0886 | pt00_Comms_886_Loop",
+        "active": 0,
+        "targets": 119
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0887 | pt00_Comms_887_Loop",
+        "active": 0,
+        "targets": 123
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0888 | pt00_Comms_888_Loop",
+        "active": 0,
+        "targets": 126
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0889 | pt00_Comms_889_Loop",
+        "active": 0,
+        "targets": 131
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0890 | pt00_Comms_890_Loop",
+        "active": 0,
+        "targets": 118
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0891 | pt00_Comms_891_Loop",
+        "active": 0,
+        "targets": 134
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0892 | pt00_Comms_892_Loop",
+        "active": 0,
+        "targets": 117
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0893 | pt00_Comms_893_Loop",
+        "active": 0,
+        "targets": 119
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0894 | pt00_Comms_894_Loop",
+        "active": 0,
+        "targets": 118
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0895 | pt00_Comms_895_Loop",
+        "active": 0,
+        "targets": 117
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0896 | pt00_Comms_896_Loop",
+        "active": 0,
+        "targets": 119
+      },
+      {
+        "clip": "MAIN | pt00_Comms | 0897 | pt00_Comms_897_Loop",
+        "active": 0,
+        "targets": 147
+      },
+      {
+        "clip": "MAIN | pt00_Damage | 0301 | pt00_Damage_301_Loop",
+        "active": 21,
+        "targets": 131
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0002 | pt00_Gesture_002",
+        "active": 13,
+        "targets": 120
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0003 | pt00_Gesture_003_Loop",
+        "active": 0,
+        "targets": 120
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0004 | pt00_Gesture_004",
+        "active": 19,
+        "targets": 120
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0005 | pt00_Gesture_005",
+        "active": 21,
+        "targets": 120
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0006 | pt00_Gesture_006",
+        "active": 17,
+        "targets": 118
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0007 | pt00_Gesture_007_Loop",
+        "active": 0,
+        "targets": 118
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0030 | pt00_Gesture_030",
+        "active": 12,
+        "targets": 86
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0031 | pt00_Gesture_031",
+        "active": 12,
+        "targets": 86
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0032 | pt00_Gesture_032_Loop",
+        "active": 0,
+        "targets": 86
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0033 | pt00_Gesture_033_Loop",
+        "active": 0,
+        "targets": 86
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0034 | pt00_Gesture_034",
+        "active": 12,
+        "targets": 86
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0035 | pt00_Gesture_035",
+        "active": 12,
+        "targets": 86
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0036 | pt00_Gesture_036",
+        "active": 12,
+        "targets": 86
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0037 | pt00_Gesture_037",
+        "active": 12,
+        "targets": 86
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0038 | pt00_Gesture_038_Loop",
+        "active": 0,
+        "targets": 86
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0039 | pt00_Gesture_039_Loop",
+        "active": 0,
+        "targets": 86
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0040 | pt00_Gesture_040",
+        "active": 14,
+        "targets": 86
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0041 | pt00_Gesture_041",
+        "active": 14,
+        "targets": 86
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0043 | pt00_Gesture_043_Loop",
+        "active": 0,
+        "targets": 91
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0080 | pt00_Gesture_080",
+        "active": 20,
+        "targets": 89
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0443 | pt00_Gesture_443_Loop",
+        "active": 0,
+        "targets": 108
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0444 | pt00_Gesture_444_Loop",
+        "active": 0,
+        "targets": 99
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0445 | pt00_Gesture_445_Loop",
+        "active": 0,
+        "targets": 99
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0447 | pt00_Gesture_447_Loop",
+        "active": 0,
+        "targets": 110
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0448 | pt00_Gesture_448_Loop",
+        "active": 0,
+        "targets": 110
+      },
+      {
+        "clip": "MAIN | pt00_Gesture | 0456 | pt00_Gesture_456_Loop",
+        "active": 9,
+        "targets": 130
+      },
+      {
+        "clip": "MAIN | npc_Stand_Lobby_Porter | 0701 | pt00_Gesture_002",
+        "active": 13,
+        "targets": 120
+      },
+      {
+        "clip": "MAIN | npc_Stand_Lobby_Porter | 0702 | pt00_Gesture_003_Loop",
+        "active": 0,
+        "targets": 120
+      },
+      {
+        "clip": "MAIN | npc_Stand_Lobby_Porter | 0703 | pt00_Gesture_004",
+        "active": 19,
+        "targets": 120
+      },
+      {
+        "clip": "MAIN | npc_Stand_Lobby_Porter | 0704 | pt00_Gesture_005",
+        "active": 21,
+        "targets": 120
+      },
+      {
+        "clip": "MAIN | npc_Stand_Lobby_Porter | 0705 | pt00_Gesture_006",
+        "active": 17,
+        "targets": 118
+      },
+      {
+        "clip": "MAIN | npc_Stand_Lobby_Porter | 0706 | pt00_Gesture_007_Loop",
+        "active": 0,
+        "targets": 118
+      },
+      {
+        "clip": "MAIN | npc_Stand_Lobby_Porter_Ex | 0019 | pt00_Gesture_456_Loop",
+        "active": 9,
+        "targets": 130
+      },
+      {
+        "clip": "MAIN | npc_Stand_Lobby_Porter_Ex | 0044 | pt00_Gesture_443_Loop",
+        "active": 0,
+        "targets": 108
+      },
+      {
+        "clip": "MAIN | npc_Stand_Lobby_Porter_Ex | 0045 | pt00_Gesture_444_Loop",
+        "active": 0,
+        "targets": 99
+      },
+      {
+        "clip": "MAIN | npc_Stand_Lobby_Porter_Ex | 0046 | pt00_Gesture_445_Loop",
+        "active": 0,
+        "targets": 99
+      },
+      {
+        "clip": "MAIN | npc_Stand_Lobby_Porter_Ex | 0048 | pt00_Gesture_447_Loop",
+        "active": 0,
+        "targets": 110
+      },
+      {
+        "clip": "MAIN | npc_Stand_Lobby_Porter_Ex | 0049 | pt00_Gesture_448_Loop",
+        "active": 0,
+        "targets": 110
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "ch04_900_0000",
+    "name": "小鹭鹰龙",
+    "file": "SeikretJuvenile_AlphaFixed.glb",
+    "sha": "6f5b21ca91c13a060b38564e8c617d888e2b4f1a4e5cac34097c2a5fa93894fa",
+    "size": 17309908,
+    "clipCount": 79,
+    "joints": 68,
+    "channelsRead": 4896,
+    "rootNames": [
+      "root",
+      "ch04_900_0000 Armature",
+      "Hip"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "52": 6,
+      "65": 33,
+      "46": 1,
+      "64": 11,
+      "48": 1,
+      "66": 2,
+      "53": 2,
+      "59": 4,
+      "67": 4,
+      "49": 4,
+      "55": 8,
+      "47": 3
+    },
+    "lowMotion": [
+      {
+        "clip": "MAIN | npc_Stand_Chick | 0701 | npc_Stand_Chick_701",
+        "active": 6,
+        "targets": 52
+      },
+      {
+        "clip": "MAIN | npc_Stand_Chick | 0702 | npc_Stand_Chick_702_Loop",
+        "active": 0,
+        "targets": 46
+      },
+      {
+        "clip": "MAIN | npc_Stand_Chick | 0703 | npc_Stand_Chick_703",
+        "active": 6,
+        "targets": 52
+      },
+      {
+        "clip": "MAIN | npc_Stand_Chick | 0704 | npc_Stand_Chick_704",
+        "active": 6,
+        "targets": 52
+      }
+    ],
+    "errorCount": 0,
+    "errorSamples": []
+  },
+  {
+    "auditVersion": 2,
+    "id": "em162_00",
+    "name": "冻峰龙",
+    "file": "JinDahaad_All_Actions.glb",
+    "sha": "a6630883bb849fa88ff8cb60e65ca42ff7c4484a10afa7453e605208dbfb42d1",
+    "size": 335854676,
+    "clipCount": 235,
+    "joints": 265,
+    "channelsRead": 45917,
+    "rootNames": [
+      "root",
+      "ch90_162_0000 Armature"
+    ],
+    "rootFindings": [],
+    "coverage": {
+      "173": 6,
+      "177": 56,
+      "176": 47,
+      "175": 20,
+      "174": 15,
+      "179": 26,
+      "178": 12,
+      "182": 3,
+      "181": 17,
+      "180": 8,
+      "167": 1,
+      "171": 1,
+      "137": 1,
+      "154": 3,
+      "155": 2,
+      "156": 1,
+      "163": 3,
+      "164": 1,
+      "136": 5,
+      "138": 1,
+      "169": 5,
+      "168": 1
+    },
+    "lowMotion": [],
+    "errorCount": 0,
+    "errorSamples": []
+  }
+]

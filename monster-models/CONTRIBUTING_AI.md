@@ -436,3 +436,17 @@ prefab 无 socket 且 relative transform 真等于原根坐标时，才可写 pa
 可登记至多 12 个真实纹理绑定（每个 mesh 节点 / primitive 均唯一），不等于 12 张纹理总能同时完整解码。先核对原 PNG 长宽、UV 和 RGBA 遮罩，保留原尺寸以及模型内的原始完整材质；默认未染色不生成任何覆盖纹理。编辑或应用色盘时，只有改色的绑定计入总输出预算 6,291,456 像素（RGBA 约 24 MiB；不含 GPU mipmap）。未超过时保留源尺寸；超过时保持纵横比和归一 UV，优先限制较大贴图最大边长，较小贴图不降级。控制的实际色层增减与解析后的纹理尺寸是不同限制，不要通过复制绑定、错用 UV 或篡改源遮罩绕过。测试同时改所有色道，确认实际材质槽数量、alpha 边缘不跑偏，并检查内存。
 
 - bodyProfiles.schema:3 可明确标注源预制体没有可见独立鞍具：saddleMode:none（没有独立可见鞍具）或 integrated（真实骑乘座并入该身体，不能独立隐藏）；省略默认为 separate，必须有真实同套 saddle 资源。仅凭空引用／微型占位网格不要虚造开关。none/integrated 下不接受 saddle 资源，实际存在的缰绳、武器袋等继续独立显隐。
+
+## 目录维护
+
+按 EM 组编辑完整模型条目，使用 [目录生成和校验工具](../tools/catalog/README.md) 重建索引及兼容目录。着色、物理和预览规范见 [文档总览](../docs/README.md)。
+
+补充接口：
+
+- [原始纹理火焰材质](../docs/rendering/FIRE_CARDS.md)
+- [源参数物理](../docs/physics/SOURCE_PHYSICS.md)及[投稿配置](../docs/physics/PHYSICS_CONTRIBUTOR_ADDENDUM.md)
+- [预览根缩放校正](../docs/rendering/PREVIEW_SCALE.md)
+- [动作验收](../docs/validation/VALIDATION_20261224_ACTIONS.md)
+- [鹭鹰龙材质](../docs/validation/SEIKRET_MATERIALS.md)与[物理验收](../docs/validation/SEIKRET_PHYSICS.md)
+
+外观自定义组合按本文色槽、原始 UV、遮罩及配件校准规范提交；不因文件重排改变现有外观码或原资源身份。

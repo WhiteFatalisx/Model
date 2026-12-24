@@ -1,0 +1,270 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em046_00",
+      "em": "em046",
+      "title": "海龙",
+      "nameEn": "Lagiacrus",
+      "nameJa": "ラギアクルス",
+      "game": "怪物猎人：荒野",
+      "games": [
+        "怪物猎人：荒野"
+      ],
+      "species": "海龙种",
+      "detail": "烧海龙",
+      "iconFile": "Lagiacrus_Icon.png",
+      "iconSize": 107000,
+      "iconSha": "f905209b8748306cc796b128c7f1f0d0e1f0f582eeec930e7b48d7fa30f8ac59",
+      "releaseTag": "lagiacrus-wilds-2026-12-23",
+      "file": "Lagiacrus_All_Actions_EyeClose.glb",
+      "size": 129596644,
+      "sha": "91ec88aa07ab07f85ecb93be06b3455a603d64d3bd36f3425b015effe3339253",
+      "ambientLux": 38000,
+      "cameraAnchor": "Hip",
+      "cameraFollowDefault": false,
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "defaultAnimation": "em0046_00_001_Loop",
+      "displacementDefault": true,
+      "fillLux": 24000,
+      "gazeEyes": [
+        {
+          "forward": [
+            0.02955,
+            0.024494,
+            0.999263
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.24862398,
+            0.04117709,
+            0.96772443
+          ],
+          "neutralUp": [
+            0.10877824,
+            0.9915885,
+            -0.0701394
+          ],
+          "node": "L_EyeBall",
+          "pitch": [
+            -15,
+            19
+          ],
+          "yaw": [
+            -19,
+            15
+          ]
+        },
+        {
+          "forward": [
+            -0.02955,
+            0.024494,
+            0.999263
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            -0.15526983,
+            -0.00976897,
+            0.98782379
+          ],
+          "neutralUp": [
+            -0.26015803,
+            0.96505702,
+            -0.03134879
+          ],
+          "node": "R_EyeBall",
+          "pitch": [
+            -14,
+            19
+          ],
+          "yaw": [
+            -18,
+            14
+          ]
+        }
+      ],
+      "gazeHead": {
+        "forward": [
+          0,
+          0.24746746,
+          0.96889621
+        ],
+        "maxDegrees": 35,
+        "neutralForward": [
+          0.12810068,
+          0.27009064,
+          0.95427525
+        ],
+        "neutralUp": [
+          -0.1098698,
+          0.96014479,
+          -0.25700313
+        ],
+        "node": "Head",
+        "pitch": [
+          -60,
+          69
+        ],
+        "yaw": [
+          -63,
+          48
+        ]
+      },
+      "gazeLookUpDegrees": 13,
+      "gazeNeck": [
+        {
+          "forward": [
+            0.14195822,
+            0.35052414,
+            0.92573252
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.09129748,
+            0.52066024,
+            0.84886847
+          ],
+          "neutralUp": [
+            -0.03061136,
+            0.853493,
+            -0.52020442
+          ],
+          "node": "Neck5",
+          "pitch": [
+            -70,
+            40
+          ],
+          "share": 0.18,
+          "yaw": [
+            -40,
+            54
+          ]
+        },
+        {
+          "forward": [
+            0.12810068,
+            0.27009064,
+            0.95427525
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.14195822,
+            0.35052414,
+            0.92573252
+          ],
+          "neutralUp": [
+            -0.08556554,
+            0.93604845,
+            -0.34130901
+          ],
+          "node": "Neck6",
+          "pitch": [
+            -71,
+            36
+          ],
+          "share": 0.22,
+          "yaw": [
+            -51,
+            49
+          ]
+        }
+      ],
+      "gazeNeckChain": [
+        {
+          "forward": [
+            0.14195822,
+            0.35052414,
+            0.92573252
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.09129748,
+            0.52066024,
+            0.84886847
+          ],
+          "neutralUp": [
+            -0.03061136,
+            0.853493,
+            -0.52020442
+          ],
+          "node": "Neck5",
+          "pitch": [
+            -70,
+            40
+          ],
+          "share": 0.18,
+          "yaw": [
+            -40,
+            54
+          ]
+        },
+        {
+          "forward": [
+            0.12810068,
+            0.27009064,
+            0.95427525
+          ],
+          "maxDegrees": 35,
+          "neutralForward": [
+            0.14195822,
+            0.35052414,
+            0.92573252
+          ],
+          "neutralUp": [
+            -0.08556554,
+            0.93604845,
+            -0.34130901
+          ],
+          "node": "Neck6",
+          "pitch": [
+            -71,
+            36
+          ],
+          "share": 0.22,
+          "yaw": [
+            -51,
+            49
+          ]
+        }
+      ],
+      "hiddenNodes": [],
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": [],
+      "previewLayers": [
+        {
+          "baseAnimation": "em0046_00_001_Loop",
+          "clips": [
+            "em0046_06_001",
+            "em0046_06_002",
+            "em0046_06_003_Loop",
+            "em0046_06_004",
+            "em0046_06_005_Loop",
+            "em0046_06_006",
+            "em0046_06_007_Loop",
+            "em0046_06_008"
+          ],
+          "replaceNodes": [
+            "R_EyelidL",
+            "R_EyelidU",
+            "R_Membrane",
+            "L_EyelidL",
+            "L_EyelidU",
+            "L_Membrane"
+          ]
+        }
+      ],
+      "rootMotion": {
+        "baseSha": "91ec88aa07ab07f85ecb93be06b3455a603d64d3bd36f3425b015effe3339253",
+        "file": "Lagiacrus_RootMotion_EyeClose.vfm",
+        "releaseTag": "lagiacrus-wilds-2026-12-23",
+        "sha": "bf5d817d2ebb84c4abee29f984f1daceeadcd4698b87d421b8979259265f6d97",
+        "size": 791691
+      }
+    }
+  ]
+}

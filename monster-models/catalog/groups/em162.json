@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em162_00",
+      "em": "em162",
+      "title": "冻峰龙",
+      "nameEn": "Jin Dahaad",
+      "nameJa": "ジン・ダハド",
+      "game": "怪物猎人：荒野",
+      "games": [
+        "怪物猎人：荒野"
+      ],
+      "species": "海龙种",
+      "detail": "牢冻，一定要肘赢欧米茄啊",
+      "iconFile": "JinDahaad_Icon.png",
+      "iconSize": 145629,
+      "iconSha": "ec5b1a0835e8c1cd698a4d59101072ebd3247028120451a78fe3c7536f83a48e",
+      "releaseTag": "jindahaad-wilds-2026-12-23",
+      "file": "JinDahaad_All_Actions.glb",
+      "size": 335854676,
+      "sha": "a6630883bb849fa88ff8cb60e65ca42ff7c4484a10afa7453e605208dbfb42d1",
+      "cameraFollowDefault": false,
+      "defaultAnimation": "MAIN | em0162_00 | 0001 | em0162_00_001_Loop",
+      "displacementDefault": true,
+      "hiddenNodes": [],
+      "loopDefault": true,
+      "mods": []
+    }
+  ]
+}
