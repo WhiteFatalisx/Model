@@ -6114,11 +6114,11 @@
           },
           "bodyConfiguration": {
             "baseSha": "5ac5dc2d2d130f10e6540ec20818f7496fa73f41f6b6f5c3e3122d7cdaf02295",
-            "file": "Seikret_Body_Wardrobe_fce2ca30aecd.json",
+            "file": "Seikret_Body_Wardrobe_e93024a2cf37.json",
             "releaseTag": "seikret-custom-v1",
             "schema": 1,
-            "sha": "fce2ca30aecd073aea3eac08759dd03f9feaeb2e183e4f3bc66992adac90adef",
-            "size": 467299
+            "sha": "e93024a2cf375ee2f4458ddc202eedba98e078fb3eea511087919196d6b91094",
+            "size": 467327
           },
           "cameraFollowTargets": {
             "body": "Chest",

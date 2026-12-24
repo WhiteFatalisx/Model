@@ -22,8 +22,54 @@ material {
         { type : float, name : emissionIntensity },
         { type : float, name : animEmissionMin },
         { type : float, name : exposureWeight },
-        { type : float, name : modulateColor }
+        { type : float, name : modulateColor },
+        { type : float3, name : windDirection },
+        { type : float, name : windSpeed },
+        { type : float, name : windWaveScale },
+        { type : float, name : windPush },
+        { type : float, name : windMasked },
+        { type : float4, name : sourceAtlasRegion },
+        { type : float, name : sourceFieldActive }
     ]
+}
+vertex {
+    highp float2 colorRegionUV(highp float2 uv) {
+        highp float4 region = materialParams.sourceAtlasRegion;
+        return ((fract(uv) * (region.xy - 1.0)) + 0.5) / region.zw;
+    }
+    highp float3 fieldSlice(highp float2 uv, highp float slice) {
+        highp float4 region = materialParams.sourceAtlasRegion;
+        highp float2 tile = float2(mod(slice,8.0),floor(slice/8.0)) * 64.0;
+        highp float2 pos = float2(region.x,0.0)+tile+fract(uv)*63.0+0.5;
+        return textureLod(materialParams_sourceColorMask,pos/region.zw,0.0).rgb;
+    }
+    highp float3 sourceField(highp float3 coord) {
+        highp float z = fract(coord.z)*64.0;
+        highp float z0 = floor(z);
+        highp float z1 = mod(z0+1.0,64.0);
+        // True 64 native BC1 slices in row-major atlas. Bilinear XY + linear Z.
+        return mix(fieldSlice(coord.xy,z0),fieldSlice(coord.xy,z1),fract(z))*2.0-1.0;
+    }
+    void materialVertex(inout MaterialVertexInputs material) {
+        // Original field/direction/rate/scale/push. The RE sampling transform
+        // itself is not reconstructed, so object-space advection is a bounded approximation.
+        if (materialParams.authoredLayers > 0.5 && materialParams.windPush > 0.0 &&
+                materialParams.sourceFieldActive > 0.5) {
+            highp float3 direction = materialParams.windDirection;
+            highp float directionLength = length(direction);
+            if (directionLength > 0.0001) {
+                highp float weight = mix(1.0, textureLod(materialParams_sourceColorMask,colorRegionUV(material.uv0),0.0).g,
+                    materialParams.windMasked);
+                highp float3 coord = getPosition().xyz * materialParams.windWaveScale +
+                    direction * getUserTime().x * materialParams.windSpeed;
+                highp float3 vector = sourceField(coord) * direction;
+                highp float vectorLength = length(vector);
+                if (vectorLength > 1.0) vector /= vectorLength;
+                highp float3 offset = vector * min(materialParams.windPush,0.20)*clamp(weight,0.0,1.0);
+                material.worldPosition.xyz += mat3(getWorldFromModelMatrix()) * offset;
+            }
+        }
+    }
 }
 fragment {
     void material(inout MaterialInputs material) {
@@ -43,7 +89,12 @@ fragment {
         if (materialParams.authoredLayers > 0.5) {
             // Real native color layer data sampled using actual UV1. The R/B
             // overlay and the white emissive map are reconstructed, not RE shader bytecode.
-            highp float4 mask = texture(materialParams_sourceColorMask, getUV1());
+            highp float2 maskUV = getUV1();
+            if (materialParams.sourceFieldActive > 0.5) {
+                highp float4 region = materialParams.sourceAtlasRegion;
+                maskUV = ((fract(maskUV)*(region.xy-1.0))+0.5)/region.zw;
+            }
+            highp float4 mask = textureLod(materialParams_sourceColorMask, maskUV, 0.0);
             highp float3 dye = mix(materialParams.colorLayerR, materialParams.colorLayerB, clamp(mask.b, 0.0, 1.0));
             // Authored SCAlpha also modulates color. Preserve the moving luminance
             // contrast using the same source noise; limit portable gain for HDR stability.
