@@ -675,9 +675,35 @@ def expanded_forms(models):
     return flat
 
 
+DLC_GAME_LABELS = {
+    "Monster Hunter Rise: Sunbreak",
+    "Monster Hunter World: Iceborne",
+    "怪物猎人：世界 冰原",
+    "怪物猎人：世界：冰原",
+    "怪物猎人：崛起 曙光",
+    "怪物猎人：崛起 破晓",
+    "怪物猎人：崛起：曙光",
+    "怪物猎人：崛起：破晓"
+}
+
+
+def validate_game_labels(row):
+    values = []
+    if "game" in row:
+        values.append(row["game"])
+    if "games" in row:
+        require(isinstance(row["games"], list), "games must be a list")
+        require(all(isinstance(x, str) for x in row["games"]), "games entries must be strings")
+        require(len(row["games"]) == len(set(row["games"])), "duplicate visible game label")
+        values.extend(row["games"])
+    require(all(isinstance(x, str) and x not in DLC_GAME_LABELS for x in values),
+            "visible games must use the base work title, not an expansion label")
+
+
 def validate_forms(models, full_catalog=False):
     by_id = {}
     for r in models:
+        validate_game_labels(r)
         validate_appearance(r)
         validate_attachments(r)
         validate_no_shadow(r)
