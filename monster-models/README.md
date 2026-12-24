@@ -2,6 +2,8 @@
 
 [用户使用手册](../docs/USER_GUIDE.md) · [完整资源接入规范](CONTRIBUTING.md) · [目录生成与校验](../tools/catalog/README.md)
 
+本地解包及 GLB 转换推荐使用 [MH-studio](https://github.com/OLYJNO/MH-studio)。转换前先执行 [源参数保全流程](../tools/source-intake/SOURCE_INTAKE.md)，保留原始文件、真实模型身份、动作及功能参数；投稿仍须通过完整资产验证。
+
 ## 作者维护入口
 
 - [catalog/info/](catalog/info/)：按 EM 的真实模型身份、显示信息和基础资产下载字段。

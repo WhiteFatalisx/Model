@@ -10,6 +10,7 @@
 - [代码及数据格式](FORMAT.md)
 - [模型资源接入规范](../monster-models/CONTRIBUTING.md)
 - [EM 信息与功能分区生成工具](../tools/catalog/README.md)
+- [源参数保全与离线解包、转换参考](../tools/source-intake/README.md)
 
 ## 渲染与动作
 

@@ -1,0 +1,191 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Valstrax public conversion trace (optional, no original assets)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "game",
+    "model",
+    "assetSha256",
+    "assetBytes",
+    "privateSourceManifestSha256",
+    "sourceFileCount",
+    "sourceByteCount",
+    "sourceCategoryCounts",
+    "resultCounts",
+    "policy",
+    "unresolved"
+  ],
+  "properties": {
+    "schema": {
+      "const": "valstrax.conversion-trace/1"
+    },
+    "game": {
+      "enum": [
+        "world",
+        "rise",
+        "wilds"
+      ]
+    },
+    "model": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-]{1,80}$"
+    },
+    "assetSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "assetBytes": {
+      "type": "integer",
+      "minimum": 28
+    },
+    "privateSourceManifestSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "sourceFileCount": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "sourceByteCount": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "sourceCategoryCounts": {
+      "type": "object",
+      "propertyNames": {
+        "enum": [
+          "geometry",
+          "motion",
+          "event",
+          "physics",
+          "material",
+          "parts-prefab-parameters",
+          "action-state-effect",
+          "other-source"
+        ]
+      },
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "resultCounts": {
+      "type": "object",
+      "required": [
+        "nodes",
+        "meshes",
+        "skins",
+        "animations",
+        "mappedAnimations",
+        "unmappedAnimations",
+        "unreferencedLmtSlots",
+        "sourceEyeCandidates",
+        "unreferencedReMotionPointers",
+        "partialTrackSet"
+      ],
+      "properties": {
+        "nodes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "meshes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "skins": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "animations": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mappedAnimations": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unmappedAnimations": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unreferencedLmtSlots": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sourceEyeCandidates": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unreferencedReMotionPointers": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "partialTrackSet": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "policy": {
+      "type": "object",
+      "required": [
+        "rootMotion",
+        "geometry",
+        "physics",
+        "units",
+        "sourceBasis"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "rootMotion": {
+          "enum": [
+            "preserve",
+            "documented-preview-only",
+            "unknown"
+          ]
+        },
+        "geometry": {
+          "enum": [
+            "source-parts-preserved",
+            "documented-omissions",
+            "unknown"
+          ]
+        },
+        "physics": {
+          "enum": [
+            "source-parameters-sidecar",
+            "none",
+            "unknown"
+          ]
+        },
+        "units": {
+          "enum": [
+            "metres",
+            "centimetres",
+            "unknown"
+          ]
+        },
+        "sourceBasis": {
+          "enum": [
+            "declared-by-converter",
+            "unresolved"
+          ]
+        }
+      }
+    },
+    "unresolved": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "native-runtime-events-not-inferred",
+          "unreferenced-slots-require-reconciliation",
+          "original-source-private"
+        ]
+      }
+    }
+  }
+}
