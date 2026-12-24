@@ -42,7 +42,7 @@
       "cameraHome": [
         2.7,
         1.2,
-        4.0
+        4
       ],
       "defaultAnimation": "MAIN | em136_00_00 | 0001 | em002_00_00001_Loop",
       "displacementDefault": true,
@@ -100,7 +100,7 @@
       "cameraHome": [
         2.7,
         1.2,
-        4.0
+        4
       ],
       "defaultAnimation": "MAIN | em136_01_00 | 0001 | em002_00_00001_Loop",
       "displacementDefault": true,
