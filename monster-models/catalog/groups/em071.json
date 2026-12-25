@@ -18,9 +18,9 @@
       "iconSize": 123139,
       "iconSha": "2d6227315bf305a122900b25a35f272b3a40dc4915df25a6ca5f2470590b02f0",
       "releaseTag": "gore-magala-uvmask-2026-12-24",
-      "file": "Gore_Magala_Sunbreak_All_Actions_UVBinaryMaskV1.glb",
-      "size": 131732688,
-      "sha": "70b3817fa6260a442c5d8a7a438353e0652dce92bbbe01fb81408f2284434ba4",
+      "file": "Gore_Magala_Sunbreak_All_Actions_UVBinaryMaskV2_SpatialClean.glb",
+      "size": 140850912,
+      "sha": "a49e8f0931d62f2968766247d29c230cb4af04a28ef4a3426d4476e551ca09c3",
       "ambientLux": 38000,
       "cameraAnchor": "Cog",
       "cameraFollowDefault": false,
@@ -49,7 +49,7 @@
       "fillLux": 24000,
       "hiddenNodes": [],
       "inlineDisplacement": {
-        "baseSha": "70b3817fa6260a442c5d8a7a438353e0652dce92bbbe01fb81408f2284434ba4",
+        "baseSha": "a49e8f0931d62f2968766247d29c230cb4af04a28ef4a3426d4476e551ca09c3",
         "nodes": [
           "Root"
         ]
@@ -76,9 +76,9 @@
       "iconSize": 125906,
       "iconSha": "53295a6f9e52dbd0131d54956c4b57e8f332e7495c8e9f553d4a9b5b4a0b2a92",
       "releaseTag": "gore-magala-uvmask-2026-12-24",
-      "file": "Chaotic_Gore_Magala_Sunbreak_All_Actions_UVBinaryMaskV1.glb",
-      "size": 164559316,
-      "sha": "f7c28a82684f777f36d006621d9a2240a06839b4d99f25bac093be81ed87f6ff",
+      "file": "Chaotic_Gore_Magala_Sunbreak_All_Actions_UVBinaryMaskV2_SpatialClean.glb",
+      "size": 172999904,
+      "sha": "b3986a548aac29310e1d209c8ce43b80bd1c38c6355e5c1a6250d010c2c32cfa",
       "ambientLux": 38000,
       "cameraAnchor": "Cog",
       "cameraFollowDefault": false,
@@ -107,7 +107,7 @@
       "fillLux": 24000,
       "hiddenNodes": [],
       "inlineDisplacement": {
-        "baseSha": "f7c28a82684f777f36d006621d9a2240a06839b4d99f25bac093be81ed87f6ff",
+        "baseSha": "b3986a548aac29310e1d209c8ce43b80bd1c38c6355e5c1a6250d010c2c32cfa",
         "nodes": [
           "Root"
         ]
