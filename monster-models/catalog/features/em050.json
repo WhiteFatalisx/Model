@@ -3,7 +3,7 @@
   "models": [
     {
       "id": "em050_00",
-      "sha": "552a4f46726bd415f986e4b7d677491ae2df6e85a86d429d025f7d7f7b6e39e6",
+      "sha": "3926de23c247eac14cf8624ab2b09f0eb675c172693b08812c608ba1c81e613a",
       "ambientLux": 38000,
       "cameraAnchor": "B000_fn0",
       "cameraFollowDefault": false,
@@ -176,10 +176,10 @@
       "loopDefault": true,
       "mods": [
         {
-          "baseSha": "552a4f46726bd415f986e4b7d677491ae2df6e85a86d429d025f7d7f7b6e39e6",
+          "baseSha": "3926de23c247eac14cf8624ab2b09f0eb675c172693b08812c608ba1c81e613a",
           "defaultEnabled": false,
           "disableEmissive": true,
-          "file": "Alatreon_MHStudio_Variant.glb",
+          "file": "Alatreon_Native_Variant.glb",
           "hideNodes": [
             "P007_Ch_EM050_Mt__2"
           ],
@@ -197,19 +197,19 @@
             }
           ],
           "releaseTag": "alatreon-mhstudio-2026-12-25",
-          "sha": "ed9118c1c9373c77c5263f43cdc8a2ff37e0e687f149b77d1868a56fcc6a0c38",
+          "sha": "f03eaf20514c0ef96fc11b200da2977c1e57dee13f356def8e3b4c39c8ead8a4",
           "showNodes": [
             "VariantBody",
             "VariantPart"
           ],
-          "size": 55973816,
+          "size": 69322684,
           "title": "龙缝模式"
         },
         {
-          "baseSha": "552a4f46726bd415f986e4b7d677491ae2df6e85a86d429d025f7d7f7b6e39e6",
+          "baseSha": "3926de23c247eac14cf8624ab2b09f0eb675c172693b08812c608ba1c81e613a",
           "defaultEnabled": false,
           "exclusiveGroup": "element",
-          "file": "Alatreon_MHStudio_FireActive_Emission255.glb",
+          "file": "Alatreon_Native_FireActive.glb",
           "hideNodes": [
             "P001_Ch_EM050_Mt__2",
             "P002_Ch_EM050_Mt__2",
@@ -325,7 +325,7 @@
           ],
           "refraction": false,
           "releaseTag": "alatreon-mhstudio-2026-12-25",
-          "sha": "cc67fa0d1aca4b827289daf48bcc64ab83e8849847dd7bb935fc9fb04a9dde47",
+          "sha": "a6ad79e542c99576c995442f5dd5a2d0069f310ec2f70fa76a4e70915a6bb5fe",
           "showNodes": [
             "FireMesh_001",
             "FireMesh_002",
@@ -343,14 +343,14 @@
             "FireMesh_018",
             "FireMesh_019"
           ],
-          "size": 109050968,
+          "size": 132028100,
           "title": "火属性活性"
         },
         {
-          "baseSha": "552a4f46726bd415f986e4b7d677491ae2df6e85a86d429d025f7d7f7b6e39e6",
+          "baseSha": "3926de23c247eac14cf8624ab2b09f0eb675c172693b08812c608ba1c81e613a",
           "defaultEnabled": false,
           "exclusiveGroup": "element",
-          "file": "Alatreon_MHStudio_IceActive_Emission255.glb",
+          "file": "Alatreon_Native_IceActive.glb",
           "hideNodes": [
             "P001_Ch_EM050_Mt__2",
             "P002_Ch_EM050_Mt__2",
@@ -466,7 +466,7 @@
           ],
           "refraction": false,
           "releaseTag": "alatreon-mhstudio-2026-12-25",
-          "sha": "a072a936736934944b25be7dab49ef1ca48f951d69493d3d66841abe83e5ebf7",
+          "sha": "bcff1217a213a0a9e81a7d7b466a04eafef9f8c362fab8b169b53eaf6018878b",
           "showNodes": [
             "IceMesh_001",
             "IceMesh_002",
@@ -484,19 +484,14 @@
             "IceMesh_018",
             "IceMesh_019"
           ],
-          "size": 114560704,
+          "size": 132028072,
           "title": "冰属性活性"
         },
         {
-          "baseSha": "552a4f46726bd415f986e4b7d677491ae2df6e85a86d429d025f7d7f7b6e39e6",
+          "baseSha": "3926de23c247eac14cf8624ab2b09f0eb675c172693b08812c608ba1c81e613a",
           "defaultEnabled": false,
-          "emissiveTint": [
-            0.72,
-            0.18,
-            1
-          ],
           "exclusiveGroup": "element",
-          "file": "Alatreon_MHStudio_DragonActive_Emission255.glb",
+          "file": "Alatreon_Native_DragonActive.glb",
           "hideNodes": [
             "P001_Ch_EM050_Mt__2",
             "P002_Ch_EM050_Mt__2",
@@ -612,7 +607,7 @@
           ],
           "refraction": false,
           "releaseTag": "alatreon-mhstudio-2026-12-25",
-          "sha": "627512430235444dc86cb70a9e6fce6e2862e80d287218c9358b2399b295d8b5",
+          "sha": "1340fdf96f56c4e7d0551eb0d874c659777fd61db850034b0a0d0b323120031c",
           "showNodes": [
             "DragonMesh_001",
             "DragonMesh_002",
@@ -630,7 +625,7 @@
             "DragonMesh_018",
             "DragonMesh_019"
           ],
-          "size": 108798756,
+          "size": 132028132,
           "title": "龙属性活性"
         }
       ]
