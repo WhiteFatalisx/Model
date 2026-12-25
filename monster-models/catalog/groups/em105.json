@@ -16,10 +16,10 @@
       "iconFile": "Xenojiiva_Icon.png",
       "iconSize": 96162,
       "iconSha": "92ebd833c67acc8d687877ce89da204b14797c520dde60bd121dd95cb8c9bcd9",
-      "releaseTag": "xenojiiva-mesh-rig-2026-12-22",
-      "file": "Xenojiiva_Ordinary_BalancedGlow.glb",
-      "size": 97665080,
-      "sha": "12a0fdae414331c4e4ea6d43deb068c3122959bbbc93e55b5a46d82347e279b4",
+      "releaseTag": "xeno-jiva-source-state-v3",
+      "file": "Xenojiiva_Ordinary_SourcePBR.glb",
+      "size": 85756196,
+      "sha": "2a55b1e4c9da1e579af73d429030409c07b8f6ba9d709b642b67593ba6c56844",
       "ambientLux": 26000,
       "cameraAnchor": "MhBone_000",
       "cameraFollowDefault": false,
@@ -195,11 +195,11 @@
         {
           "id": "critical_glow",
           "title": "地脉能量 · 临界发光",
-          "releaseTag": "xenojiiva-mesh-rig-2026-12-22",
-          "file": "Xenojiiva_CriticalGlow_Balanced.glb",
-          "size": 42807716,
-          "sha": "0fae936cf378d6648c73c772cc47859e9eb0f52f5e220788dadbc0a7dded3b21",
-          "baseSha": "12a0fdae414331c4e4ea6d43deb068c3122959bbbc93e55b5a46d82347e279b4",
+          "releaseTag": "xeno-jiva-source-state-v3",
+          "file": "Xenojiiva_Critical_SourcePreview.glb",
+          "size": 40385104,
+          "sha": "40691f88144247a6bfe893d5607f3815b3eb552b8b50a78b795808c63ba58e3f",
+          "baseSha": "2a55b1e4c9da1e579af73d429030409c07b8f6ba9d709b642b67593ba6c56844",
           "defaultEnabled": false,
           "hideNodes": [
             "LOD_0_Group_0_Sub_22__Ch_EM105_Mt__body",
@@ -363,7 +363,7 @@
           "file": "Xenojiiva_Desktop_Mesh.glb",
           "size": 43119552,
           "sha": "72f60f22c0cc39955edb069b3a82c120cfe965d8698a23f2bccb03e1683d4f20",
-          "baseSha": "12a0fdae414331c4e4ea6d43deb068c3122959bbbc93e55b5a46d82347e279b4",
+          "baseSha": "2a55b1e4c9da1e579af73d429030409c07b8f6ba9d709b642b67593ba6c56844",
           "defaultEnabled": false,
           "disableEmissive": true,
           "hideNodes": [
@@ -429,7 +429,18 @@
           ],
           "surfaceStateFrom": "critical_glow"
         }
-      ]
+      ],
+      "sourceEffect": {
+        "baseSha": "2a55b1e4c9da1e579af73d429030409c07b8f6ba9d709b642b67593ba6c56844",
+        "index": {
+          "file": "Xeno_Jiiva_SourceEffect-index.json",
+          "releaseTag": "xeno-jiva-source-state-v3",
+          "sha": "f2912beebd76c72a933523eea33800a4db27b82b4b072c33d074a208e8cce9ba",
+          "size": 18191
+        },
+        "previewEnergyScale": 0.001,
+        "schema": 1
+      }
     }
   ]
 }

@@ -16,10 +16,10 @@
       "iconFile": "Xenojiiva_Icon.png",
       "iconSize": 96162,
       "iconSha": "92ebd833c67acc8d687877ce89da204b14797c520dde60bd121dd95cb8c9bcd9",
-      "releaseTag": "xenojiiva-mesh-rig-2026-12-22",
-      "file": "Xenojiiva_Ordinary_BalancedGlow.glb",
-      "size": 97665080,
-      "sha": "12a0fdae414331c4e4ea6d43deb068c3122959bbbc93e55b5a46d82347e279b4"
+      "releaseTag": "xeno-jiva-source-state-v3",
+      "file": "Xenojiiva_Ordinary_SourcePBR.glb",
+      "size": 85756196,
+      "sha": "2a55b1e4c9da1e579af73d429030409c07b8f6ba9d709b642b67593ba6c56844"
     }
   ]
 }

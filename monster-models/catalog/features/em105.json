@@ -3,7 +3,7 @@
   "models": [
     {
       "id": "em105_00",
-      "sha": "12a0fdae414331c4e4ea6d43deb068c3122959bbbc93e55b5a46d82347e279b4",
+      "sha": "2a55b1e4c9da1e579af73d429030409c07b8f6ba9d709b642b67593ba6c56844",
       "ambientLux": 26000,
       "cameraAnchor": "MhBone_000",
       "cameraFollowDefault": false,
@@ -177,9 +177,9 @@
       "loopDefault": true,
       "mods": [
         {
-          "baseSha": "12a0fdae414331c4e4ea6d43deb068c3122959bbbc93e55b5a46d82347e279b4",
+          "baseSha": "2a55b1e4c9da1e579af73d429030409c07b8f6ba9d709b642b67593ba6c56844",
           "defaultEnabled": false,
-          "file": "Xenojiiva_CriticalGlow_Balanced.glb",
+          "file": "Xenojiiva_Critical_SourcePreview.glb",
           "hideNodes": [
             "LOD_0_Group_0_Sub_22__Ch_EM105_Mt__body",
             "LOD_0_Group_0_Sub_23__Ch_EM105_Mt__body",
@@ -315,8 +315,8 @@
             }
           ],
           "refraction": true,
-          "releaseTag": "xenojiiva-mesh-rig-2026-12-22",
-          "sha": "0fae936cf378d6648c73c772cc47859e9eb0f52f5e220788dadbc0a7dded3b21",
+          "releaseTag": "xeno-jiva-source-state-v3",
+          "sha": "40691f88144247a6bfe893d5607f3815b3eb552b8b50a78b795808c63ba58e3f",
           "showNodes": [
             "Critical_LOD_0_Group_0_Sub_22__Ch_EM105_Mt__body",
             "Critical_LOD_0_Group_0_Sub_23__Ch_EM105_Mt__body",
@@ -337,11 +337,11 @@
             "Critical_LOD_0_Group_5_Sub_98__Ch_EM105_Mt__wing",
             "Critical_LOD_0_Group_7_Sub_100__Ch_EM105_Mt__wing"
           ],
-          "size": 42807716,
+          "size": 40385104,
           "title": "地脉能量 · 临界发光"
         },
         {
-          "baseSha": "12a0fdae414331c4e4ea6d43deb068c3122959bbbc93e55b5a46d82347e279b4",
+          "baseSha": "2a55b1e4c9da1e579af73d429030409c07b8f6ba9d709b642b67593ba6c56844",
           "defaultEnabled": false,
           "disableEmissive": true,
           "file": "Xenojiiva_Desktop_Mesh.glb",
@@ -413,7 +413,18 @@
           "surfaceStateFrom": "critical_glow",
           "title": "龙缝模式"
         }
-      ]
+      ],
+      "sourceEffect": {
+        "baseSha": "2a55b1e4c9da1e579af73d429030409c07b8f6ba9d709b642b67593ba6c56844",
+        "index": {
+          "file": "Xeno_Jiiva_SourceEffect-index.json",
+          "releaseTag": "xeno-jiva-source-state-v3",
+          "sha": "f2912beebd76c72a933523eea33800a4db27b82b4b072c33d074a208e8cce9ba",
+          "size": 18191
+        },
+        "previewEnergyScale": 0.001,
+        "schema": 1
+      }
     }
   ]
 }
