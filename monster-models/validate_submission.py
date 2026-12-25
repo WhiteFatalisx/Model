@@ -8,6 +8,7 @@ from validate_body_profiles import validate_body_profiles, validate_no_shadow, v
 from validate_attachments import doc as physics_doc
 from validate_eye_visibility import validate_eye_visibility
 from validate_fur_coverage import validate_fur_coverage
+from validate_godot_skin8 import validate_godot_skin8
 
 
 def require(ok, msg):
@@ -749,6 +750,7 @@ def validate_forms(models, full_catalog=False):
         validate_preview_scale(r)
         validate_inline_displacement(r)
         validate_fur_coverage(r)
+        validate_godot_skin8(r)
         validate_motion_upgrade(r)
         validate_emission_inheritance(r.get("mods", []))
         for mode in r.get("mods", []):
@@ -895,6 +897,7 @@ def row(root, r):
         )
         print("  verified", mode["title"], len(show), "show", len(hide), "hide")
     validate_mode_pairs(r.get("mods", []))
+    validate_godot_skin8(r, root)
     if "rootMotion" in r:
         x = r["rootMotion"]
         q = asset(root, x, max_bytes=20 * 1024 * 1024)

@@ -17,9 +17,9 @@
       "iconSize": 261403,
       "iconSha": "1c987f9656baae21d454222c7ab37f72d35306c36087fdf17518b813144c0a65",
       "releaseTag": "alatreon-mhstudio-2026-12-25",
-      "file": "Alatreon_Native_All_Actions_SurfaceFixed.glb",
+      "file": "Alatreon_Native_All_Actions_OriginalSkin4.glb",
       "size": 241774264,
-      "sha": "0a645b39934fa35a1c52bfbf76bf3e0b18eff0a443520a5318405a589253119f",
+      "sha": "0563684650bc36688140672b770ebf7c2dbe16e5da7453c5cfbe1be4a34f422f",
       "ambientLux": 38000,
       "cameraAnchor": "B000_fn0",
       "cameraFollowDefault": false,
@@ -195,10 +195,10 @@
           "id": "mesh",
           "title": "龙缝模式",
           "releaseTag": "alatreon-mhstudio-2026-12-25",
-          "file": "Alatreon_Native_Variant_WeightFixed.glb",
+          "file": "Alatreon_Native_Variant_OriginalSkin4.glb",
           "size": 69322684,
-          "sha": "8d936ce7864be3bc073079663175ecb91f1fbfec46d1d4f40c2b335f104933ed",
-          "baseSha": "0a645b39934fa35a1c52bfbf76bf3e0b18eff0a443520a5318405a589253119f",
+          "sha": "0a7975165f06c64fa5fe17c9f5d31335c7e9fd3295e045bfee4679115a1570ba",
+          "baseSha": "0563684650bc36688140672b770ebf7c2dbe16e5da7453c5cfbe1be4a34f422f",
           "defaultEnabled": false,
           "disableEmissive": true,
           "hideNodes": [
@@ -225,10 +225,10 @@
           "id": "alatreon-fire",
           "title": "火属性活性",
           "releaseTag": "alatreon-mhstudio-2026-12-25",
-          "file": "Alatreon_Native_FireActive_TangentFixed.glb",
+          "file": "Alatreon_Native_FireActive_OriginalSkin4.glb",
           "size": 130888952,
-          "sha": "81132014b380283d0ceb3f1ccde5d34012ddc3b2d15ea41a59f9ef57f82d77c2",
-          "baseSha": "0a645b39934fa35a1c52bfbf76bf3e0b18eff0a443520a5318405a589253119f",
+          "sha": "e79c2f66a60e6cb037db66d9b165857295175aff0e21383ceacb14f1197b6558",
+          "baseSha": "0563684650bc36688140672b770ebf7c2dbe16e5da7453c5cfbe1be4a34f422f",
           "defaultEnabled": false,
           "exclusiveGroup": "element",
           "hideNodes": [
@@ -366,10 +366,10 @@
           "id": "alatreon-ice",
           "title": "冰属性活性",
           "releaseTag": "alatreon-mhstudio-2026-12-25",
-          "file": "Alatreon_Native_IceActive_TangentFixed.glb",
+          "file": "Alatreon_Native_IceActive_OriginalSkin4.glb",
           "size": 132934424,
-          "sha": "7deb7e73d46ee529a86e391e040f596491661f8a3c23f01d1cfd4cba3e8e5b7d",
-          "baseSha": "0a645b39934fa35a1c52bfbf76bf3e0b18eff0a443520a5318405a589253119f",
+          "sha": "2b314d95aafa7788cae599826733f234b1e6c78bd29e13e2ea2231dcad55b769",
+          "baseSha": "0563684650bc36688140672b770ebf7c2dbe16e5da7453c5cfbe1be4a34f422f",
           "defaultEnabled": false,
           "exclusiveGroup": "element",
           "hideNodes": [
@@ -507,10 +507,10 @@
           "id": "alatreon-dragon",
           "title": "龙属性活性",
           "releaseTag": "alatreon-mhstudio-2026-12-25",
-          "file": "Alatreon_Native_DragonActive_TangentFixed.glb",
+          "file": "Alatreon_Native_DragonActive_OriginalSkin4.glb",
           "size": 133266272,
-          "sha": "1dbfe7bf004fb30732c863e53cfd319d333dd5ac9bf1f495e16be3b4ecaf902b",
-          "baseSha": "0a645b39934fa35a1c52bfbf76bf3e0b18eff0a443520a5318405a589253119f",
+          "sha": "31a33626d6dc0ab701e3c8446537c55af61731e7bf38e79145bb97577ccb10f9",
+          "baseSha": "0563684650bc36688140672b770ebf7c2dbe16e5da7453c5cfbe1be4a34f422f",
           "defaultEnabled": false,
           "exclusiveGroup": "element",
           "hideNodes": [
@@ -644,7 +644,72 @@
             "DragonMesh_019"
           ]
         }
-      ]
+      ],
+      "godotSkin8": {
+        "schema": 1,
+        "assets": [
+          {
+            "sourceSha": "0563684650bc36688140672b770ebf7c2dbe16e5da7453c5cfbe1be4a34f422f",
+            "sourceSize": 241774264,
+            "sidecar": {
+              "file": "Alatreon_Native_All_Actions_OriginalSkin8.vsk8",
+              "size": 321394,
+              "sha": "d24a350e2b801293fc91d451f8519064fa9a8707a25fc1863ec585a5d454a049",
+              "releaseTag": "alatreon-mhstudio-2026-12-25"
+            },
+            "targetSha": "2ca82248a0feed72430292c676b5357207e365946cce0602f96e96d43f6c9515",
+            "targetSize": 244773216
+          },
+          {
+            "sourceSha": "0a7975165f06c64fa5fe17c9f5d31335c7e9fd3295e045bfee4679115a1570ba",
+            "sourceSize": 69322684,
+            "sidecar": {
+              "file": "Alatreon_Native_Variant_OriginalSkin8.vsk8",
+              "size": 248373,
+              "sha": "7f2729d18c9d2d7c15d6c472a23c08fd2a935fbf6926ab381f6e847e15d1d0cb",
+              "releaseTag": "alatreon-mhstudio-2026-12-25"
+            },
+            "targetSha": "37517bf8e7a9ed778b73b28f767b6600a89db9236660e73ba70864cbb68bed5a",
+            "targetSize": 71339900
+          },
+          {
+            "sourceSha": "e79c2f66a60e6cb037db66d9b165857295175aff0e21383ceacb14f1197b6558",
+            "sourceSize": 130888952,
+            "sidecar": {
+              "file": "Alatreon_Native_FireActive_OriginalSkin8.vsk8",
+              "size": 320866,
+              "sha": "25f7a51feeaf0a0dde9927296b08cbe40b9b4e29c0337c8cdb29e0e63745259b",
+              "releaseTag": "alatreon-mhstudio-2026-12-25"
+            },
+            "targetSha": "cbb15857f5a9a277787db9b6ed5195f4919a3be900eeeb4c69f3042b5db993a8",
+            "targetSize": 133869208
+          },
+          {
+            "sourceSha": "2b314d95aafa7788cae599826733f234b1e6c78bd29e13e2ea2231dcad55b769",
+            "sourceSize": 132934424,
+            "sidecar": {
+              "file": "Alatreon_Native_IceActive_OriginalSkin8.vsk8",
+              "size": 320849,
+              "sha": "33aeb0335cd51a7812699edca8bfcb7d369ec2d121b6f1e2cff3af67ef1c6b7e",
+              "releaseTag": "alatreon-mhstudio-2026-12-25"
+            },
+            "targetSha": "7a74fecfb1d10ecd18db39a42a1fdbfbfb8024f74c63347f3b6e2571f556b72e",
+            "targetSize": 135914680
+          },
+          {
+            "sourceSha": "31a33626d6dc0ab701e3c8446537c55af61731e7bf38e79145bb97577ccb10f9",
+            "sourceSize": 133266272,
+            "sidecar": {
+              "file": "Alatreon_Native_DragonActive_OriginalSkin8.vsk8",
+              "size": 320900,
+              "sha": "01ee996bfcdd6b35fef6192b66f68bac0e9664765be2a4b215499cae3ce5d93f",
+              "releaseTag": "alatreon-mhstudio-2026-12-25"
+            },
+            "targetSha": "00f38df42debc00a0265deb825e7f9fad49f04aa0d5eaa8567ec2292b666095c",
+            "targetSize": 136246528
+          }
+        ]
+      }
     }
   ]
 }

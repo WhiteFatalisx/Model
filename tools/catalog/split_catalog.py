@@ -7,6 +7,9 @@ from pathlib import Path
 import re
 import sys
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "monster-models"))
+from validate_godot_skin8 import validate_godot_skin8
+
 LIMIT = 512 * 1024
 KEYS = frozenset(
     "id em sourceId title nameEn nameJa game games species detail detailEn icon iconFile iconSha iconSize file size sha releaseTag pendingKey variantOf sourceFormPrimary".split()
@@ -169,6 +172,7 @@ def validate_models(rows):
             and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,79}", r["releaseTag"]),
             "release tag",
         )
+        validate_godot_skin8(r)
         need(ident not in ids and r["file"] not in files, "duplicate model identity or asset")
         ids.add(ident)
         files.add(r["file"])
