@@ -209,7 +209,7 @@
           "baseSha": "552a4f46726bd415f986e4b7d677491ae2df6e85a86d429d025f7d7f7b6e39e6",
           "defaultEnabled": false,
           "exclusiveGroup": "element",
-          "file": "Alatreon_MHStudio_FireActive.glb",
+          "file": "Alatreon_MHStudio_FireActive_Emission255.glb",
           "hideNodes": [
             "P001_Ch_EM050_Mt__2",
             "P002_Ch_EM050_Mt__2",
@@ -325,7 +325,7 @@
           ],
           "refraction": false,
           "releaseTag": "alatreon-mhstudio-2026-12-25",
-          "sha": "a9271c52bb55d9ccb865c8bbf9796fab106cd56c806bf106ea77fa14b4689fb9",
+          "sha": "cc67fa0d1aca4b827289daf48bcc64ab83e8849847dd7bb935fc9fb04a9dde47",
           "showNodes": [
             "FireMesh_001",
             "FireMesh_002",
@@ -343,14 +343,14 @@
             "FireMesh_018",
             "FireMesh_019"
           ],
-          "size": 109050932,
+          "size": 109050968,
           "title": "火属性活性"
         },
         {
           "baseSha": "552a4f46726bd415f986e4b7d677491ae2df6e85a86d429d025f7d7f7b6e39e6",
           "defaultEnabled": false,
           "exclusiveGroup": "element",
-          "file": "Alatreon_MHStudio_IceActive.glb",
+          "file": "Alatreon_MHStudio_IceActive_Emission255.glb",
           "hideNodes": [
             "P001_Ch_EM050_Mt__2",
             "P002_Ch_EM050_Mt__2",
@@ -466,7 +466,7 @@
           ],
           "refraction": false,
           "releaseTag": "alatreon-mhstudio-2026-12-25",
-          "sha": "727512596ab7577665a21599c659e904e1257db42d6072589faec9a0dc8a60d2",
+          "sha": "a072a936736934944b25be7dab49ef1ca48f951d69493d3d66841abe83e5ebf7",
           "showNodes": [
             "IceMesh_001",
             "IceMesh_002",
@@ -484,7 +484,7 @@
             "IceMesh_018",
             "IceMesh_019"
           ],
-          "size": 114560672,
+          "size": 114560704,
           "title": "冰属性活性"
         },
         {
@@ -496,7 +496,7 @@
             1
           ],
           "exclusiveGroup": "element",
-          "file": "Alatreon_MHStudio_DragonActive.glb",
+          "file": "Alatreon_MHStudio_DragonActive_Emission255.glb",
           "hideNodes": [
             "P001_Ch_EM050_Mt__2",
             "P002_Ch_EM050_Mt__2",
@@ -612,7 +612,7 @@
           ],
           "refraction": false,
           "releaseTag": "alatreon-mhstudio-2026-12-25",
-          "sha": "6497159b94be1c0b85afbf3d4fa382f841c64c5c8ca777e6ea4a0db9051776c2",
+          "sha": "627512430235444dc86cb70a9e6fce6e2862e80d287218c9358b2399b295d8b5",
           "showNodes": [
             "DragonMesh_001",
             "DragonMesh_002",
@@ -630,7 +630,7 @@
             "DragonMesh_018",
             "DragonMesh_019"
           ],
-          "size": 108798724,
+          "size": 108798756,
           "title": "龙属性活性"
         }
       ]
