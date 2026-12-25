@@ -3,7 +3,7 @@
   "models": [
     {
       "id": "em050_00",
-      "sha": "3926de23c247eac14cf8624ab2b09f0eb675c172693b08812c608ba1c81e613a",
+      "sha": "9663adedbcf10b52db50e9103e4cbb6c739be458b7075da67e8f23b54e57f0b1",
       "ambientLux": 38000,
       "cameraAnchor": "B000_fn0",
       "cameraFollowDefault": false,
@@ -176,7 +176,7 @@
       "loopDefault": true,
       "mods": [
         {
-          "baseSha": "3926de23c247eac14cf8624ab2b09f0eb675c172693b08812c608ba1c81e613a",
+          "baseSha": "9663adedbcf10b52db50e9103e4cbb6c739be458b7075da67e8f23b54e57f0b1",
           "defaultEnabled": false,
           "disableEmissive": true,
           "file": "Alatreon_Native_Variant.glb",
@@ -206,7 +206,7 @@
           "title": "龙缝模式"
         },
         {
-          "baseSha": "3926de23c247eac14cf8624ab2b09f0eb675c172693b08812c608ba1c81e613a",
+          "baseSha": "9663adedbcf10b52db50e9103e4cbb6c739be458b7075da67e8f23b54e57f0b1",
           "defaultEnabled": false,
           "exclusiveGroup": "element",
           "file": "Alatreon_Native_FireActive_Glow.glb",
@@ -347,7 +347,7 @@
           "title": "火属性活性"
         },
         {
-          "baseSha": "3926de23c247eac14cf8624ab2b09f0eb675c172693b08812c608ba1c81e613a",
+          "baseSha": "9663adedbcf10b52db50e9103e4cbb6c739be458b7075da67e8f23b54e57f0b1",
           "defaultEnabled": false,
           "exclusiveGroup": "element",
           "file": "Alatreon_Native_IceActive_Glow.glb",
@@ -488,7 +488,7 @@
           "title": "冰属性活性"
         },
         {
-          "baseSha": "3926de23c247eac14cf8624ab2b09f0eb675c172693b08812c608ba1c81e613a",
+          "baseSha": "9663adedbcf10b52db50e9103e4cbb6c739be458b7075da67e8f23b54e57f0b1",
           "defaultEnabled": false,
           "exclusiveGroup": "element",
           "file": "Alatreon_Native_DragonActive_Glow.glb",
