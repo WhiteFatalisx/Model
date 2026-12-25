@@ -16,10 +16,10 @@
       "iconFile": "Alatreon_Icon.png",
       "iconSize": 261403,
       "iconSha": "1c987f9656baae21d454222c7ab37f72d35306c36087fdf17518b813144c0a65",
-      "releaseTag": "elder-models-2026-12-22",
-      "file": "Alatreon_All_Actions_Intact.glb",
-      "size": 156564680,
-      "sha": "b31f46aad5e1ee9b39df66ce44fcd9a5646a8d27c0c3aa456e9d31372a658305"
+      "releaseTag": "alatreon-mhstudio-2026-12-25",
+      "file": "Alatreon_MHStudio_All_Actions.glb",
+      "size": 222015208,
+      "sha": "552a4f46726bd415f986e4b7d677491ae2df6e85a86d429d025f7d7f7b6e39e6"
     }
   ]
 }

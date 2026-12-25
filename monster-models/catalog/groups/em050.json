@@ -16,28 +16,28 @@
       "iconFile": "Alatreon_Icon.png",
       "iconSize": 261403,
       "iconSha": "1c987f9656baae21d454222c7ab37f72d35306c36087fdf17518b813144c0a65",
-      "releaseTag": "elder-models-2026-12-22",
-      "file": "Alatreon_All_Actions_Intact.glb",
-      "size": 156564680,
-      "sha": "b31f46aad5e1ee9b39df66ce44fcd9a5646a8d27c0c3aa456e9d31372a658305",
+      "releaseTag": "alatreon-mhstudio-2026-12-25",
+      "file": "Alatreon_MHStudio_All_Actions.glb",
+      "size": 222015208,
+      "sha": "552a4f46726bd415f986e4b7d677491ae2df6e85a86d429d025f7d7f7b6e39e6",
       "ambientLux": 38000,
-      "cameraAnchor": "MhBone_000",
+      "cameraAnchor": "B000_fn0",
       "cameraFollowDefault": false,
       "cameraFollowTargets": {
-        "body": "MhBone_002",
-        "head": "MhBone_003",
-        "leftArm": "MhBone_007",
-        "leftClaw": "MhBone_084",
-        "leftFoot": "MhBone_080",
-        "leftLeg": "MhBone_014",
-        "leftWing": "MhBone_023",
-        "neck": "MhBone_101",
-        "rightArm": "MhBone_011",
-        "rightClaw": "MhBone_094",
-        "rightFoot": "MhBone_090",
-        "rightLeg": "MhBone_018",
-        "rightWing": "MhBone_027",
-        "tail": "MhBone_143"
+        "body": "B002_fn2",
+        "head": "B008_fn3",
+        "leftArm": "B029_fn7",
+        "leftClaw": "B155_fn84",
+        "leftFoot": "B153_fn80",
+        "leftLeg": "B150_fn14",
+        "leftWing": "B093_fn23",
+        "neck": "B005_fn101",
+        "rightArm": "B043_fn11",
+        "rightClaw": "B145_fn94",
+        "rightFoot": "B139_fn90",
+        "rightLeg": "B136_fn18",
+        "rightWing": "B057_fn27",
+        "tail": "B166_fn143"
       },
       "cameraHome": [
         2.7,
@@ -64,7 +64,7 @@
           0.9228395,
           0.38492445
         ],
-        "node": "MhBone_003",
+        "node": "B008_fn3",
         "pitch": [
           -72,
           89
@@ -92,7 +92,7 @@
             0.95777597,
             0.28751512
           ],
-          "node": "MhBone_100",
+          "node": "B004_fn100",
           "pitch": [
             -86,
             5.9
@@ -120,7 +120,7 @@
             -0.23013042,
             0.97315499
           ],
-          "node": "MhBone_101",
+          "node": "B005_fn101",
           "pitch": [
             -71.5,
             16.2
@@ -148,7 +148,7 @@
             -0.52699334,
             0.84908168
           ],
-          "node": "MhBone_102",
+          "node": "B006_fn102",
           "pitch": [
             -13.9,
             76.9
@@ -176,7 +176,7 @@
             0.42678541,
             0.90421313
           ],
-          "node": "MhBone_103",
+          "node": "B007_fn103",
           "pitch": [
             -22.7,
             71.9
@@ -194,21 +194,22 @@
         {
           "id": "mesh",
           "title": "龙缝模式",
-          "releaseTag": "elder-models-2026-12-22",
-          "file": "Alatreon_Variant.glb",
-          "size": 27300488,
-          "sha": "994ef0fb47e68c4f6277b42b4561ea6c5dc770ef26ed8ff8a68cfd3646723297",
-          "baseSha": "b31f46aad5e1ee9b39df66ce44fcd9a5646a8d27c0c3aa456e9d31372a658305",
+          "releaseTag": "alatreon-mhstudio-2026-12-25",
+          "file": "Alatreon_MHStudio_Variant.glb",
+          "size": 55973816,
+          "sha": "ed9118c1c9373c77c5263f43cdc8a2ff37e0e687f149b77d1868a56fcc6a0c38",
+          "baseSha": "552a4f46726bd415f986e4b7d677491ae2df6e85a86d429d025f7d7f7b6e39e6",
           "defaultEnabled": false,
+          "disableEmissive": true,
           "hideNodes": [
-            "LOD_0_Group_0_Sub_0__Ch_EM050_Mt__2"
+            "P007_Ch_EM050_Mt__2"
           ],
           "jointCount": 185,
           "kind": "mesh",
           "meshPriority": 100,
           "meshReplacements": [
             {
-              "base": "LOD_0_Group_0_Sub_0__Ch_EM050_Mt__2",
+              "base": "P007_Ch_EM050_Mt__2",
               "show": [
                 "VariantBody",
                 "VariantPart"
@@ -223,293 +224,293 @@
         {
           "id": "alatreon-fire",
           "title": "火属性活性",
-          "releaseTag": "elder-models-2026-12-22",
-          "file": "Alatreon_FireActive.glb",
-          "size": 42599900,
-          "sha": "7936a3d5cbdd9068e40ce637bd5dca47c6102e3543d00119784bb8b5451229af",
-          "baseSha": "b31f46aad5e1ee9b39df66ce44fcd9a5646a8d27c0c3aa456e9d31372a658305",
+          "releaseTag": "alatreon-mhstudio-2026-12-25",
+          "file": "Alatreon_MHStudio_FireActive.glb",
+          "size": 109050932,
+          "sha": "a9271c52bb55d9ccb865c8bbf9796fab106cd56c806bf106ea77fa14b4689fb9",
+          "baseSha": "552a4f46726bd415f986e4b7d677491ae2df6e85a86d429d025f7d7f7b6e39e6",
           "defaultEnabled": false,
           "exclusiveGroup": "element",
           "hideNodes": [
-            "LOD_0_Group_0_Sub_0__Ch_EM050_Mt__2",
-            "LOD_0_Group_0_Sub_1__Ch_EM050_Mt__3",
-            "LOD_0_Group_0_Sub_2__Ch_EM050_Mt__3",
-            "LOD_0_Group_0_Sub_3__Ch_EM050_Mt__3",
-            "LOD_0_Group_0_Sub_4__Ch_EM050_Mt__3",
-            "LOD_0_Group_0_Sub_5__Ch_EM050_Mt__3",
-            "LOD_0_Group_0_Sub_6__Ch_EM050_Mt__3",
-            "LOD_0_Group_0_Sub_7__Ch_EM050_Mt__3",
-            "LOD_0_Group_0_Sub_8__Ch_EM050_Mt__3",
-            "LOD_0_Group_0_Sub_9__Ch_EM050_Mt__3",
-            "LOD_0_Group_100_Sub_0__Ch_EM050_Mt__2",
-            "LOD_0_Group_100_Sub_1__Ch_EM050_Mt__3",
-            "LOD_0_Group_101_Sub_0__Ch_EM050_Mt__2",
-            "LOD_0_Group_102_Sub_0__Ch_EM050_Mt__2",
-            "LOD_0_Group_103_Sub_0__Ch_EM050_Mt__3"
+            "P001_Ch_EM050_Mt__2",
+            "P002_Ch_EM050_Mt__2",
+            "P003_Ch_EM050_Mt__2",
+            "P007_Ch_EM050_Mt__2",
+            "P009_Ch_EM050_Mt__3",
+            "P010_Ch_EM050_Mt__3",
+            "P011_Ch_EM050_Mt__3",
+            "P012_Ch_EM050_Mt__3",
+            "P013_Ch_EM050_Mt__3",
+            "P014_Ch_EM050_Mt__3",
+            "P015_Ch_EM050_Mt__3",
+            "P016_Ch_EM050_Mt__3",
+            "P017_Ch_EM050_Mt__3",
+            "P018_Ch_EM050_Mt__3",
+            "P019_Ch_EM050_Mt__3"
           ],
           "jointCount": 185,
           "kind": "mesh",
           "meshPriority": 10,
           "meshReplacements": [
             {
-              "base": "LOD_0_Group_0_Sub_0__Ch_EM050_Mt__2",
+              "base": "P001_Ch_EM050_Mt__2",
               "show": [
-                "ElementMesh_00"
+                "FireMesh_001"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_1__Ch_EM050_Mt__3",
+              "base": "P002_Ch_EM050_Mt__2",
               "show": [
-                "ElementMesh_01"
+                "FireMesh_002"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_2__Ch_EM050_Mt__3",
+              "base": "P003_Ch_EM050_Mt__2",
               "show": [
-                "ElementMesh_02"
+                "FireMesh_003"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_3__Ch_EM050_Mt__3",
+              "base": "P007_Ch_EM050_Mt__2",
               "show": [
-                "ElementMesh_03"
+                "FireMesh_007"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_4__Ch_EM050_Mt__3",
+              "base": "P009_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_04"
+                "FireMesh_009"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_5__Ch_EM050_Mt__3",
+              "base": "P010_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_05"
+                "FireMesh_010"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_6__Ch_EM050_Mt__3",
+              "base": "P011_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_06"
+                "FireMesh_011"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_7__Ch_EM050_Mt__3",
+              "base": "P012_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_07"
+                "FireMesh_012"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_8__Ch_EM050_Mt__3",
+              "base": "P013_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_08"
+                "FireMesh_013"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_9__Ch_EM050_Mt__3",
+              "base": "P014_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_09"
+                "FireMesh_014"
               ]
             },
             {
-              "base": "LOD_0_Group_100_Sub_0__Ch_EM050_Mt__2",
+              "base": "P015_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_10"
+                "FireMesh_015"
               ]
             },
             {
-              "base": "LOD_0_Group_100_Sub_1__Ch_EM050_Mt__3",
+              "base": "P016_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_11"
+                "FireMesh_016"
               ]
             },
             {
-              "base": "LOD_0_Group_101_Sub_0__Ch_EM050_Mt__2",
+              "base": "P017_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_12"
+                "FireMesh_017"
               ]
             },
             {
-              "base": "LOD_0_Group_102_Sub_0__Ch_EM050_Mt__2",
+              "base": "P018_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_13"
+                "FireMesh_018"
               ]
             },
             {
-              "base": "LOD_0_Group_103_Sub_0__Ch_EM050_Mt__3",
+              "base": "P019_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_14"
+                "FireMesh_019"
               ]
             }
           ],
           "refraction": false,
           "showNodes": [
-            "ElementMesh_00",
-            "ElementMesh_01",
-            "ElementMesh_02",
-            "ElementMesh_03",
-            "ElementMesh_04",
-            "ElementMesh_05",
-            "ElementMesh_06",
-            "ElementMesh_07",
-            "ElementMesh_08",
-            "ElementMesh_09",
-            "ElementMesh_10",
-            "ElementMesh_11",
-            "ElementMesh_12",
-            "ElementMesh_13",
-            "ElementMesh_14"
+            "FireMesh_001",
+            "FireMesh_002",
+            "FireMesh_003",
+            "FireMesh_007",
+            "FireMesh_009",
+            "FireMesh_010",
+            "FireMesh_011",
+            "FireMesh_012",
+            "FireMesh_013",
+            "FireMesh_014",
+            "FireMesh_015",
+            "FireMesh_016",
+            "FireMesh_017",
+            "FireMesh_018",
+            "FireMesh_019"
           ]
         },
         {
           "id": "alatreon-ice",
           "title": "冰属性活性",
-          "releaseTag": "elder-models-2026-12-22",
-          "file": "Alatreon_IceActive.glb",
-          "size": 47098288,
-          "sha": "79433f5deebbc7f02938a8b558d7a70924437c69cbeb9c61201d0ebc2b37ea47",
-          "baseSha": "b31f46aad5e1ee9b39df66ce44fcd9a5646a8d27c0c3aa456e9d31372a658305",
+          "releaseTag": "alatreon-mhstudio-2026-12-25",
+          "file": "Alatreon_MHStudio_IceActive.glb",
+          "size": 114560672,
+          "sha": "727512596ab7577665a21599c659e904e1257db42d6072589faec9a0dc8a60d2",
+          "baseSha": "552a4f46726bd415f986e4b7d677491ae2df6e85a86d429d025f7d7f7b6e39e6",
           "defaultEnabled": false,
           "exclusiveGroup": "element",
           "hideNodes": [
-            "LOD_0_Group_0_Sub_0__Ch_EM050_Mt__2",
-            "LOD_0_Group_0_Sub_1__Ch_EM050_Mt__3",
-            "LOD_0_Group_0_Sub_2__Ch_EM050_Mt__3",
-            "LOD_0_Group_0_Sub_3__Ch_EM050_Mt__3",
-            "LOD_0_Group_0_Sub_4__Ch_EM050_Mt__3",
-            "LOD_0_Group_0_Sub_5__Ch_EM050_Mt__3",
-            "LOD_0_Group_0_Sub_6__Ch_EM050_Mt__3",
-            "LOD_0_Group_0_Sub_7__Ch_EM050_Mt__3",
-            "LOD_0_Group_0_Sub_8__Ch_EM050_Mt__3",
-            "LOD_0_Group_0_Sub_9__Ch_EM050_Mt__3",
-            "LOD_0_Group_100_Sub_0__Ch_EM050_Mt__2",
-            "LOD_0_Group_100_Sub_1__Ch_EM050_Mt__3",
-            "LOD_0_Group_101_Sub_0__Ch_EM050_Mt__2",
-            "LOD_0_Group_102_Sub_0__Ch_EM050_Mt__2",
-            "LOD_0_Group_103_Sub_0__Ch_EM050_Mt__3"
+            "P001_Ch_EM050_Mt__2",
+            "P002_Ch_EM050_Mt__2",
+            "P003_Ch_EM050_Mt__2",
+            "P007_Ch_EM050_Mt__2",
+            "P009_Ch_EM050_Mt__3",
+            "P010_Ch_EM050_Mt__3",
+            "P011_Ch_EM050_Mt__3",
+            "P012_Ch_EM050_Mt__3",
+            "P013_Ch_EM050_Mt__3",
+            "P014_Ch_EM050_Mt__3",
+            "P015_Ch_EM050_Mt__3",
+            "P016_Ch_EM050_Mt__3",
+            "P017_Ch_EM050_Mt__3",
+            "P018_Ch_EM050_Mt__3",
+            "P019_Ch_EM050_Mt__3"
           ],
           "jointCount": 185,
           "kind": "mesh",
           "meshPriority": 10,
           "meshReplacements": [
             {
-              "base": "LOD_0_Group_0_Sub_0__Ch_EM050_Mt__2",
+              "base": "P001_Ch_EM050_Mt__2",
               "show": [
-                "ElementMesh_00"
+                "IceMesh_001"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_1__Ch_EM050_Mt__3",
+              "base": "P002_Ch_EM050_Mt__2",
               "show": [
-                "ElementMesh_01"
+                "IceMesh_002"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_2__Ch_EM050_Mt__3",
+              "base": "P003_Ch_EM050_Mt__2",
               "show": [
-                "ElementMesh_02"
+                "IceMesh_003"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_3__Ch_EM050_Mt__3",
+              "base": "P007_Ch_EM050_Mt__2",
               "show": [
-                "ElementMesh_03"
+                "IceMesh_007"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_4__Ch_EM050_Mt__3",
+              "base": "P009_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_04"
+                "IceMesh_009"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_5__Ch_EM050_Mt__3",
+              "base": "P010_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_05"
+                "IceMesh_010"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_6__Ch_EM050_Mt__3",
+              "base": "P011_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_06"
+                "IceMesh_011"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_7__Ch_EM050_Mt__3",
+              "base": "P012_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_07"
+                "IceMesh_012"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_8__Ch_EM050_Mt__3",
+              "base": "P013_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_08"
+                "IceMesh_013"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_9__Ch_EM050_Mt__3",
+              "base": "P014_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_09"
+                "IceMesh_014"
               ]
             },
             {
-              "base": "LOD_0_Group_100_Sub_0__Ch_EM050_Mt__2",
+              "base": "P015_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_10"
+                "IceMesh_015"
               ]
             },
             {
-              "base": "LOD_0_Group_100_Sub_1__Ch_EM050_Mt__3",
+              "base": "P016_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_11"
+                "IceMesh_016"
               ]
             },
             {
-              "base": "LOD_0_Group_101_Sub_0__Ch_EM050_Mt__2",
+              "base": "P017_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_12"
+                "IceMesh_017"
               ]
             },
             {
-              "base": "LOD_0_Group_102_Sub_0__Ch_EM050_Mt__2",
+              "base": "P018_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_13"
+                "IceMesh_018"
               ]
             },
             {
-              "base": "LOD_0_Group_103_Sub_0__Ch_EM050_Mt__3",
+              "base": "P019_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_14"
+                "IceMesh_019"
               ]
             }
           ],
           "refraction": false,
           "showNodes": [
-            "ElementMesh_00",
-            "ElementMesh_01",
-            "ElementMesh_02",
-            "ElementMesh_03",
-            "ElementMesh_04",
-            "ElementMesh_05",
-            "ElementMesh_06",
-            "ElementMesh_07",
-            "ElementMesh_08",
-            "ElementMesh_09",
-            "ElementMesh_10",
-            "ElementMesh_11",
-            "ElementMesh_12",
-            "ElementMesh_13",
-            "ElementMesh_14"
+            "IceMesh_001",
+            "IceMesh_002",
+            "IceMesh_003",
+            "IceMesh_007",
+            "IceMesh_009",
+            "IceMesh_010",
+            "IceMesh_011",
+            "IceMesh_012",
+            "IceMesh_013",
+            "IceMesh_014",
+            "IceMesh_015",
+            "IceMesh_016",
+            "IceMesh_017",
+            "IceMesh_018",
+            "IceMesh_019"
           ]
         },
         {
           "id": "alatreon-dragon",
           "title": "龙属性活性",
-          "releaseTag": "elder-models-2026-12-22",
-          "file": "Alatreon_DragonActive.glb",
-          "size": 42347632,
-          "sha": "3302068fda42443b61dcf0de4aec9ac9ba0e2a32b9a47b177d8bc20b4b694d4b",
-          "baseSha": "b31f46aad5e1ee9b39df66ce44fcd9a5646a8d27c0c3aa456e9d31372a658305",
+          "releaseTag": "alatreon-mhstudio-2026-12-25",
+          "file": "Alatreon_MHStudio_DragonActive.glb",
+          "size": 108798724,
+          "sha": "6497159b94be1c0b85afbf3d4fa382f841c64c5c8ca777e6ea4a0db9051776c2",
+          "baseSha": "552a4f46726bd415f986e4b7d677491ae2df6e85a86d429d025f7d7f7b6e39e6",
           "defaultEnabled": false,
           "emissiveTint": [
             0.72,
@@ -518,134 +519,134 @@
           ],
           "exclusiveGroup": "element",
           "hideNodes": [
-            "LOD_0_Group_0_Sub_0__Ch_EM050_Mt__2",
-            "LOD_0_Group_0_Sub_1__Ch_EM050_Mt__3",
-            "LOD_0_Group_0_Sub_2__Ch_EM050_Mt__3",
-            "LOD_0_Group_0_Sub_3__Ch_EM050_Mt__3",
-            "LOD_0_Group_0_Sub_4__Ch_EM050_Mt__3",
-            "LOD_0_Group_0_Sub_5__Ch_EM050_Mt__3",
-            "LOD_0_Group_0_Sub_6__Ch_EM050_Mt__3",
-            "LOD_0_Group_0_Sub_7__Ch_EM050_Mt__3",
-            "LOD_0_Group_0_Sub_8__Ch_EM050_Mt__3",
-            "LOD_0_Group_0_Sub_9__Ch_EM050_Mt__3",
-            "LOD_0_Group_100_Sub_0__Ch_EM050_Mt__2",
-            "LOD_0_Group_100_Sub_1__Ch_EM050_Mt__3",
-            "LOD_0_Group_101_Sub_0__Ch_EM050_Mt__2",
-            "LOD_0_Group_102_Sub_0__Ch_EM050_Mt__2",
-            "LOD_0_Group_103_Sub_0__Ch_EM050_Mt__3"
+            "P001_Ch_EM050_Mt__2",
+            "P002_Ch_EM050_Mt__2",
+            "P003_Ch_EM050_Mt__2",
+            "P007_Ch_EM050_Mt__2",
+            "P009_Ch_EM050_Mt__3",
+            "P010_Ch_EM050_Mt__3",
+            "P011_Ch_EM050_Mt__3",
+            "P012_Ch_EM050_Mt__3",
+            "P013_Ch_EM050_Mt__3",
+            "P014_Ch_EM050_Mt__3",
+            "P015_Ch_EM050_Mt__3",
+            "P016_Ch_EM050_Mt__3",
+            "P017_Ch_EM050_Mt__3",
+            "P018_Ch_EM050_Mt__3",
+            "P019_Ch_EM050_Mt__3"
           ],
           "jointCount": 185,
           "kind": "mesh",
           "meshPriority": 10,
           "meshReplacements": [
             {
-              "base": "LOD_0_Group_0_Sub_0__Ch_EM050_Mt__2",
+              "base": "P001_Ch_EM050_Mt__2",
               "show": [
-                "ElementMesh_00"
+                "DragonMesh_001"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_1__Ch_EM050_Mt__3",
+              "base": "P002_Ch_EM050_Mt__2",
               "show": [
-                "ElementMesh_01"
+                "DragonMesh_002"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_2__Ch_EM050_Mt__3",
+              "base": "P003_Ch_EM050_Mt__2",
               "show": [
-                "ElementMesh_02"
+                "DragonMesh_003"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_3__Ch_EM050_Mt__3",
+              "base": "P007_Ch_EM050_Mt__2",
               "show": [
-                "ElementMesh_03"
+                "DragonMesh_007"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_4__Ch_EM050_Mt__3",
+              "base": "P009_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_04"
+                "DragonMesh_009"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_5__Ch_EM050_Mt__3",
+              "base": "P010_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_05"
+                "DragonMesh_010"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_6__Ch_EM050_Mt__3",
+              "base": "P011_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_06"
+                "DragonMesh_011"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_7__Ch_EM050_Mt__3",
+              "base": "P012_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_07"
+                "DragonMesh_012"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_8__Ch_EM050_Mt__3",
+              "base": "P013_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_08"
+                "DragonMesh_013"
               ]
             },
             {
-              "base": "LOD_0_Group_0_Sub_9__Ch_EM050_Mt__3",
+              "base": "P014_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_09"
+                "DragonMesh_014"
               ]
             },
             {
-              "base": "LOD_0_Group_100_Sub_0__Ch_EM050_Mt__2",
+              "base": "P015_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_10"
+                "DragonMesh_015"
               ]
             },
             {
-              "base": "LOD_0_Group_100_Sub_1__Ch_EM050_Mt__3",
+              "base": "P016_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_11"
+                "DragonMesh_016"
               ]
             },
             {
-              "base": "LOD_0_Group_101_Sub_0__Ch_EM050_Mt__2",
+              "base": "P017_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_12"
+                "DragonMesh_017"
               ]
             },
             {
-              "base": "LOD_0_Group_102_Sub_0__Ch_EM050_Mt__2",
+              "base": "P018_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_13"
+                "DragonMesh_018"
               ]
             },
             {
-              "base": "LOD_0_Group_103_Sub_0__Ch_EM050_Mt__3",
+              "base": "P019_Ch_EM050_Mt__3",
               "show": [
-                "ElementMesh_14"
+                "DragonMesh_019"
               ]
             }
           ],
           "refraction": false,
           "showNodes": [
-            "ElementMesh_00",
-            "ElementMesh_01",
-            "ElementMesh_02",
-            "ElementMesh_03",
-            "ElementMesh_04",
-            "ElementMesh_05",
-            "ElementMesh_06",
-            "ElementMesh_07",
-            "ElementMesh_08",
-            "ElementMesh_09",
-            "ElementMesh_10",
-            "ElementMesh_11",
-            "ElementMesh_12",
-            "ElementMesh_13",
-            "ElementMesh_14"
+            "DragonMesh_001",
+            "DragonMesh_002",
+            "DragonMesh_003",
+            "DragonMesh_007",
+            "DragonMesh_009",
+            "DragonMesh_010",
+            "DragonMesh_011",
+            "DragonMesh_012",
+            "DragonMesh_013",
+            "DragonMesh_014",
+            "DragonMesh_015",
+            "DragonMesh_016",
+            "DragonMesh_017",
+            "DragonMesh_018",
+            "DragonMesh_019"
           ]
         }
       ]
