@@ -17,9 +17,9 @@
       "iconSize": 141639,
       "iconSha": "fe92a76db4389d44d238a1065150ca81e28b2346fae7c7f20c9d01b7e8e04592",
       "releaseTag": "nergigante-world-2026-12-22",
-      "file": "Nergigante_All_Actions_FilamentFix.glb",
-      "size": 107152844,
-      "sha": "f43ec6e4fa5dcad2e09b6d428f637a7214de59b9355c7562fc8078c135d34162"
+      "file": "Nergigante_All_Actions_EyeReflection.glb",
+      "size": 107202636,
+      "sha": "37b788a42e368d2aaa0992f018fbc49087af6cf360c71fee75122a64764d71ad"
     },
     {
       "id": "em103_05",
@@ -38,9 +38,9 @@
       "iconSize": 102092,
       "iconSha": "036471ed301763c16fd4e45e62c2bca88f865c9a6eae6d6fbb301cba2e252dc4",
       "releaseTag": "ruinernergigante-mesh-rig-2026-12-22",
-      "file": "RuinerNergigante_All_Actions_SteelSpikes.glb",
-      "size": 144095512,
-      "sha": "2d4393eb68d6adaff69f7ed1d1f37c6cf1a961e7ab1880a8d98ea48ccd7d9007"
+      "file": "RuinerNergigante_All_Actions_EyeReflection.glb",
+      "size": 144145308,
+      "sha": "8a7d90744bb7b5e16068653742dd07b5424f18bd65cc0f40e9cb9b925e45099c"
     }
   ]
 }
