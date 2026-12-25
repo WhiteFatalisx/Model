@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em096_00",
+      "em": "em096",
+      "title": "风神龙",
+      "nameEn": "Wind Serpent Ibushi",
+      "nameJa": "イブシマキヒコ",
+      "game": "怪物猎人：崛起",
+      "games": [
+        "怪物猎人：崛起"
+      ],
+      "species": "古龙种",
+      "detail": "完整体 · 223 个原版动作",
+      "detailEn": "Intact model · 223 original motion clips",
+      "iconFile": "em096_00_icon.png",
+      "iconSize": 141357,
+      "iconSha": "5f45e9907158ac11b72b55016be5884341a817036a8229f06e320742d3b13878",
+      "releaseTag": "wind-serpent-ibushi-rise-2026-12-25",
+      "file": "WindSerpentIbushi_Rise_All_Actions.glb",
+      "size": 23758672,
+      "sha": "d86a4a5ef08f06e196d30262c40c7a0bc6280d56cdb6c982c7559b722c3297bf"
+    }
+  ]
+}

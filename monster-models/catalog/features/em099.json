@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em099_00",
+      "sha": "2a8d4a174ee3652029dd30c850a925c7eeaecf23b02c9f3e553862dd09df1d71",
+      "ambientLux": 38000,
+      "cameraAnchor": "Cog",
+      "cameraFollowDefault": false,
+      "cameraFollowTargets": {
+        "body": "Spine_00",
+        "head": "Head_00",
+        "hip": "Cog",
+        "leftArm": "L_Arm_02",
+        "leftLeg": "L_Leg_01",
+        "neck": "Neck_01",
+        "rightArm": "R_Arm_02",
+        "rightLeg": "R_Leg_01",
+        "tail": "Tail_01"
+      },
+      "cameraHome": [
+        2.7,
+        1.2,
+        4.0
+      ],
+      "defaultAnimation": "MAIN | em099_00_01 | 0001 | em099_00_01001_Loop",
+      "displacementDefault": true,
+      "eyeVisibility": {
+        "baseSha": "2a8d4a174ee3652029dd30c850a925c7eeaecf23b02c9f3e553862dd09df1d71",
+        "blinkPattern": {
+          "closeMax": 0.2,
+          "closeMin": 0.1,
+          "index": 0,
+          "openMax": 3,
+          "openMin": 1
+        },
+        "clips": {
+          "MAIN | em099_00_03 | 0018 | em099_00_03018": [
+            [
+              374.0,
+              497.0
+            ]
+          ],
+          "MAIN | em099_00_03 | 0027 | em099_00_03027_Loop": [
+            [
+              0.0,
+              514.0
+            ]
+          ],
+          "MAIN | em099_00_03 | 0078 | em099_00_03078": [
+            [
+              391.0,
+              483.0
+            ]
+          ],
+          "MAIN | em099_00_03 | 0080 | em099_00_03080": [
+            [
+              240.0,
+              385.0
+            ]
+          ]
+        },
+        "closedNodes": [
+          "Group_90_Sub_0__body_tex"
+        ],
+        "openNodes": [
+          "Group_0_Sub_2__eyes_tex"
+        ],
+        "sourceFps": 60
+      },
+      "fillLux": 24000,
+      "hiddenNodes": [
+        "Group_90_Sub_0__body_tex"
+      ],
+      "inlineDisplacement": {
+        "baseSha": "2a8d4a174ee3652029dd30c850a925c7eeaecf23b02c9f3e553862dd09df1d71",
+        "nodes": [
+          "Root"
+        ]
+      },
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": []
+    },
+    {
+      "id": "em099_05",
+      "sha": "f40433511d01c240eb60a9b0e9121739f13f29e319d5612cdfa1d73d3fdd62bb",
+      "ambientLux": 38000,
+      "cameraAnchor": "Cog",
+      "cameraFollowDefault": false,
+      "cameraFollowTargets": {
+        "body": "Spine_00",
+        "head": "Head_00",
+        "hip": "Cog",
+        "leftArm": "L_Arm_02",
+        "leftLeg": "L_Leg_01",
+        "neck": "Neck_01",
+        "rightArm": "R_Arm_02",
+        "rightLeg": "R_Leg_01",
+        "tail": "Tail_01"
+      },
+      "cameraHome": [
+        2.7,
+        1.2,
+        4.0
+      ],
+      "defaultAnimation": "MAIN | em099_05_01 | 0001 | em099_00_01001_Loop",
+      "displacementDefault": true,
+      "eyeVisibility": {
+        "baseSha": "f40433511d01c240eb60a9b0e9121739f13f29e319d5612cdfa1d73d3fdd62bb",
+        "blinkPattern": {
+          "closeMax": 0.2,
+          "closeMin": 0.1,
+          "index": 0,
+          "openMax": 3,
+          "openMin": 1
+        },
+        "clips": {
+          "MAIN | em099_05_03 | 0018 | em099_00_03018": [
+            [
+              374.0,
+              497.0
+            ]
+          ],
+          "MAIN | em099_05_03 | 0027 | em099_00_03027_Loop": [
+            [
+              0.0,
+              514.0
+            ]
+          ],
+          "MAIN | em099_05_03 | 0078 | em099_00_03078": [
+            [
+              391.0,
+              483.0
+            ]
+          ],
+          "MAIN | em099_05_03 | 0080 | em099_00_03080": [
+            [
+              240.0,
+              385.0
+            ]
+          ]
+        },
+        "closedNodes": [
+          "Group_90_Sub_0__body_tex"
+        ],
+        "openNodes": [
+          "Group_0_Sub_2__eyes_tex"
+        ],
+        "sourceFps": 60
+      },
+      "fillLux": 24000,
+      "hiddenNodes": [
+        "Group_90_Sub_0__body_tex"
+      ],
+      "inlineDisplacement": {
+        "baseSha": "f40433511d01c240eb60a9b0e9121739f13f29e319d5612cdfa1d73d3fdd62bb",
+        "nodes": [
+          "Root"
+        ]
+      },
+      "keyLux": 55000,
+      "loopDefault": true,
+      "mods": []
+    }
+  ]
+}

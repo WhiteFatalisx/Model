@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em099_00",
+      "em": "em099",
+      "title": "雷神龙",
+      "nameEn": "Thunder Serpent Narwa",
+      "nameJa": "ナルハタタヒメ",
+      "game": "怪物猎人：崛起",
+      "games": [
+        "怪物猎人：崛起"
+      ],
+      "species": "古龙种",
+      "detail": "完整体 · 228 个原版动作",
+      "detailEn": "Intact model · 228 original motion clips",
+      "iconFile": "em099_00_icon.png",
+      "iconSize": 130726,
+      "iconSha": "5449037d3f43daa3dce765f2ff0ae7f5cbdfc8cda6845dd6702bbb616dc8de4e",
+      "releaseTag": "narwa-family-rise-2026-12-25",
+      "file": "ThunderSerpentNarwa_Rise_All_Actions.glb",
+      "size": 30607836,
+      "sha": "2a8d4a174ee3652029dd30c850a925c7eeaecf23b02c9f3e553862dd09df1d71"
+    },
+    {
+      "id": "em099_05",
+      "em": "em099",
+      "variantOf": "em099_00",
+      "title": "百龙渊源雷神龙",
+      "nameEn": "Narwa the Allmother",
+      "nameJa": "百竜ノ淵源ナルハタタヒメ",
+      "game": "怪物猎人：崛起",
+      "games": [
+        "怪物猎人：崛起"
+      ],
+      "species": "古龙种",
+      "detail": "完整体 · 297 个原版动作",
+      "detailEn": "Intact model · 297 original motion clips",
+      "iconFile": "em099_05_icon.png",
+      "iconSize": 119005,
+      "iconSha": "0eb0af80635611ea488e5d65479d9faa547d0f14efeff993991a4dc2b922ec38",
+      "releaseTag": "narwa-family-rise-2026-12-25",
+      "file": "NarwaTheAllmother_Rise_All_Actions.glb",
+      "size": 35337924,
+      "sha": "f40433511d01c240eb60a9b0e9121739f13f29e319d5612cdfa1d73d3fdd62bb"
+    }
+  ]
+}
