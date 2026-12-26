@@ -3,7 +3,7 @@
   "models": [
     {
       "id": "em124_00",
-      "sha": "285529f1fb0c86bd6fb4889254d3a8b29e78db5b2808e8243f5762b4964434d4",
+      "sha": "85d25ec264b48c027c3dbf7ff4e5819cb3295c4de7e9aec6063770c5a69583f1",
       "ambientLux": 38000,
       "cameraAnchor": "MhBone_000",
       "cameraFollowDefault": false,
@@ -193,7 +193,7 @@
       "loopDefault": true,
       "mods": [
         {
-          "baseSha": "285529f1fb0c86bd6fb4889254d3a8b29e78db5b2808e8243f5762b4964434d4",
+          "baseSha": "85d25ec264b48c027c3dbf7ff4e5819cb3295c4de7e9aec6063770c5a69583f1",
           "defaultEnabled": false,
           "file": "Velkhana_Mesh_Mode_V2.glb",
           "hideNodes": [
@@ -212,7 +212,7 @@
           "title": "龙缝模式"
         },
         {
-          "baseSha": "285529f1fb0c86bd6fb4889254d3a8b29e78db5b2808e8243f5762b4964434d4",
+          "baseSha": "85d25ec264b48c027c3dbf7ff4e5819cb3295c4de7e9aec6063770c5a69583f1",
           "defaultEnabled": false,
           "file": "Velkhana_IceArmor_User.glb",
           "hideNodes": [],
@@ -260,7 +260,7 @@
         }
       ],
       "previewScale": {
-        "baseSha": "285529f1fb0c86bd6fb4889254d3a8b29e78db5b2808e8243f5762b4964434d4",
+        "baseSha": "85d25ec264b48c027c3dbf7ff4e5819cb3295c4de7e9aec6063770c5a69583f1",
         "clips": [
           "MAIN | em124_05 | 0020",
           "MAIN | em124_05 | 0022",

@@ -3,7 +3,7 @@
   "models": [
     {
       "id": "em103_00",
-      "sha": "37b788a42e368d2aaa0992f018fbc49087af6cf360c71fee75122a64764d71ad",
+      "sha": "e7fb2d39ccef505fbdeceecf9d842f332a201c96e10cab58239f542bebbe23a4",
       "ambientLux": 38000,
       "cameraAnchor": "MhBone_000",
       "cameraFollowDefault": false,
@@ -123,7 +123,7 @@
     },
     {
       "id": "em103_05",
-      "sha": "8a7d90744bb7b5e16068653742dd07b5424f18bd65cc0f40e9cb9b925e45099c",
+      "sha": "4046eae49d76e32e988703d8ad1510937cdf31b6bbcf72fda51e95337563cd42",
       "cameraFollowTargets": {
         "body": "MhBone_002",
         "head": "MhBone_003",
@@ -230,7 +230,7 @@
       "hiddenNodes": [],
       "mods": [
         {
-          "baseSha": "8a7d90744bb7b5e16068653742dd07b5424f18bd65cc0f40e9cb9b925e45099c",
+          "baseSha": "4046eae49d76e32e988703d8ad1510937cdf31b6bbcf72fda51e95337563cd42",
           "defaultEnabled": false,
           "file": "RuinerNergigante_Desktop_Mesh.glb",
           "hideNodes": [

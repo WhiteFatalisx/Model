@@ -17,9 +17,9 @@
       "iconSize": 200089,
       "iconSha": "97433582589948415f5fbbc46b500207b3622ea2e01ce7da575f0b1f9296c72e",
       "releaseTag": "elder-models-2026-12-22",
-      "file": "Velkhana_All_Actions_Intact.glb",
-      "size": 148366420,
-      "sha": "285529f1fb0c86bd6fb4889254d3a8b29e78db5b2808e8243f5762b4964434d4",
+      "file": "Velkhana_WingAlpha.glb",
+      "size": 148366456,
+      "sha": "85d25ec264b48c027c3dbf7ff4e5819cb3295c4de7e9aec6063770c5a69583f1",
       "ambientLux": 38000,
       "cameraAnchor": "MhBone_000",
       "cameraFollowDefault": false,
@@ -215,7 +215,7 @@
           "file": "Velkhana_Mesh_Mode_V2.glb",
           "size": 67009640,
           "sha": "0a44d8ecdcf83fb85812f91b1f4cd2d7c83c232ee59523393056a1aac5e2f900",
-          "baseSha": "285529f1fb0c86bd6fb4889254d3a8b29e78db5b2808e8243f5762b4964434d4",
+          "baseSha": "85d25ec264b48c027c3dbf7ff4e5819cb3295c4de7e9aec6063770c5a69583f1",
           "defaultEnabled": false,
           "hideNodes": [
             "LOD_0_Group_0_Sub_4__Ch_EM024_Mt__2_body"
@@ -234,7 +234,7 @@
           "file": "Velkhana_IceArmor_User.glb",
           "size": 8417928,
           "sha": "e5d0a5e3b027eb85d1c1e038134d8c380f2522aefbf1dc4cea7d0df50ac7fa09",
-          "baseSha": "285529f1fb0c86bd6fb4889254d3a8b29e78db5b2808e8243f5762b4964434d4",
+          "baseSha": "85d25ec264b48c027c3dbf7ff4e5819cb3295c4de7e9aec6063770c5a69583f1",
           "defaultEnabled": false,
           "hideNodes": [],
           "jointCount": 157,
@@ -276,7 +276,7 @@
         }
       ],
       "previewScale": {
-        "baseSha": "285529f1fb0c86bd6fb4889254d3a8b29e78db5b2808e8243f5762b4964434d4",
+        "baseSha": "85d25ec264b48c027c3dbf7ff4e5819cb3295c4de7e9aec6063770c5a69583f1",
         "clips": [
           "MAIN | em124_05 | 0020",
           "MAIN | em124_05 | 0022",
