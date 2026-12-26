@@ -164,7 +164,7 @@
         {
           "baseSha": "4d986222c4f38db4e020fed110fbcbce5f7a35931d9d55241891f814f7eb22e2",
           "defaultEnabled": false,
-          "file": "Primordial_Malzeno_Bloodlust_EX3_OriginalIntact.glb",
+          "file": "Primordial_Malzeno_EX3_NativeColor.glb",
           "hideNodes": [
             "LOD_0_Group_0_Sub_0__em132_05_body_tex",
             "LOD_0_Group_0_Sub_1__em132_05_body_alpha",
@@ -177,7 +177,7 @@
           "kind": "mesh",
           "refraction": false,
           "releaseTag": "elder-models-2026-12-22",
-          "sha": "6dd75a76a824917afed5acb0a87c3884036af249f5c471cce087b7fe83bbc511",
+          "sha": "8c8a5060f677552f050eea638171ad61f03a8ce550bd96021f16337dcf174cad",
           "showNodes": [
             "EX3_LOD_0_Group_0_Sub_0__em132_05_body_tex",
             "EX3_LOD_0_Group_0_Sub_1__em132_05_body_alpha",
@@ -189,7 +189,7 @@
             "EX3_LOD_0_Group_2_Sub_1__em132_05_tigire",
             "EX3_LOD_0_Group_2_Sub_2__em132_05_hire_tex"
           ],
-          "size": 41310372,
+          "size": 74135444,
           "title": "血气蚀烈形态"
         }
       ]

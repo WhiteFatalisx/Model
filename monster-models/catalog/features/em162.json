@@ -3,7 +3,7 @@
   "models": [
     {
       "id": "em162_00",
-      "sha": "a6630883bb849fa88ff8cb60e65ca42ff7c4484a10afa7453e605208dbfb42d1",
+      "sha": "5bd6390f53d21814e1c37028b80f41c910a416078bc9bd23fb800287e5257a0e",
       "cameraFollowDefault": false,
       "defaultAnimation": "MAIN | em0162_00 | 0001 | em0162_00_001_Loop",
       "displacementDefault": true,
