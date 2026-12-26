@@ -3,7 +3,7 @@
   "models": [
     {
       "id": "em013_00",
-      "sha": "b194ac8d6d2b4572dd7ef3508211549a925594d6884e0e0b8348b84c300a2989",
+      "sha": "7def6b6cafd17d87688c7917ac6180177129266b6f4c2987430af3a94c101981",
       "ambientLux": 38000,
       "cameraAnchor": "MhBone_000",
       "cameraFollowDefault": false,
@@ -177,14 +177,14 @@
       "loopDefault": true,
       "mods": [
         {
-          "baseSha": "b194ac8d6d2b4572dd7ef3508211549a925594d6884e0e0b8348b84c300a2989",
+          "baseSha": "7def6b6cafd17d87688c7917ac6180177129266b6f4c2987430af3a94c101981",
           "defaultEnabled": false,
           "id": "eye",
           "kind": "legacyFatalisEye",
           "title": "烧龙模式"
         },
         {
-          "baseSha": "b194ac8d6d2b4572dd7ef3508211549a925594d6884e0e0b8348b84c300a2989",
+          "baseSha": "7def6b6cafd17d87688c7917ac6180177129266b6f4c2987430af3a94c101981",
           "defaultEnabled": false,
           "id": "mesh",
           "kind": "legacyFatalisMesh",
@@ -192,15 +192,15 @@
         }
       ],
       "motionUpgrade": {
-        "baseSha": "b194ac8d6d2b4572dd7ef3508211549a925594d6884e0e0b8348b84c300a2989",
-        "file": "Fatalis_Iceborne_All_Actions_Native.glb",
+        "baseSha": "7def6b6cafd17d87688c7917ac6180177129266b6f4c2987430af3a94c101981",
+        "file": "Fatalis_Iceborne_All_Actions_Native_FaceCutout.glb",
         "nodes": [
           "MHW_RootMotion",
           "MhBone_000"
         ],
         "releaseTag": "fatalis",
-        "sha": "8e42831b0174b4140ef182228d8045e392b9d0e699620011376f065325dd05d6",
-        "size": 230397868
+        "sha": "6445839fffbcf3ff6a6fb58e2001377f3e8cbbe5c5fe5aacd5bc2d3056bb0847",
+        "size": 238062600
       }
     }
   ]

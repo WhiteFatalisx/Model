@@ -27,9 +27,9 @@
       "sourceForms": [
         {
           "id": "ch07",
-          "sha": "5ac5dc2d2d130f10e6540ec20818f7496fa73f41f6b6f5c3e3122d7cdaf02295",
+          "sha": "ed66bd34252b1350e03d9ce497ee6c2f84808bd58c01540693d4c11c61acd304",
           "appearance": {
-            "baseSha": "5ac5dc2d2d130f10e6540ec20818f7496fa73f41f6b6f5c3e3122d7cdaf02295",
+            "baseSha": "ed66bd34252b1350e03d9ce497ee6c2f84808bd58c01540693d4c11c61acd304",
             "colours": [
               {
                 "id": "skin_r",
@@ -4506,7 +4506,7 @@
                       -2.7726273802965278e-08,
                       1.0000001792028277,
                       0,
-                      -5.9604644775390625e-08,
+                      -5.960464477539063e-08,
                       1.7131384209140288e-07,
                       -4.3147422301714755e-08,
                       1
@@ -5415,7 +5415,7 @@
                       1.580973705869254e-07,
                       1.0000001136571557,
                       0,
-                      5.9604644775390625e-08,
+                      5.960464477539063e-08,
                       4.8831568649765345e-08,
                       1.2882659528035134e-07,
                       1
@@ -5994,7 +5994,7 @@
                 "size": 70725332
               }
             ],
-            "baseSha": "5ac5dc2d2d130f10e6540ec20818f7496fa73f41f6b6f5c3e3122d7cdaf02295",
+            "baseSha": "ed66bd34252b1350e03d9ce497ee6c2f84808bd58c01540693d4c11c61acd304",
             "schema": 1,
             "sets": [
               {
@@ -6113,12 +6113,12 @@
             ]
           },
           "bodyConfiguration": {
-            "baseSha": "5ac5dc2d2d130f10e6540ec20818f7496fa73f41f6b6f5c3e3122d7cdaf02295",
-            "file": "Seikret_Body_Wardrobe_46e550588613.json",
+            "baseSha": "ed66bd34252b1350e03d9ce497ee6c2f84808bd58c01540693d4c11c61acd304",
+            "file": "Seikret_Body_Wardrobe_NativeFeatherUV.json",
             "releaseTag": "seikret-custom-v1",
             "schema": 1,
-            "sha": "46e550588613c9ef02e7bba66a9292e88fbc1ed3a2f0b5cbcee2d99182cefe1f",
-            "size": 467607
+            "sha": "d5f9a89615489478f42ec9859cc7a9b83c0de5d68b8219010458af12b4e71475",
+            "size": 467624
           },
           "cameraFollowTargets": {
             "body": "Chest",
