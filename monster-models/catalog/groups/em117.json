@@ -18,9 +18,9 @@
       "iconSize": 40582,
       "iconSha": "e98335999c2482b3a511d0feba3c5be158455baafe16318602b0ffffd91db521",
       "releaseTag": "kulve-taroth-world-2026-12-24",
-      "file": "KulveTaroth_All_Actions.glb",
-      "size": 120907712,
-      "sha": "559f44f3e019ed7ec6c9775334aa7e6c5b435bbf64c627e9f5b980ac5ce110ba",
+      "file": "KulveTaroth_All_Actions_GoldContour.glb",
+      "size": 128248448,
+      "sha": "8cb361ea58404f624819c69edebc69b45ea646b7f005d3325422904805940b7f",
       "ambientLux": 38000,
       "cameraAnchor": "MhBone_000",
       "cameraFollowDefault": false,
@@ -37,7 +37,7 @@
       "mods": [],
       "visibilityModes": [
         {
-          "baseSha": "559f44f3e019ed7ec6c9775334aa7e6c5b435bbf64c627e9f5b980ac5ce110ba",
+          "baseSha": "8cb361ea58404f624819c69edebc69b45ea646b7f005d3325422904805940b7f",
           "defaultEnabled": false,
           "hideNodes": [
             "LOD_0_Group_100_Sub_59__Ch_EM117_Mt__3",

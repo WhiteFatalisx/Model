@@ -3,7 +3,7 @@
   "models": [
     {
       "id": "em001_00",
-      "sha": "cd37558fb45fef9dd5106b03f564836e32a77748a8e71a506c7a8797c0529b98",
+      "sha": "7e6e467a97c16024697195543905d3aa607d48a37f7b0cee3cf32992c139d332",
       "ambientLux": 38000,
       "cameraAnchor": "MhBone_000",
       "cameraFollowDefault": false,
@@ -179,7 +179,7 @@
     },
     {
       "id": "em001_01",
-      "sha": "f537a555719f04f828e790d8fc7e80015ccbebf308949703f92c9e6ddeae64e7",
+      "sha": "f8df00887d1ab599d4e8121feb7d4bcc1601abeb826ad722730662423b685efb",
       "ambientLux": 38000,
       "cameraAnchor": "MhBone_000",
       "cameraFollowDefault": false,
@@ -355,7 +355,7 @@
     },
     {
       "id": "em001_02",
-      "sha": "b3dfc0f10829f7a307321580bd0443630b18898655cbf3272fe39848cfa10936",
+      "sha": "1a86b1835c08a1ab42eb9d492d4a511644c4950b1f91c7335b936c9b5ac01554",
       "ambientLux": 38000,
       "cameraAnchor": "MhBone_000",
       "cameraFollowDefault": false,

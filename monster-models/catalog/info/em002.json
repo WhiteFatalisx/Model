@@ -17,9 +17,9 @@
       "iconSize": 107986,
       "iconSha": "11d17d8559b0c8e93487aa7dd07e7dc55938cd4259a6467638841cad4b124092",
       "releaseTag": "rathalos-world-2026-12-22",
-      "file": "Rathalos_All_Actions.glb",
-      "size": 86607012,
-      "sha": "867f8bc08ef573408895075a1f4f52a03d56de359b8700fc00d4abb354898512"
+      "file": "Rathalos_All_Actions_WingContour.glb",
+      "size": 93445552,
+      "sha": "1e1af1db029396a39861841fee3ab6eb254d01d29799e8f03a27d2e6dbfb7912"
     },
     {
       "id": "em002_01",
@@ -38,9 +38,9 @@
       "iconSize": 108766,
       "iconSha": "bc3fbd5ff91d5127ff66144c48d8ab524f5d2e0e156b5b9aedadc56026a1f60a",
       "releaseTag": "rathalos-world-2026-12-22",
-      "file": "AzureRathalos_All_Actions.glb",
-      "size": 87507568,
-      "sha": "7641a09992bb0f2ac106edbdd6441d79d67963d0c5f36f76f6d556ca12cccdb9"
+      "file": "AzureRathalos_All_Actions_WingContour.glb",
+      "size": 94274900,
+      "sha": "31f95e68677d5155dfb025e6bbba2febf78a85d3d18b0836c18676e58c469392"
     },
     {
       "id": "em002_02",
@@ -59,9 +59,9 @@
       "iconSize": 104799,
       "iconSha": "bf9d7748b7379bafffbb12ee516f3ecb86ad12fa6ca493c8d6ee143fc92cf639",
       "releaseTag": "rathalos-world-2026-12-22",
-      "file": "SilverRathalos_All_Actions.glb",
-      "size": 107858220,
-      "sha": "f21ee7ed449e73800dd9f747afbb791e9183bae1bd517f79a8865e67eaf6591c"
+      "file": "SilverRathalos_All_Actions_WingContour.glb",
+      "size": 114430276,
+      "sha": "d1b4e7fda388f795b70ba3b096a1973e66c17d08ea8d74ca2201c57ede047e80"
     }
   ]
 }

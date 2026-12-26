@@ -718,7 +718,7 @@
                 "size": 6411844
               },
               {
-                "file": "Seikret_901_0000.glb",
+                "file": "Seikret_901_0000_FurTransparentRGB.glb",
                 "id": "901_0000",
                 "links": [
                   {
@@ -1676,8 +1676,8 @@
                 "parent": "@asset-root",
                 "releaseTag": "seikret-custom-v1",
                 "role": "saddle",
-                "sha": "59ed7a845c6c19ffb47e43b62a1a6e466ba263b6345535f08a6630ecf39d9f5b",
-                "size": 16616128
+                "sha": "1a1c6f51d6baa3d492c1e87b4b5a3d6e415867f2cc5574868fb5e7294e7c95c3",
+                "size": 16665132
               },
               {
                 "chain": {
@@ -2062,7 +2062,7 @@
                 "size": 2668472
               },
               {
-                "file": "Seikret_901_0010.glb",
+                "file": "Seikret_901_0010_FurTransparentRGB.glb",
                 "id": "901_0010",
                 "links": [
                   {
@@ -2543,11 +2543,11 @@
                 "parent": "@asset-root",
                 "releaseTag": "seikret-custom-v1",
                 "role": "saddle",
-                "sha": "022c56b001b6f536214b3185c642bb9b7de41addbbbed4cb5c912fb63cd2abe8",
-                "size": 50246092
+                "sha": "2f2bac8d3a54ddf8e27a731f7eae21c829c0435ced42579f99e2b1ae8fa2dd0f",
+                "size": 50295072
               },
               {
-                "file": "Seikret_901_0030.glb",
+                "file": "Seikret_901_0030_FurTransparentRGB.glb",
                 "id": "901_0030",
                 "links": [
                   {
@@ -2736,11 +2736,11 @@
                 "parent": "@asset-root",
                 "releaseTag": "seikret-custom-v1",
                 "role": "saddle",
-                "sha": "74302ac4fd9510e3258774048f5f9eb0fd256abfab30874c5a1f3e7817e38668",
-                "size": 17846716
+                "sha": "beea81a96ffa42ffe81309bd0750ddfaebfcb1636dac2bbd6e1c61f3f9af9e09",
+                "size": 17895696
               },
               {
-                "file": "Seikret_901_0040.glb",
+                "file": "Seikret_901_0040_FurTransparentRGB.glb",
                 "id": "901_0040",
                 "links": [
                   {
@@ -2929,11 +2929,11 @@
                 "parent": "@asset-root",
                 "releaseTag": "seikret-custom-v1",
                 "role": "saddle",
-                "sha": "99b43b88acf0cb2b6980da9c96a56b68cac2e5b3f4c419be7e52e3404d8a283b",
-                "size": 18041944
+                "sha": "c3fd20f96f37e597059d469532b106bf9f35f729991675d58f1b114b013b0cb2",
+                "size": 18090920
               },
               {
-                "file": "Seikret_901_0050.glb",
+                "file": "Seikret_901_0050_FurTransparentRGB.glb",
                 "id": "901_0050",
                 "links": [
                   {
@@ -3891,11 +3891,11 @@
                 "parent": "@asset-root",
                 "releaseTag": "seikret-custom-v1",
                 "role": "saddle",
-                "sha": "96839321a8c790e9b8f23f4b001ec04e78ac9b65213e0c34a77508845d1af196",
-                "size": 23690612
+                "sha": "b74d65de7a48a74fce128d53c113740322d4f81a001894c1fa0ef22a03eb561a",
+                "size": 23764772
               },
               {
-                "file": "Seikret_901_0060.glb",
+                "file": "Seikret_901_0060_FurTransparentRGB.glb",
                 "id": "901_0060",
                 "links": [
                   {
@@ -4746,8 +4746,8 @@
                 "parent": "@asset-root",
                 "releaseTag": "seikret-custom-v1",
                 "role": "saddle",
-                "sha": "0e6b810b7fa2678520bf30b3352ccf8ae4499d41e37930d55b59f764d56cad0d",
-                "size": 28099224
+                "sha": "275bd215d5af671d0258cb053ff020b8c2b6d0c9050379ea415c0019853a46ff",
+                "size": 28173388
               },
               {
                 "chain": {
@@ -5134,7 +5134,7 @@
                 "size": 3373708
               },
               {
-                "file": "Seikret_901_0020.glb",
+                "file": "Seikret_901_0020_FurTransparentRGB.glb",
                 "id": "901_0020",
                 "links": [
                   {
@@ -5990,8 +5990,8 @@
                 "parent": "@asset-root",
                 "releaseTag": "seikret-custom-v1",
                 "role": "saddle",
-                "sha": "345fce8a65ceee80a53cd460cacf8586179e4a0dce032e53c7a51a86aa303072",
-                "size": 70725332
+                "sha": "9208b13e82cf5716a313e0be9064a31c01ec21371299c9fd28451f815988fb68",
+                "size": 70774280
               }
             ],
             "baseSha": "ed66bd34252b1350e03d9ce497ee6c2f84808bd58c01540693d4c11c61acd304",
