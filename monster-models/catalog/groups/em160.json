@@ -235,6 +235,14 @@
       "keyLux": 55000,
       "loopDefault": true,
       "mods": [],
+      "motionSplit": {
+        "baseSha": "64d2d51cc8a218c243c740b4e7f4635da85997ffcf53ff2110bebfdf3ac61807",
+        "file": "Arkveld_Split_v1.glb",
+        "releaseTag": "arkveld-wilds-2026-12-22",
+        "sha": "e2362c2452cceb23112324e26f290771e7584b028ace28ce6605a70de586158f",
+        "size": 54012256,
+        "version": 1
+      },
       "rootMotion": {
         "baseSha": "64d2d51cc8a218c243c740b4e7f4635da85997ffcf53ff2110bebfdf3ac61807",
         "file": "Arkveld_RootMotion_HairMaterial_EyeClose.vfm",
