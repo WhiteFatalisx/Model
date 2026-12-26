@@ -17,10 +17,10 @@
       "iconFile": "em071_00_icon.png",
       "iconSize": 123139,
       "iconSha": "2d6227315bf305a122900b25a35f272b3a40dc4915df25a6ca5f2470590b02f0",
-      "releaseTag": "gore-magala-uvmask-2026-12-24",
-      "file": "Gore_Magala_Sunbreak_All_Actions_UVBinaryMaskV2_SpatialClean.glb",
-      "size": 140850912,
-      "sha": "a49e8f0931d62f2968766247d29c230cb4af04a28ef4a3426d4476e551ca09c3"
+      "releaseTag": "gore-magala-native-fur-motion-2026-12-26",
+      "file": "Gore_Magala_Sunbreak_All_Actions_NativeFurMotion.glb",
+      "size": 142218716,
+      "sha": "18cb704c9bae078ddf81c0fa804aa60d006a7598d097b5945b441dbfa0c5a198"
     },
     {
       "id": "em071_05",
@@ -39,10 +39,10 @@
       "iconFile": "em071_05_icon.png",
       "iconSize": 125906,
       "iconSha": "53295a6f9e52dbd0131d54956c4b57e8f332e7495c8e9f553d4a9b5b4a0b2a92",
-      "releaseTag": "gore-magala-uvmask-2026-12-24",
-      "file": "Chaotic_Gore_Magala_Sunbreak_All_Actions_UVBinaryMaskV2_SpatialClean.glb",
-      "size": 172999904,
-      "sha": "b3986a548aac29310e1d209c8ce43b80bd1c38c6355e5c1a6250d010c2c32cfa"
+      "releaseTag": "gore-magala-native-fur-motion-2026-12-26",
+      "file": "Chaotic_Gore_Magala_Sunbreak_All_Actions_NativeFurMotion.glb",
+      "size": 174464524,
+      "sha": "4e197897ce329c9fc351d53555d1a05b59e3a8173b892798307195ea20680870"
     }
   ]
 }

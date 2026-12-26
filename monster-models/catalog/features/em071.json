@@ -3,7 +3,7 @@
   "models": [
     {
       "id": "em071_00",
-      "sha": "a49e8f0931d62f2968766247d29c230cb4af04a28ef4a3426d4476e551ca09c3",
+      "sha": "18cb704c9bae078ddf81c0fa804aa60d006a7598d097b5945b441dbfa0c5a198",
       "ambientLux": 38000,
       "cameraAnchor": "Cog",
       "cameraFollowDefault": false,
@@ -32,7 +32,7 @@
       "fillLux": 24000,
       "hiddenNodes": [],
       "inlineDisplacement": {
-        "baseSha": "a49e8f0931d62f2968766247d29c230cb4af04a28ef4a3426d4476e551ca09c3",
+        "baseSha": "18cb704c9bae078ddf81c0fa804aa60d006a7598d097b5945b441dbfa0c5a198",
         "nodes": [
           "Root"
         ]
@@ -43,7 +43,7 @@
     },
     {
       "id": "em071_05",
-      "sha": "b3986a548aac29310e1d209c8ce43b80bd1c38c6355e5c1a6250d010c2c32cfa",
+      "sha": "4e197897ce329c9fc351d53555d1a05b59e3a8173b892798307195ea20680870",
       "ambientLux": 38000,
       "cameraAnchor": "Cog",
       "cameraFollowDefault": false,
@@ -72,7 +72,7 @@
       "fillLux": 24000,
       "hiddenNodes": [],
       "inlineDisplacement": {
-        "baseSha": "b3986a548aac29310e1d209c8ce43b80bd1c38c6355e5c1a6250d010c2c32cfa",
+        "baseSha": "4e197897ce329c9fc351d53555d1a05b59e3a8173b892798307195ea20680870",
         "nodes": [
           "Root"
         ]
