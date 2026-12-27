@@ -34,6 +34,18 @@
       "models": [
         "em082"
       ]
+    },
+    {
+      "id": "bgm-6bebc742a03340baa97f",
+      "title": "裏谷玲央 - 電の反逆者 ～ ライゼクス",
+      "file": "bgm-6bebc742a03340baa97f-47dec6318335d1f8.flac",
+      "releaseTag": "",
+      "sha": "47dec6318335d1f8d20ac839e22ce6a28792962bdef0b2b8a5a624d34e329885",
+      "size": 17971435,
+      "format": "flac",
+      "models": [
+        "em081"
+      ]
     }
   ]
 }
