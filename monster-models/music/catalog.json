@@ -68,6 +68,16 @@
       "size": 27359726,
       "format": "flac",
       "models": []
+    },
+    {
+      "id": "bgm-63571c9d6b5f4974add1",
+      "title": "英雄の証",
+      "file": "bgm-63571c9d6b5f4974add1-eac769300e28e2ab.flac",
+      "releaseTag": "valstrax-bgm",
+      "sha": "eac769300e28e2abea55408ddfcd9acfba008c2e5918f0e2449c4efd471ada73",
+      "size": 50423439,
+      "format": "flac",
+      "models": []
     }
   ]
 }
