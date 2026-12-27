@@ -2,17 +2,15 @@
 
 Valstrax 的模型资源、动作与场景数据仓库。目录描述资源的身份、依赖、版本及校验信息；模型和贴图等二进制资源存放在 GitHub Releases 中。
 
-[用户使用手册](docs/USER_GUIDE.md) · [资源接入规范](monster-models/CONTRIBUTING.md)
-
-## 应用版本
-
-软件发布由独立仓库 [WhiteFatalisx/Valstrax](https://github.com/WhiteFatalisx/Valstrax) 管理，根目录 [update.json](https://github.com/WhiteFatalisx/Valstrax/blob/main/update.json) 与 [正式 APK Releases](https://github.com/WhiteFatalisx/Valstrax/releases) 独立于模型目录。版本清单保留历史更新；APK 附件采用 `vYY.MM.DD.N/Valstrax-YY.MM.DD.N.apk` 命名。旧软件更新渠道仅用于迁移兼容；后续软件更新由独立 Valstrax 仓库提供。Model 仅维护模型资源。
+[使用手册](docs/USER_GUIDE.md) · [文档索引](docs/README.md) · [资源接入规范](monster-models/CONTRIBUTING.md) · [故障排查](docs/TROUBLESHOOTING.md)
 
 ## 目录
 
 | 路径 | 内容 |
 |---|---|
 | [monster-models/](monster-models/) | 模型目录、EM 分组、资源协议及校验器 |
+| [monster-models/companions/](monster-models/companions/) | 随从模型与换装配置 |
+| [monster-models/music/](monster-models/music/) | 背景音乐目录与绑定 |
 | [community-actions/](community-actions/) | 社区动作、按完整模型编号分类的动作文件及导出工具 |
 | [community-scenes/](community-scenes/) | 社区场景目录、场景协议及示例 |
 | [docs/](docs/) | 贡献指南、格式约定、材质、动画、物理及验收说明 |

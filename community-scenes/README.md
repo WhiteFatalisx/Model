@@ -1,4 +1,6 @@
-# Valstrax 场景文件规范（Schema 1）
+# Valstrax 社区场景交换规范（Schema 1）
+
+本文件规定旧兼容社区交换包，而非当前 Godot 本机场景全部字段。当前沙盒保存 `type: valstrax-godot-scene`、`schema: 1`、`instances` 和 `settings`，并引用模型、姿势、背景墙资源；客户端对旧 actors 格式执行兼容转换。不得将 Godot 本机场景直接改名为社区 JSON 或以本机实例限制替代本交换格式限制。用户操作见 [沙盒手册](../docs/USER_GUIDE.md#4-沙盒模式横屏)。
 
 场景记录多个独立怪物实例的模型版本、场地变换和动作状态。模型必须已从图鉴下载或已在本机导入，版本 SHA-256 必须一致；场景不包含或重新发布任何 GLB 模型。
 

@@ -34,3 +34,7 @@ Python 3.11 或更新版本。在仓库根目录进入 `tools/source-intake/`（
 - 每个GLB通过既有严格移动端投稿检查与主体SHA核验。本工具仅做源数据收件与追溯，不替代现有移动端验证。
 
 公开只考虑 public-trace.json、已授权模型与配置。不要公开 source.private.json、GLB追溯报告、realtime私人报告、原始素材、专有着色器/EXE、用户绝对路径。公开摘要以GLB SHA和私人清单SHA绑定，使用 conversion-trace.schema.json校验。
+
+## 转换验收与大型资源
+
+完整 GLB 输出后检查原生 8 权重、材质 alpha、动作目标与独立物理链；有大量动作时按 [分离动作规范](../../docs/rendering/MOTION_SPLIT.md) 制作快速底模及 VSM1 分组。保留完整体作为旧客户端兼容资产。验证步骤、记录模板及未测要求见 [验收规范](../../docs/VALIDATION.md)。

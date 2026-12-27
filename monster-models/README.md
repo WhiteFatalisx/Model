@@ -15,4 +15,8 @@
 - [catalog/index.json](catalog/index.json)、[catalog/groups/](catalog/groups/)：兼容 v1 完整 EM 组。
 - [catalog.json](catalog.json)：兼容旧客户端完整目录。
 
-旧贡献入口 CONTRIBUTING_AI.md 保留完整同步副本。资产校验器原路径保持。查看 [全部技术文档](../docs/)。
+[自动化工作指引](CONTRIBUTING_AI.md) 规定收件、转换、校验与发布步骤；字段以完整资源接入规范为准。
+
+独立目录：[随从](companions/README.md) · [背景音乐](music/README.md) · [快速底模与分离动作](../docs/rendering/MOTION_SPLIT.md)。
+
+[全部技术文档](../docs/)。

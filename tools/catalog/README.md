@@ -32,3 +32,5 @@ python monster-models/validate_submission.py monster-models/catalog.json --catal
 可为 assemble 指定独立输出目录。新增族同时新建合法 EM 名称的两个分区；删除族移除双分区，生成器清理对应派生旧组，不能删除无关资源。verify 拒绝缺分区、身份/SHA不匹配、顺序或层级变化、跨区字段重复、篡改字节及新旧目录漂移。未知功能字段完整保留。将双 canonical 分区与所有派生文件同一次仓库提交。
 
 `python tools/catalog/test_catalog_v2.py monster-models` 可运行真实目录及负样本测试（测试在临时目录运行，不改仓库）；完整模型资产仍使用对应资源验证器。
+
+随从与音乐目录不属于 EM 生成器输入，分别参见 [随从规范](../../monster-models/companions/README.md) 和 [音乐规范](../../monster-models/music/README.md)。快速加载、动作分组、物理与外观依赖写入 features，不在 info 增加技术字段。
