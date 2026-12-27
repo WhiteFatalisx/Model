@@ -1,1 +1,17 @@
-{"schema":1,"tracks":[]}
+{
+  "schema": 1,
+  "tracks": [
+    {
+      "id": "bgm-500d1f4ba13f4d05b799",
+      "title": "银翼的凶星",
+      "file": "bgm-500d1f4ba13f4d05b799-f76c0c34ea93a9ee.wav",
+      "releaseTag": "valstrax-bgm",
+      "sha": "f76c0c34ea93a9ee431170f26d847cdf6c5b56162474a03578abc2f50ff04f0c",
+      "size": 34207532,
+      "format": "wav",
+      "models": [
+        "em086"
+      ]
+    }
+  ]
+}
