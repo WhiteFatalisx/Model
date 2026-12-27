@@ -49,8 +49,7 @@ def build(manifest_path,glb_path,main=None,physics=None):
         if isinstance(trans,dict) and number(trans.get('transmissionFactor',0)) and trans.get('transmissionFactor',0)>0:
             default=trans['transmissionFactor']
             controls.append(ctrl('material.transmissionMultiplier','ratio',1,0,min(1.5,1/default),.05,sourceFactor=default,**target))
-        # Changing side mode may require dedicated Filament material variants;
-        # never pretend it is live-supported.
+        # Side mode is a recorded material property; runtime editing requires an implemented Godot binding.
         controls.append(ctrl('material.doubleSided','boolean',bool(m.get('doubleSided',False)),**target))
     if main:
         source=next((f for f in manifest['files']if f['path']==main),None)

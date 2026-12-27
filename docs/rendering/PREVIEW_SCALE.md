@@ -1,2 +1,8 @@
-# Preview scale correction
-Optional data-only `previewScale` descriptor: `baseSha` (exact base GLB SHA-256), `root` (one unique bone that parents the whole creature), `clips` (unique exact native clip names, 1–32). Only add after examining the actual glTF scale channel and verifying that every listed clip sets the whole-model root to an extreme positive, constant, uniform approximately 0.01 scale. Do not use for individual bones, hiding meshes, partial/additive animations, or missing channels. Runtime accepts only positive determinant, uniform rest-relative scale ratio 0.005–0.02; it preserves authored orientation and translation and restores rest scale in the viewer only. Original action data is never modified. Toggle **Original action scale** in the motion controls disables this correction. Other models and clips, local and community actions, and manual pose editing are unaffected.
+# 动作缩放与局部动作验收
+
+新资源保持源动作的完整 TRS、绑定尺度、骨长和原始时序。在 Godot 中检查出现极端缩放、身体只有局部活动、模型离地或变形的动作。分别比较源动画、导出 GLB 数据以及实际播放；不得将全链缩放归零、统一放大、删除通道或套用其他动作掩盖问题。
+
+- 整体缩放：确认是否为源模型隐藏、事件态或导出错误，检验所有节点及单位。源动作中存在极端缩放时保留证据并单列适用条件。
+- 局部动作：确认目标节点和完整体姿态的来源；面部、眼睑、局部动作与全身动作分开归类。
+- 根运动：核对真实初始姿态、位置、旋转及尺度；完整模型与分离动作一致。
+- 现行 Godot 未接入独立的预览缩放修正或局部动作叠加覆盖。已有 previewScale/previewLayers 数据仅保留来源和诊断信息，不作为新资源启用条件。问题进入 [防复发清单](../REGRESSION_RULES.md) 及对应验收记录。

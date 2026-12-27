@@ -9,3 +9,5 @@
 - `source_intake.py`：本地文件清单、校验及追溯；`realtime_controls.py`：私有可编辑能力清单，不启动任何运行时功能。
 
 从本目录运行 `python -m unittest -v test_intake.py test_primary_guard.py` 执行本地测试。实际 GLB 仍须通过 [资源投稿验证器](../../monster-models/validate_submission.py) 和 [移动端资源规范](../../monster-models/CONTRIBUTING.md)，不得以此处源库存替代资产验证。原始 ZIP、全部私有报告、未经授权的资源和任何凭据不提交到公开仓库。
+
+原生八权重保留：主体预检允许完整第二组，实际数据、权重总和及辅助链正权重集合另由完整模型和权重审计校验器检查，参见 [防复发规范](../../docs/REGRESSION_RULES.md)。

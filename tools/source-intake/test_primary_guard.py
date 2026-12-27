@@ -29,4 +29,13 @@ class GuardTests(unittest.TestCase):
         valid["animations"].pop()
         valid["meshes"][0]["primitives"][0]["attributes"]["COLOR_1"]=3
         self.assertEqual(verify_doc(valid,source)["status"],"REJECT")
+    def test_eight_weights_and_multi_palette(self):
+        source={"identity":"em080_01","game":"world","sourceJointCount":4}
+        attrs={"POSITION":0,"JOINTS_0":1,"WEIGHTS_0":2,"JOINTS_1":3,"WEIGHTS_1":4}
+        graph={"skins":[{"joints":[0,1,2]},{"joints":[1,2,3]}],"nodes":[{} for _ in range(4)]+[{"mesh":0,"skin":0},{"mesh":0,"skin":1}],"meshes":[{"primitives":[{"attributes":attrs}]}]}
+        self.assertEqual(verify_doc(graph,source)["status"],"PASS_PRIMARY_IDENTITY")
+        del attrs["WEIGHTS_1"]
+        self.assertEqual(verify_doc(graph,source)["status"],"REJECT")
+        attrs["WEIGHTS_1"]=4;attrs["JOINTS_2"]=5;attrs["WEIGHTS_2"]=6
+        self.assertEqual(verify_doc(graph,source)["status"],"REJECT")
 if __name__=='__main__':unittest.main()

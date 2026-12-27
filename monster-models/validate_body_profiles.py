@@ -96,7 +96,7 @@ def inverseBinds(path, d):
 
 
 def weighted(path, d, names):
-    """Read real nonzero JOINTS_0/WEIGHTS_0 values, not a palette/name estimate."""
+    """Read nonzero influences in both supported joint/weight sets."""
     names = set(names)
     weighted = set()
     with path.open("rb") as f, mmap.mmap(f.fileno(), 0, access=mmap.ACCESS_READ) as b:
@@ -126,14 +126,21 @@ def weighted(path, d, names):
                         fmt, b, offset + stride * frame
                     )
 
-                nn, ix = accessor("JOINTS_0", {5121: "B", 5123: "H"})
-                wn, wx = accessor("WEIGHTS_0", {5121: "B", 5123: "H", 5126: "f"})
-                need(nn == wn, "mismatched body skin accessor")
-                for k in range(nn):
-                    for j, w in zip(ix(k), wx(k)):
-                        need(math.isfinite(w) and w >= 0, "invalid body weight")
-                        if w > 0:
-                            weighted.add(d["nodes"][palette[j]]["name"])
+                attrs = p["attributes"]
+                need(("JOINTS_1" in attrs) == ("WEIGHTS_1" in attrs), "incomplete second body influence set")
+                sets = [0, 1] if "JOINTS_1" in attrs else [0]
+                need(not any(re.fullmatch(r"(?:JOINTS|WEIGHTS)_[0-9]+", key)
+                             and key not in {"JOINTS_0","WEIGHTS_0","JOINTS_1","WEIGHTS_1"} for key in attrs),
+                     "unsupported body influence set")
+                for idx in sets:
+                    nn, ix = accessor(f"JOINTS_{idx}", {5121: "B", 5123: "H"})
+                    wn, wx = accessor(f"WEIGHTS_{idx}", {5121: "B", 5123: "H", 5126: "f"})
+                    need(nn == wn and nn == d["accessors"][attrs["POSITION"]]["count"], "mismatched body skin accessor")
+                    for k in range(nn):
+                        for j, w in zip(ix(k), wx(k)):
+                            need(0 <= j < len(palette) and math.isfinite(w) and w >= 0, "invalid body influence")
+                            if w > 0:
+                                weighted.add(d["nodes"][palette[j]]["name"])
     return weighted
 
 

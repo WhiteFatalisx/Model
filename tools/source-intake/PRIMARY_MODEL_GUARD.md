@@ -8,7 +8,7 @@
 
     python source_primary_guard.py --root unpacked --main chunk/em/em026/00/mod/em026_00.mod3 --identity em026_00 --game world --glb translated.glb
 
-Rise / Wilds 的源骨骼数应通过已核验源解析器提供 --expected-skin-joints，不能根据待审核GLB自报数值推断。确有共用动作时以 --allow-shared-motion 明确声明已核验的来源 EM。当前入口针对明确的 EM 编号主体；非 EM 来源身份或多调色板骨骼需另外以真实源文件和现有完整验证器核实。任何 REJECT 禁止发布，不自动更改文件。
+Rise / Wilds 的源骨骼数应通过已核验源解析器提供 --expected-skin-joints，不能根据待审核GLB自报数值推断。确有共用动作时以 --allow-shared-motion 明确声明已核验的来源 EM。当前入口针对明确的 EM 编号主体；非 EM 来源身份须另核验；多调色板用实际唯一关节并集与源骨数对照，每个 palette 最大 256；保留原生八权重，第二组必须完整配对，禁止第三组和 COLOR_1。主体预检仅校验结构，权重数值与总和由完整资产验证器检查。任何 REJECT 禁止发布，不自动更改文件。
 
 ## MH-studio 推荐操作
 

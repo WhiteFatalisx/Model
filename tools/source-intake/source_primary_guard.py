@@ -53,11 +53,12 @@ def verify_doc(g, source, expected_joints=None, allowed_shared=()):
     if expected is None:failures.append("source rig count must be independently supplied for this format")
     nodes=g.get("nodes",[]);skins=g.get("skins",[]);meshes=g.get("meshes",[]);materials=g.get("materials",[])
     if not skins or any(not s.get("joints") for s in skins):failures.append("missing/zero-joint skin (trace or incompatible export)")
-    if expected is not None and not any(len(set(s.get("joints",[])))==expected for s in skins):
+    joint_union={j for skin in skins for j in skin.get("joints",[]) if type(j) is int}
+    if expected is not None and len(joint_union)!=expected:
         failures.append(f"skin joint count does not match verified source ({expected})")
     for x in skins:
         j=x.get("joints",[])
-        if any(type(i)!=int or not 0<=i<len(nodes) for i in j)or len(set(j))!=len(j):failures.append("invalid skin joint indices")
+        if len(j)>256 or any(type(i)!=int or not 0<=i<len(nodes) for i in j)or len(set(j))!=len(j):failures.append("invalid skin joint indices")
     names=[m.get("name","")for m in materials]
     if names and all("trace" in str(n).lower() for n in names):failures.append("trace-only materials are not a monster body")
     src_names=source.get("sourceMaterials")
@@ -70,8 +71,9 @@ def verify_doc(g, source, expected_joints=None, allowed_shared=()):
     for i,m in enumerate(meshes):
         for q in m.get("primitives",[]):
             attrs=q.get("attributes",{})
-            forbidden=set(attrs)&{"COLOR_1","JOINTS_1","WEIGHTS_1"}
-            if forbidden:failures.append("unsupported Filament attributes: "+",".join(sorted(forbidden)))
+            forbidden={key for key in attrs if key=="COLOR_1" or (re.fullmatch(r"(?:JOINTS|WEIGHTS)_[0-9]+",key) and key not in {"JOINTS_0","WEIGHTS_0","JOINTS_1","WEIGHTS_1"})}
+            if forbidden:failures.append("unsupported Godot submission attributes: "+",".join(sorted(forbidden)))
+            if ("JOINTS_1" in attrs)!=("WEIGHTS_1" in attrs):failures.append("incomplete second skin influence set")
             if i in skinned_meshes and not {"POSITION","JOINTS_0","WEIGHTS_0"}.issubset(attrs):failures.append("missing skinned primitive attributes")
     allowed={em,*allowed_shared}; motion_ids=set()
     for a in g.get("animations",[]):

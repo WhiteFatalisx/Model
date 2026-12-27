@@ -38,3 +38,11 @@ python monster-models/validate_submission.py monster-models/catalog.json --catal
 ## 校验例
 
 直接使用 [EM080 信息文件](../../monster-models/catalog/info/em080.json)及[功能文件](../../monster-models/catalog/features/em080.json)了解当前结构。下载该族 Release 附件至独立 assets 文件夹后，运行 `python monster-models/validate_submission.py monster-models/catalog/groups/em080.json ./assets`。不要以单独 info 或 features 作为完整资产校验输入。
+
+附加回归检查（仓库根目录）：
+
+```sh
+python tools/catalog/test_godot_skin8.py monster-models
+python tools/catalog/test_skin_influence_audit.py
+python tools/catalog/test_source_effect.py
+```

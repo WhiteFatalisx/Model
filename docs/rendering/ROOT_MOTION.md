@@ -1,24 +1,9 @@
-# 原始根位移与完整动作资产升级 / Native root translation
+# 原始动作与根位移
 
-`inlineDisplacement` is an optional feature for exact, SHA-bound native GLBs:
-`{"baseSha":"<model SHA>","nodes":["Root"]}`. Nodes are actual Y-up local
-unique authored translation-channel transforms that are actual skin-joint ancestors. The source root may be unweighted (as in Rise). Do not select balancing or unrelated limb joints. Enabled preserves the
-authored native translation, rotation and scale; disabled holds local X/Z at
-the actual clip's first sample, preserving Y and all rotation/scale. Do not
-provide a separate additive VFM `rootMotion` for the same baked displacement.
-Unconfigured models and old VFM assets remain unchanged.
+当前 Godot 从完整 GLB 或分离 VSM1 加载原始 TRS 通道。导出源动画时保留根骨骼水平和垂直位移、旋转、缩放及原始时序；不为方便预览先移除水平位移。
 
-The checked Fatalis revision uses the optional feature-only `motionUpgrade`
-record {baseSha,sha,size,file,releaseTag,nodes}. The old canonical asset and
-legacy MODE SHA remain in the catalog for older readers. A supporting client
-validates both pinned revisions, resolves the full group under its original
-index identity, and selects the new SHA-specific file/cache with root-lock
-settings and legacy mode bases remapped only after verifying the same static
-rig. An unsupported reader ignores the feature. A malformed upgrade preserves
-the old config; a failed upgraded download reports an error, never combines
-new configuration with the old cache. No duplicate new catalog model ID is
-introduced. The source validator checks old/new actual files and exact
-non-animation geometry, skins, material definitions and static bytes, as
-well as the known root joints and all 649 direct-source actions.
+核对原模型的根关节、实际动画目标、动作首尾和坐标转换。完整资产与快速底模的动作内容相符；分离动作不额外重复根运动，不将全身位移误作为局部肢体偏移。
 
-当前 Godot 使用保持源 TRS 的根位移开关与适配的 VFM 资源。快速底模仅在兼容条件满足时迁移位移配置，参阅 [分离动作规范](MOTION_SPLIT.md)。历史资产更新记录保留为兼容依据。
+现有目录可能保有 `rootMotion` (VFM1)、`inlineDisplacement`、`motionUpgrade` 等数据引用。升级解析与 SHA 身份兼容仍应保持一致；当前 Godot 不提供依赖独立 VFM 的原地/原版位移开关，不要求新资源制作此附件。已有 VFM 原始位移证据应保留，不能因重整文档丢失源参数。新增资源直接保留原始动作轨道。
+
+[分离动作规范](MOTION_SPLIT.md) · [验收规范](../VALIDATION.md)

@@ -9,6 +9,7 @@ from validate_attachments import doc as physics_doc
 from validate_eye_visibility import validate_eye_visibility
 from validate_fur_coverage import validate_fur_coverage
 from validate_godot_skin8 import validate_godot_skin8
+from validate_source_effect import validate_source_effect
 
 
 def require(ok, msg):
@@ -718,6 +719,16 @@ DLC_GAME_LABELS = {
 }
 
 
+def validate_card_introduction(row):
+    """Keep public card descriptions separate from technical delivery notes."""
+    banned = re.compile(r"完整体|完整模型|原版(?:骨骼)?动作|动作(?:数|数量|列表|库)|[0-9]+\s*(?:个|段)\s*(?:原版)?(?:骨骼)?动作|骨骼数|未(?:复现|移植|还原)|校验|修复(?:版|状态)|自发光参数|SHA-?256|(?:intact|complete)\s+model|(?:original|native|source)\s+(?:skeletal\s+)?(?:motions?|actions?)|motion\s+clips?|not\s+(?:simulated|reproduced|implemented)|real-time\s+(?:CTC|IK|physics)", re.I)
+    for key in ("detail", "detailEn"):
+        if key in row:
+            text=row[key]
+            require(isinstance(text,str) and len(text)<=100 and not banned.search(text),
+                    f"{key} must contain only a monster name or nickname: {row.get('id','')}")
+
+
 def validate_game_labels(row):
     values = []
     if "game" in row:
@@ -733,20 +744,29 @@ def validate_game_labels(row):
 
 def validate_split_physics(row, root=None):
     split = row.get("motionSplit")
-    if not isinstance(split, dict) or "physics" not in split:
+    if split is None:
         return
-    require(set(split) == {"version","baseSha","sha","file","size","releaseTag","physics"}
+    require(isinstance(split,dict), "split revision object")
+    with_physics = "physics" in split
+    keys={"version","baseSha","sha","file","size","releaseTag"}
+    require(set(split)==(keys|{"physics"} if with_physics else keys)
             and type(split["version"]) is int and split["version"] == 1
             and split["baseSha"] == row["sha"] and split["sha"] != row["sha"]
             and re.fullmatch(r"[a-f0-9]{64}",split["sha"])
             and re.fullmatch(r"[A-Za-z0-9_-]{1,80}\.glb",split["file"])
+            and split["file"]!=row["file"]
             and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,79}",split["releaseTag"])
             and type(split["size"]) is int and 28 <= split["size"] < row["size"],
-            "split physics revision")
-    require("physics" in row and not row.get("mods"), "split physics requires original pin and plain model")
-    validate_native_physics(split,split["sha"],"body_0000")
-    require(split["physics"]["defaultEnabled"] == row["physics"]["defaultEnabled"],
-            "split physics default must match")
+            "split revision pin")
+    require(not row.get("mods") and ("physics" in row)==with_physics,"split model feature compatibility")
+    for field in ("appearance","attachedSkins","bodyProfiles","bodyAttachments","bodyConfiguration","nativePhysics",
+                  "sourceEffect","sourceEffectPack","eyeVisibility","godotSkin8","skin8","inlineDisplacement",
+                  "previewScale","furCoverage","visibilityModes","motionUpgrade"):
+        require(field not in row,"split incompatible feature: "+field)
+    if with_physics:
+        validate_native_physics(split,split["sha"],"body_0000")
+        require(split["physics"]["defaultEnabled"] == row["physics"]["defaultEnabled"],
+                "split physics default must match")
     if root is None:
         return
     base=asset(root,split)
@@ -813,15 +833,16 @@ def validate_split_physics(row, root=None):
     targets={ch["target"]["node"] for clip in original["animations"] for ch in clip["channels"]}
     require(isinstance(index.get("nodes"),list) and len(index["nodes"])==len(targets)
             and set(index["nodes"])==targets,"split target union differs from source")
-    original_config=json.loads((root/row["physics"]["file"]).read_bytes())
-    split_config=json.loads((root/split["physics"]["file"]).read_bytes())
-    require({**original_config,"assetSha":split["sha"]}==split_config
-            and not split_config.get("allowAnimatedSourceReference")
-            and not split_config.get("allowConstantAuthored"),"split physics config is not an exact re-pin")
-    validate_native_physics(split,split["sha"],"body_0000",root,graph,independent_path=base)
-    target_names={graph["nodes"][i].get("name") for i in targets}
-    driven={j for c in split_config["chains"] for j in c["joints"][:-1]}
-    require(not driven & target_names,"split physics targets authored animation")
+    if with_physics:
+        original_config=json.loads((root/row["physics"]["file"]).read_bytes())
+        split_config=json.loads((root/split["physics"]["file"]).read_bytes())
+        require({**original_config,"assetSha":split["sha"]}==split_config
+                and not split_config.get("allowAnimatedSourceReference")
+                and not split_config.get("allowConstantAuthored"),"split physics config is not an exact re-pin")
+        validate_native_physics(split,split["sha"],"body_0000",root,graph,independent_path=base)
+        target_names={graph["nodes"][i].get("name") for i in targets}
+        driven={j for c in split_config["chains"] for j in c["joints"][:-1]}
+        require(not driven & target_names,"split physics targets authored animation")
     cursor=0
     for group in index.get("groups",[]):
         name=group["file"];length=group["size"];count=group["count"]
@@ -851,6 +872,7 @@ def validate_forms(models, full_catalog=False):
     by_id = {}
     for r in models:
         validate_game_labels(r)
+        validate_card_introduction(r)
         validate_appearance(r)
         validate_attachments(r)
         validate_no_shadow(r)
@@ -866,6 +888,7 @@ def validate_forms(models, full_catalog=False):
         validate_inline_displacement(r)
         validate_fur_coverage(r)
         validate_godot_skin8(r)
+        validate_source_effect(r)
         validate_motion_upgrade(r)
         validate_emission_inheritance(r.get("mods", []))
         for mode in r.get("mods", []):
@@ -1014,6 +1037,7 @@ def row(root, r):
         print("  verified", mode["title"], len(show), "show", len(hide), "hide")
     validate_mode_pairs(r.get("mods", []))
     validate_godot_skin8(r, root)
+    validate_source_effect(r, root)
     if "rootMotion" in r:
         x = r["rootMotion"]
         q = asset(root, x, max_bytes=20 * 1024 * 1024)

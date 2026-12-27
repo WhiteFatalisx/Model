@@ -2,7 +2,7 @@
 
 协议：`schema: 1`｜目录接口：v2｜运行时：Godot
 
-本文件为唯一字段、容量及校验规范。操作流程见 [贡献指南](../docs/CONTRIBUTING.md)，测试要求见 [验收规范](../docs/VALIDATION.md)。
+本文件为唯一字段、容量及校验规范。操作流程见 [贡献指南](../docs/CONTRIBUTING.md)，测试要求见 [验收规范](../docs/VALIDATION.md) 及 [已处理问题与防复发](../docs/REGRESSION_RULES.md)。
 
 ## 接口兼容性
 
@@ -12,20 +12,22 @@
 | v1 | 完整 EM 组与轻量索引，保留给不支持双分区的客户端。 |
 | 完整目录 | 为只支持完整目录的客户端保留。修改目录后重新执行迁移及一致性校验，不单独发布过期派生文件。 |
 
-客户端按照实际支持的接口读取兼容目录；未支持的可选模型功能不会因单独刷新配置自动启用。Model 仅维护模型及相关资源。旧渲染器条款仅用于兼容既有资产；新资源须以 Godot 实际导入为验收条件。
+客户端按照实际支持的接口读取兼容目录；未支持的可选模型功能不会因单独刷新配置自动启用。Model 仅维护模型及相关资源。所有新增资源以 Godot 实际导入及功能适配为验收条件。
 
 ## 1. 交付清单
 
 | 文件 | 必须 | 格式 |
 |---|---|---|
 | 基础模型 | 是 | `<Monster>_All_Actions.glb`，glTF 2.0，≤384 MiB |
-| 图标 | 是 | `<Monster>_Icon.png`，宽高均为 1–512 像素（建议 256×256），透明底，≤256 KiB |
+| 图标 | 是 | `<Monster>_Icon.png`，宽高均为 1–512 像素（建议 256×256），游戏对应作品的图鉴图标，透明底，≤256 KiB |
 | 每项可选 MOD | 按需 | `<Monster>_<Mode>.glb`，≤128 MiB |
-| 独立水平位移轨道 | 按需 | `<Monster>_Displacement.vfm`，≤20 MiB |
-| 目录条目 | 是 | `entry.json`，UTF-8 |
+| 快速底模与分组动作 | 按需 | `<Monster>_QuickLoad_v1.glb` 与 VSM1 ZIP，见分离动作规范 |
+| 作者目录 | 是 | 同 EM 的 info / features JSON，UTF-8；合并后的 entry.json 仅供本地校验 |
 | 验证结果 | 是 | 动作数、骨骼数、文件大小、SHA-256、检测结果 |
 
 每个文件名单独命名，不得重名。文件基本名只允许 ASCII 字母、数字、下划线和连字符，长度 1–100。资源保存在 GitHub Release 附件中。仅纳入提交者有权使用及分发的模型、贴图、动作与图标；不在模型文件、日志或提交说明中包含账号、令牌或个人信息。
+
+**图标：** 使用对应作品和变种的游戏图鉴图标，记录来源与分发权限，按原颜色及透明轮廓处理；无可靠来源时列为待补，不以模型渲染截图代替。
 
 **资源清点：** 在开始转换前记录作品、EM 编号和子编号、模型/骨架/动作来源、LOD 网格分组、材质及遮罩、形态触发信息、完整体与损伤替换件。缺失的资源应列为缺项，不得以未核实的自制内容冒充原始文件。
 
@@ -38,9 +40,9 @@
 按以下顺序处理转换后的 Blender/GLB 源文件：
 
 1. 选择 LOD0、未破坏的初始形态；排除断尾、断角、破损翼以及强化形态的重复网格。必须保留原版完整尾、角、翼和睁眼状态。不要通过随意删除身体网格解决重叠。必须核对独立完整部位组与损伤替换组：不能仅因组号大于基础身体组就将其视为损伤件。用完整角、翼刃、尾尖、原版贴图及原始模型局部对照确认实际分组，再做正面、侧面预览。
-2. 保留原始骨架、骨名、顺序、层级、逆绑定矩阵、UV、贴图和蒙皮权重。通常仅一个 skin，单个 skin 1–256 根关节，Godot 客户端单顶点允许最多 8 个源骨骼权重；保留原权重，并成对提供 JOINTS_1 / WEIGHTS_1。两组权重合计须归一化，索引均在实际 skin 的关节范围内。兼容旧 Filament 的资产仍使用 4 权重或独立校验的八权重补丁；渲染节点名称唯一。无局部 mesh MOD 的完整模型若原始加权骨骼超过 256 根，允许为各渲染网格分配独立 skin 骨骼调色板（最多 64 个），每个调色板仍不超过 256 根。不得删除骨骼层级、改变实际权重或合并不相同的关节；应重映射 JOINTS_0 与对应逆绑定矩阵，同一骨在不同调色板中的逆绑定矩阵必须一致。当前局部 MOD 仍仅支持单 skin。
-3. 导出所有真实存在的独立原版动作为 glTF animations。动画名称使用原内部名称、保持唯一，关键帧时间单调且有限，旋转四元数归一化。所有动画 sampler 必须至少有两个严格递增的时间点；即使骨骼值固定，也必须在 0 秒和动作结尾重复该值。为兼容历史 Filament 1.56 客户端，固定通道至少包含两个采样点。保留原版位移、旋转、骨骼缩放及源采样时序，不人为更改动作轨迹。相同原始动作块的重复别名可以去重；仅为面部、材质、事件或运动树使用的附属数据不可混作独立骨骼动作。按原坐标系和骨骼空间作转换，禁止通过强制旋转、归零骨骼或随意改权重掩盖扭曲。若使用 VFM，基础动画应已经移除对应水平位移。
-4. 使用 glTF PBR 材质：Base Color 为 sRGB；Normal、Metallic/Roughness 为线性，G 通道为粗糙度、B 通道为金属度。保留必要的 Emissive、Alpha Mask。翼膜按原材质需要设置 doubleSided；透明可使用 KHR_materials_transmission 与 KHR_materials_ior。历史 Filament 1.56 兼容资产避免 clearcoat 与 transmission/IOR 同时使用；Godot 需按实际渲染器检查透射、透明排序与发光。专有着色器、粒子与物理不能等价导入时，注明近似项。
+2. 保留原始骨架、骨名、顺序、层级、逆绑定矩阵、UV、贴图和蒙皮权重。通常仅一个 skin，单个 skin 1–256 根关节，Godot 客户端单顶点允许最多 8 个源骨骼权重；保留原权重，并成对提供 JOINTS_1 / WEIGHTS_1。两组权重合计须归一化，索引均在实际 skin 的关节范围内。渲染节点名称唯一。无局部 mesh MOD 的完整模型若原始加权骨骼超过 256 根，允许为各渲染网格分配独立 skin 骨骼调色板（最多 64 个），每个调色板仍不超过 256 根。不得删除骨骼层级、改变实际权重或合并不相同的关节；应重映射 JOINTS_0 与对应逆绑定矩阵，同一骨在不同调色板中的逆绑定矩阵必须一致。当前局部 MOD 仍仅支持单 skin。
+3. 导出所有真实存在的独立原版动作为 glTF animations。动画名称使用原内部名称、保持唯一，关键帧时间单调且有限，旋转四元数归一化。所有动画 sampler 必须至少有两个严格递增的时间点；即使骨骼值固定，也必须在 0 秒和动作结尾重复该值。保留原版位移、旋转、骨骼缩放及源采样时序，不人为更改动作轨迹。相同原始动作块的重复别名可以去重；仅为面部、材质、事件或运动树使用的附属数据不可混作独立骨骼动作。按原坐标系和骨骼空间作转换，禁止通过强制旋转、归零骨骼或随意改权重掩盖扭曲。若使用 VFM，基础动画应已经移除对应水平位移。
+4. 使用 glTF PBR 材质：Base Color 为 sRGB；Normal、Metallic/Roughness 为线性，G 通道为粗糙度、B 通道为金属度。保留必要的 Emissive、Alpha Mask。翼膜按原材质需要设置 doubleSided；透明可使用 KHR_materials_transmission 与 KHR_materials_ior。Godot 需按实际渲染器检查透射、透明排序与发光。专有着色器、粒子与物理不能等价导入时，注明近似项。
 5. 导出单个 GLB，图片和二进制缓冲区全部嵌入，禁止外部 URI。所有渲染网格必须蒙皮，含 POSITION、JOINTS_0、WEIGHTS_0；禁止 COLOR_1、JOINTS_2 及更高组、WEIGHTS_2 及更高组。JOINTS_1 与 WEIGHTS_1 必须成对存在，检查两组访问器和合计权重。投稿验证器限定单 skin 基础 GLB JSON 块 ≤64 MiB；无局部 MOD 的多调色板基础 GLB JSON 块 ≤192 MiB；MOD JSON 块 ≤8 MiB。所有完整 GLB 文件仍须 ≤384 MiB。
 
 ## 3. 可切换形态、MOD 与材质
@@ -66,14 +68,14 @@
 
 ### 3.3 附件结构与互斥
 
-每个独立开关对应独立的 MOD GLB，`kind` 固定为 `mesh`。客户端在「Mod 设置」显示 `title`。
+每个独立开关对应独立的 MOD GLB，`kind` 固定为 `mesh`。客户端在「外观」或「Mod」工具显示 `title`。
 
 - 附加外观（如冰铠）：`showNodes` 填写附件内需要显示的网格节点；`hideNodes: []`。
 - 替换外观或材质：新网格和纹理写入 MOD GLB；`showNodes` 填写新网格，`hideNodes` 填写要暂时隐藏的基础网格。关闭开关即可恢复原版。
 - 多件外观：需要同时出现的多个网格可放在同一个 MOD GLB。互斥开关使用相同的 `exclusiveGroup`。支持互斥组接口的客户端中，开启组内任意模式自动关闭其余同组模式；下载或启用失败时保留原状态。属性或状态互不兼容时必须设置同一组，并建议所有模式 `defaultEnabled: false`，确保基础状态随时可恢复；不同组若替换相同基础节点，默认仍视为冲突；只有双方都提供完整的显式替换映射与不同优先级时才允许叠加。
 - 默认永久隐藏的重复网格写入模型级 `hiddenNodes`；不得再将这些节点写入 MOD 的 `hideNodes`。
 - 仅单 skin 基础模型支持局部 mesh MOD。MOD 必须与基础模型的单一骨架完全一致：关节数量、名称、顺序、逆绑定矩阵一致；逆绑定矩阵数值误差 ≤1e-5。保留相同根节点、单位、骨骼姿态及网格相对骨架坐标。不要导出 MOD 独立动画。
-- 仅限维护者兼容既有黑龙资源使用 `legacyFatalisEye` / `legacyFatalisMesh`。新资源不得使用这两种类型。
+- 黑龙的专用旧附件记录不得用于新资源；新增模式仅采用当前支持的 mesh / visibilityModes 及已验证源配置。
 
 ### 3.4 网格替换优先级（可选）
 
@@ -94,20 +96,18 @@
 - `meshReplacements` 明确每个基础渲染节点对应的一组替换节点，可以一对多。所有 `base` 的集合必须与 `hideNodes` 完全一致；所有 `show` 的并集必须与 `showNodes` 完全一致，且每个节点只能出现一次。禁止使用其他 MOD 输出节点作为基础节点或复用同名输出。
 - 多个已启用模式替换同一基础节点时，只显示优先级最高的替换组；每个低优先级模式仅隐藏相冲突的替换组，其余部分继续显示。关闭高优先级模式时必须恢复已启用的低优先级组，最后一个模式关闭时恢复基础节点。
 - 不能仅依据节点序号推断映射；必须通过实际网格拓扑、绑定矩阵、权重、UV 或制作过程验证。不能分组的整体替换应设置为互斥，或提交经过验证的一体化替换附件。
-- 旧版本客户端不识别优先级字段，仍会拒绝重叠模式。不得通过删减 hideNodes、重复渲染网格等方式绕过。
+- 优先级及替换映射无法验证时拒绝重叠模式。不得通过删减 hideNodes、重复渲染网格等方式绕过。
 
 
 ### 3.5 附加网格自发光控制（可选）
 
 `disableEmissive` 为布尔值（默认 `false`），仅用于 `kind: "mesh"` 的附加网格。设为 `true` 时，客户端将该附件显示网格材质实例的自发光系数设为零，包括原有发光强度扩展的作用。不会修改基础模型、其他形态、贴图、骨骼或全局照明。无需为关闭自发光另行导出 GLB。
 
-旧版客户端仅刷新目录不会应用本字段。
 
 ### 3.6 独立自发光继承（可选）
 
 较高优先级的 mesh 模式可声明 `"inheritEmissiveFrom": "<较低优先级的模式 ID>"`。仅当两个模式都已启用时生效。重叠网格仍由较高优先级的模式控制；查看器仅在相同替换基节点下、坐标/法线/UV0/关节/权重/索引完全一致且基础色贴图哈希相同的不透明标准表面继承自发光贴图、自发光因子及强度，不改变其余材质、任何网格或动画。两个模式必须使用显式 `meshReplacements`，且源模式优先级低于接收模式；不能形成链式继承，不能与 `disableEmissive` 同时设置。已有发光贴图、材质不透明度异常、使用额外UV通道或纹理变换的表面不适用。退出任一模式即恢复原有材质。
 
-旧客户端不会应用继承字段。
 
 可选 `inheritSharedAtlas: true`（可选扩展接口）：当普通不透明网格重新蒙皮或轻度修改几何但沿用同一基础色 PNG 与 UV 图集时，允许按同一基础替换节点继承发光。双方须使用 UV0、至少 64 个不同 UV 坐标，且双向至少三分之一 UV 坐标重合。不同图集、非标准不透明表面、已有发光纹理以及不满足匹配条件的独立附件不参与。未配置时仍执行原有严格几何比对。发光强度随原版材质完整继承，其他材质参数保持接收者原值。
 
@@ -156,7 +156,7 @@ features 每行必须重复 `id`（实际身份）与 `sha`（实际基础 GLB S
 | nameEn / nameJa | 可选真实英文、日文名称，各 ≤96 字符。 |
 | game / games | 单作品名称 / 作品名称数组 |
 | species | 物种名称 |
-| detail / detailEn | 简要备注，各 ≤100 字符。注明未移植功能。 |
+| detail / detailEn | 怪物名称或已存在的别称，每项 ≤100 字符。不得填写完整体、动作数量、材质/骨骼/物理、修复情况或技术说明；这些信息放验收记录。 |
 | releaseTag | 真实已发布或待创建的 Release 标签；`[A-Za-z0-9][A-Za-z0-9_.-]{0,79}` |
 | file / size / sha | GLB 文件名 / 实际字节数 / 64 位小写 SHA-256 |
 | iconFile / iconSize / iconSha | PNG 文件名 / 实际字节数 / SHA-256；三项同时提供；实际宽高均≤512 像素 |
@@ -165,13 +165,13 @@ features 每行必须重复 `id`（实际身份）与 `sha`（实际基础 GLB S
 | cameraHome | 可选三个归一化坐标，向量长度 0.5–30；缺省 `[2.7,1.2,4.0]` |
 | keyLux / fillLux / ambientLux | 可选 0–150000；默认 55000 / 24000 / 38000 |
 | defaultAnimation | 可选完整且实际存在的动作内部名，≤160 字符 |
-| loopDefault / displacementDefault / cameraFollowDefault | 可选布尔；默认 true / true / false |
+| loopDefault | 可选布尔，默认 true |
 | mods | 通常≤16 项；存在 appearance 的真实嵌套源形态≤64 项。无 MOD 建议填 `[]`。 |
-| rootMotion | 可选位移文件对象；无文件时省略 |
+| rootMotion / inlineDisplacement / displacementDefault | 保留已有的源位移数据引用；当前观察器优先播放基础 GLB 或 VSM 的原始 TRS，不以这些字段承诺原地/原位开关。 |
 | appearance / attachedSkins | 可选外观与附加装备，须绑定实际资源身份及骨架，见对应章节。 |
 | bodyConfiguration | 可选独立换装配置引用，见鹭鹰龙换装章节。 |
 | noShadowNodes | 可选，≤32 个真实唯一可见渲染节点，仅用于确认存在局部假黑块的网格。 |
-| previewScale | 可选，绑定基础 GLB 的 SHA、唯一整模根节点及 1–32 个真实动作内部名；见第 7 节。 |
+| previewScale / previewLayers | 已有的动作诊断元数据；当前 Godot 不应用此类预览覆盖，新模型保留源 TRS，异常按 [动作验收](../docs/rendering/PREVIEW_SCALE.md) 处理。 |
 
 完整模型形态使用 `variantOf` 指向同一 EM 下的真实主条目 ID。每种形态仍单独上传 GLB、图标、动作及 SHA-256；图鉴仅显示主条目，查看器允许切换形态。此字段不可用于只有局部网格的 MOD，也不可形成多级或循环引用。
 
@@ -180,34 +180,9 @@ features 每行必须重复 `id`（实际身份）与 `sha`（实际基础 GLB S
 MOD 对象：`id`（唯一，`[a-z0-9][a-z0-9_-]{0,31}`）、`title`（功能显示名，≤48 字符）、`kind`（mesh）、`baseSha`（基础 GLB 的 SHA-256）、`releaseTag/file/size/sha`（附件实际数据）、`jointCount`（1–256）、`showNodes`（1–128 项）、`hideNodes`（0–128 项）、`refraction`（默认 false）、`defaultEnabled`（默认 false）、`exclusiveGroup`（可选，同 ID 格式）、`meshPriority` 和 `meshReplacements`（可选，成对出现，见 3.4）、`disableEmissive`（可选，见 3.5）、`inheritEmissiveFrom`、`inheritSharedAtlas`（可选，见 3.6）、`inheritSurfaceNodes`、`surfaceStateFrom`（可选，见 3.7）、`emissiveTint`（可选，见 3.8）。节点名大小写敏感；每个 MOD 节点名 ≤120 字符。
 
 
-### 视角跟随部位
+### 相机与视线
 
-「相机 → 跟随指定骨骼」列出当前骨架可绑定的部位。选中任一部位自动开启视角跟随；关闭或回退模型中心不会重置用户缩放、旋转或拖动后的偏移。跟随摄像机不等于让怪物的眼睛或头颈看向摄像机。
-
-**目录字段**
-
-模型版本条目可使用可选对象 `cameraFollowTargets`。每个键对应该 GLB 中**唯一、可解的**节点精确名称；有 Skin 时仅接受源 Skin 的 joint。示例（只对经查验的特定 GLB）：
-
-```json
-{
-  "cameraFollowTargets": {
-    "head": "Head_00",
-    "neck": "Neck_01",
-    "leftWing": "L_Wing_01",
-    "rightWing": "R_Wing_01",
-    "tail": "Tail_02"
-  }
-}
-```
-
-支持 `head`, `neck`, `body`, `waist`, `hip`, `tail`, `leftWing`, `rightWing`, `leftArm`, `rightArm`, `leftLeg`, `rightLeg`, `leftFoot`, `rightFoot`, `leftClaw`, `rightClaw`。模型中心仍由现有 `cameraAnchor` 配置，版本没有字段也能打开。配置失效时只回退已验证的其他候选，不编造部位；切换到无对应部位的模型后临时退回中心，不修改之前保存的偏好。
-
-**维护规则**
-
-- 源模型可以有名字不带语义的数字骨，数字不是跨模型通用证据。先核对目录 SHA，再根据原始 GLB 的父子、世界坐标和蒙皮选择每侧的代表关节。左右按怪物自身方位；胸腹、骨盆在同一模型上可没有各自独立关节，这种情况只出有证据的项。
-- 示例：已验证的雌火龙 `cd37558f…` 中，`MhBone_023` / `027` 是镜像翼中段并分别连接翼膜枝；`014` / `018` 是朝地面运行的腿链, `016` / `020` 是各自脚链上游；`143` 位于沿后轴的 140→146 尾链；`102` 位于 `003`（头）的颈链上游。不能仅凭节点名复制到同系列其他导出。
-- 命名明确的 Rise/Wilds/本地骨架可省略字段；不匹配的 IK 控制器、眼、装饰及重复节点不会作为猜测项展示。
-- 何时核验：换 GLB / 重新导出、替换骨架、改变资产 SHA 时重新读取实际文件；没有明确证据的部位不写入。
+Godot 相机跟随当前模型中心或选取的实际骨骼。不要通过改骨骼数据调整相机。既有 cameraFollowTargets、cameraAnchor、cameraFollowDefault 等字段保留作源身份与兼容数据记录，现行客户端不依赖预设部位映射。新模型以骨骼名称、层级和绑定姿态可解为验收条件。视线跟随另用经过校准的 gazeEyes、gazeHead 和 gazeNeckChain；相机跟随与头眼追视是不同功能。
 
 ### 现行 v2 条目示例
 
@@ -230,11 +205,11 @@ MOD 对象：`id`（唯一，`[a-z0-9][a-z0-9_-]{0,31}`）、`title`（功能显
         "怪物猎人：世界"
       ],
       "species": "兽龙种",
-      "detail": "完整体 · 原版骨骼动作",
-      "detailEn": "Intact model · source skeletal motions",
-      "iconFile": "Glavenus_Icon.png",
-      "iconSize": 29269,
-      "iconSha": "36ad9b54aca7ca30fcf6a444624496570528523bcbce910aff008d09399741fd",
+      "detail": "斩龙",
+      "detailEn": "Glavenus",
+      "iconFile": "Glavenus_Icon_Game.png",
+      "iconSize": 114714,
+      "iconSha": "659fa2f9eec114db152b91f2d8fff39115b3881c3eff087908551fbdc077bfa8",
       "releaseTag": "glavenus-world-2026-12-27",
       "file": "Glavenus_All_Actions.glb",
       "size": 101958176,
@@ -331,9 +306,9 @@ python monster-models/validate_submission.py monster-models/catalog.json --catal
 
 [合并组 em080.json](catalog/groups/em080.json) 是生成文件，可作为完整资产校验输入，不作作者编辑入口。单模型收件的 `entry.json` 是校验暂存文件（信息与功能合并后的模型对象），不直接上传替代 v2 配置。新增族时将自己的信息、功能文件成对放入作者目录后生成。
 
-### VFM1（可选）
+### 原始动作与位移
 
-`rootMotion` 包含 `baseSha/releaseTag/file/size/sha`，`file` 扩展名为 .vfm。二进制采用大端编码：4 字节 magic 0x56464d31；u16 SHA 文本长度及 UTF-8 SHA；u16 动作数；每动作 u16 名称长度及 UTF-8 名称、f32 采样间隔、u16 采样数、u8 轨道数；每轨道 u16 骨名长度及 UTF-8 骨名、samples×3 个 f32 位置偏移。第一组偏移固定为 0。仅用于在已移除水平位移的基础动画上还原原版位移。
+完整 GLB / 分离 VSM1 保持原始采样及位移；既有 VFM 引用作为资源兼容数据保留，说明见 [根位移与动作保真](../docs/rendering/ROOT_MOTION.md)。新投稿不要先移除原水平位移再依赖另外的预览开关。
 
 ## 5. 校验、投稿与发布
 
@@ -380,14 +355,12 @@ python monster-models/validate_submission.py monster-models/catalog.json --catal
 - 资源清单应区分逻辑 EM 编号与实际模型路径。部分作品的网格/材质使用另一套模型编号，动作仍使用 EM 编号；必须通过实际文件清单和模型、骨名及动作匹配确认，不能仅按文件名前缀推测。《荒野》如 `Art/Model/Character/ch90/<编号>/<形态>` 与 `Motion/Enemy/em<四位编号>/<形态>`；高精度流式资源位于 `streaming/Art/Model/Character/...`，需同时提取。保留原目录结构。
 - 模型 `.mesh`、材质 `.mdf2`、贴图 `.tex`、流式网格和贴图应配套。动作 `.motlist` 可能包含独立 `.mot` 引用及基础动作库继承。解析引用、继承和覆盖后逐个导出真实骨骼动作，不将 motion tree、事件或材质曲线计为独立完整动作；不可仅凭动作容器数量推算动作数。原生 `.jcns` 关节约束、`.chain2` 物理链与其他辅助骨骼驱动应按实际版本判断是否需要烘焙。原始骨骼约束能解析时，按真实骨哈希和父子关系进行评价、烘焙并核对最终姿态；未复刻的实时物理链、碰撞、粒子须单独声明。
 - 大骨架按实际顶点使用的骨骼划分渲染调色板，再核验每个 JOINTS_0 数据及绑定矩阵；同一关节变换应驱动所有共享该关节的调色板。多 skin 分别映射骨矩阵；局部 mesh MOD 骨架校验仍要求单 skin，故多调色板仅用于无局部 MOD 的基础/完整变种模型。
-- 控制体积时优先去重完全相同的动画时间/值缓冲区、重复引用与无引用资源；必要时对连续曲线做有误差上界的关键帧缩减，核对压缩前后多个采样时点的位移、四元数与骨骼缩放。保留材质透明通道和原始贴图分辨率，不用删除有效动作或网格来满足 384 MiB 限制。VFM1 位移侧车绑定最终压缩 GLB 的 SHA-256，并逐动作检查可还原的水平位移。
+- 控制体积时优先去重完全相同的动画时间/值缓冲区、重复引用与无引用资源；必要时对连续曲线做有误差上界的关键帧缩减，核对压缩前后多个采样时点的位移、四元数与骨骼缩放。保留材质透明通道和原始贴图分辨率，不用删除有效动作或网格来满足 384 MiB 限制。逐动作核验根位移是否保留，分离动作与静态模型分别计算 SHA。
 
 
-## 局部动作的完整体预览
+## 局部动作与面部事件
 
-`previewLayers` 是模型级可选数组，每项声明 `baseAnimation`（完整静止站姿的动作原名）、`clips`（精确局部动作原名列表）、`replaceNodes`（仅覆盖列出的骨骼局部矩阵）及可选 `additiveRotationNodes`（相对绑定姿态旋转，叠加至基础动作）。两类节点不得重叠，局部动作只允许归入一个组，基础动作不得属于任何局部组。用原 GLB 的真实骨骼名和动作名，不得猜测或使用整骨架掩码。适用于眨眼、面部、颈部等局部动作，不应修改四肢等无关通道。预览保留源动作名称、时长、循环控制，未指定动作按原样完整播放。发布前对照源动画检查掩码范围和全身姿势。
-
-
+源独立局部动作保留名称、时序、通道和原骨架。未确定姿势叠加、原始面部事件或动画状态机时单列限制。当前 Godot 不自动混入其他动作作为完整体补姿；既有 previewLayers 数据保留作来源记录，不作为新投稿必填项。
 
 ### 视线跟随
 
@@ -545,7 +518,7 @@ prefab 无 socket 且 relative transform 真等于原根坐标时，才可写 pa
 - `schema:2` 可声明 `motionMode:local-rest-v1`、`rootJoint`、`translationJoints` 与 `attachmentCalibrationSha`。转移经验证的本地静止基准旋转差，保留目标原节长和缩放；只复制已证等绑坐标系的实际动画根位移，不猜位移比例。配件链接及缰绳 pin 以该目标身体的真实绑定基准校准，运行时从它的实时世界矩阵取变换。校准 SHA 必须等于目标身体 SHA。无来源依据的新增权重骨、不同父链、缺少物理或动画时不自动套原骸。
 - `originalNodes` 为原身体可见且独立管理的网格。各 `variants` 仅列真实可见目标网格、完整正权重关节、该体特有配色和允许搭配的原生装备。每个真实套装都必须有唯一原配置与可核对文件。单文件限 96 MiB，完整一套连同身体限 128 MiB。切勿提供无匹配鞍具后产生断尾的假组合。
 - `requiredNodes` 只记录实证保留的结构性外观（如遮住原剪裁的头尾护甲），用真实鞍具资源 ID → 网格名数组。关掉鞍具时只隐藏非结构鞍具；适用的缰绳与背袋仍独立。通过挂接前后正、侧图与代表动作抽帧确认鞍座真正消失，身体仍完整。静态/有限近似的缰绳不要标成游戏原版动态。
-- 对每件真实资源保存大小、SHA256、来源与预览。提交前同时跑作者校验器、旧客户端/新版真解析器以及 GLB 实际骨架/正权重审计。无正权重证明或查不到真实套来源则留待适配，不给猜测的配置。
+- 对每件真实资源保存大小、SHA256、来源与预览。提交前运行作者校验器、当前 Godot 导入及 GLB 骨架/正权重审计。无正权重证明或查不到真实套来源则留待适配，不给猜测的配置。
 
 - `bodyProfiles.schema:3` 才能接真实额外动作。目标完整 GLB 中仅允许 `nativeAux.animatedNodes` 的原生 TRS 轨道，动作名与主角色的原始动作逐字对应；`nativeAux.restNodes` 只保留实际绑定姿态、挂点和原真实父链，不得冒充动态。不要改写主骨或把 650 份主动画复制进目标。可先烘游戏真实 JCNS 的额外局部骨结果，再由客户端在共享骨驱动前应用；这种烘焙仅随已验证的原动作，手调姿势时使用绑定姿态，不对外宣称交互实时物理。不能确认的正权重骨不得忽略或随意接到 root。
 
@@ -576,14 +549,14 @@ prefab 无 socket 且 relative transform 真等于原根坐标时，才可写 pa
 - [动作验收](../docs/validation/VALIDATION_20261224_ACTIONS.md)
 - [鹭鹰龙材质](../docs/validation/SEIKRET_MATERIALS.md)与[物理验收](../docs/validation/SEIKRET_PHYSICS.md)
 
-外观自定义组合按本文色槽、原始 UV、遮罩及配件校准规范提交；不因文件重排改变现有外观码或原资源身份。
+外观自定义组合按本文色槽、UV、遮罩及配件校准规范提交；文件重排不得改变资源身份。
 
 
 ## 7. 功能接口
 
 ### 7.1 原参数物理
 
-在独立换装配置内，基础体使用 `bodyProfiles.physics`，特殊身体使用 `bodyProfiles.variants[].physics`。引用字段必须恰好为：
+独立模型使用顶层 `physics`，分离动作底模使用 `motionSplit.physics`。在独立换装配置内，基础体使用 `bodyProfiles.physics`，特殊身体使用 `bodyProfiles.variants[].physics`。引用字段必须恰好为：
 
 | 字段 | 类型及要求 |
 |---|---|
@@ -595,39 +568,33 @@ prefab 无 socket 且 relative transform 真等于原根坐标时，才可写 pa
 | sha | 配置实际 64 位小写 SHA-256 |
 | defaultEnabled | 布尔，必填，仅验证通过的链组可默认启用 |
 
-独立配置 `schema=1`、`mode=source-parameter-reconstruction-v1`，必须绑定实际 bodyId 与 assetSha；chains 1–32 组，每组实际节点 2–16，非末端驱动节点不得重复。仅对经原始层级、正权重和动画通道校验的骨链启用，不覆盖原动作骨骼；独立身体要求已核实的辅助静止骨。详细字段、阈值、原源文件版本、120Hz 求解及边界见 [物理投稿规范](../docs/physics/PHYSICS_CONTRIBUTOR_ADDENDUM.md)。下载、SHA、身份或骨架校验失败不应用；仅完全匹配的内置配置可作为后备。播放设置可关闭物理；暂停、姿势编辑、切换动作或模型及异常时间间隔时重置。当前仅已验证的普通体、0090、0100、0140，八组链。其他未证实的碰撞、布料、链接及专用引擎算法不宣称复刻。
+独立配置 `schema=1`、`mode=source-parameter-reconstruction-v1`，必须绑定实际 bodyId 与 assetSha；chains 1–32 组，每组实际节点 2–16，非末端驱动节点不得重复。仅对经原始层级、正权重和动画通道校验的骨链启用，不覆盖原动作骨骼；独立身体要求已核实的辅助静止骨。详细字段、阈值、原源文件版本、120Hz 求解及边界见 [物理投稿规范](../docs/physics/PHYSICS_CONTRIBUTOR_ADDENDUM.md)。下载、SHA、身份或骨架校验失败不应用；仅完全匹配的内置配置可作为后备。播放设置可关闭物理；暂停、姿势编辑、切换动作或模型及异常时间间隔时重置。各模型、身体和分离动作版本以现行资源专属配置及验收记录为准；不得套用其他模型的链参数。其他未证实的碰撞、布料、链接及专用引擎算法不宣称复刻。
 
-### 7.2 火焰材质及原始动作缩放
+### 7.2 火焰与材质
 
-`fireCards` 为可选 1–4 项数组，每项 `node`（实际可见节点）、`primitive`（0–31）、`baseImage/noiseImage`（0–255 且不同）、`baseSha/noiseSha`（64 位小写 SHA-256）、`tile`（0.01–8）、`rate`（−2–2）、`intensity`（0–8）、`alpha`（0–4）、`cutoff`（0–1）。原 primitive 的 UV0 与 baseColorTexture 必须精确对应；图像为内嵌 PNG，单边 2–1024 像素、每图≤4 MiB，不同图总解码量≤2,097,152 像素。仅作用于真实原纹理绑定，错误配置或设备不支持时保留静态外观。原纹理滚动是近似材质公式，和独立物理链不是同一功能。
+火焰卡片接口、图像校验、颜色层和源向量场处理参见 [当前 Godot 火焰材质规范](../docs/rendering/FIRE_CARDS.md)。极端缩放及局部动作异常按 [动作验收](../docs/rendering/PREVIEW_SCALE.md) 定位原轨。不使用运行时未接入的预览覆盖字段修补基础 GLB。
 
-`previewScale` 可选对象包含 `baseSha`（实际 GLB）、`root`（唯一整模根骨）、`clips`（1–32 个唯一原动作内部名）。仅在源 glTF 可证明极端且恒定的整模缩放时使用；运行时要求正行列式、绑定相对均匀比例 0.005–0.02，仅预览恢复绑定缩放，保持原位移和旋转。「播放设置 → 原始动作缩放」开启停用校正，不修改文件、其他动作、社区动作或姿势。
+### 7.3 自定义外观
 
-### 7.3 外观码 VCP1
-
-仅承载真实色槽，不传模型文件、装备、动作或个人信息。先选择匹配模型、身体及装备，再打开自定义外观的配色管理。码前缀 `VCP1-`，后为无填充 Base64URL，最长 110 字符（导入允许最多 8 个额外首尾空白字符）。
-
-二进制：12 字节身份指纹；1–20 个按色槽 ID 字典序排列的三字节 RGB；4 字节大端 CRC32。指纹为 SHA-256 的前 12 字节；依次处理固定字串 `Valstrax/VCP1`、实际模型 ID、当前身体/装备选择身份字串、排序后的色槽 ID；每段 UTF-8 前写 4 字节大端长度。仅资源 SHA 更新不失效。CRC32 用于检错，不是签名。导入必须符合当前身份、全部实际色槽和允许色限制；无效字符、非规范编码、错位或异常长度不会应用。
-
-本机配色 JSON 版本 1，包含 `version/model/revision/outfit/outfitRevision/colours` 六字段；revision 为 64 位十六进制 SHA，独立身体缺省时 outfitRevision 可为空；colours 为全部实际颜色槽的 `#RRGGBB`，无额外字段，最大 16384 字符。原始贴图、当前身体与装备不因默认颜色恢复而被修改。配色仅在真实外观控制配置存在时提供。
-
-实际转换与验证见 [渲染规范](../docs/rendering/FIRE_CARDS.md)、[物理规范](../docs/physics/SOURCE_PHYSICS.md)、[预览缩放](../docs/rendering/PREVIEW_SCALE.md)、[动作验证](../docs/validation/VALIDATION_20261224_ACTIONS.md)、[材质验证](../docs/validation/SEIKRET_MATERIALS.md)。普通用户操作见 [使用手册](../docs/USER_GUIDE.md)。
+颜色使用已验证的材质色槽、PNG 遮罩、UV 与允许值。当前 Godot 可保存本机外观选择、配色、装扮及适配的预设；以实际资源可用操作为准。外观码旧交换数据不属于现行 Godot 查看器的可用操作，待完成独立界面与兼容验收后再启用。
 
 ## 可选原始模型功能
 
-- `eyeVisibility` 绑定当前 GLB 的 `baseSha`。`openNodes` 和 `closedNodes` 仅填原模型的独立眼睑网格；闭眼网格同时列入 `hiddenNodes`，旧客户端保持默认睁眼。两个集合不得重叠或与 MOD、换装及其他状态控制冲突。按源动画完整名称、原始帧率 `sourceFps` 和闭眼帧区间 `clips` 编写；区间不得超过实际动画。不得推测未验证的动画名称、闭眼时机或眼睑结构。可选 `blinkPattern` 仅接受原游戏已验证的两组时长参数，由用户主动开启，默认不替代原始动画状态。
-- `visibilityModes` 适用于基础 GLB 已有的可移除网格。每项使用 `id/title/baseSha/hideNodes/defaultEnabled`；SHA 等于当前基础 GLB，隐藏集合包含 1–128 个唯一实际网格。不得隐藏静态隐藏节点、动态眼部、其他 MOD 或可替换身体控制的部件。切换仅改变原模型网格的可见性，可恢复原部件；不增加虚构模型附件。旧客户端忽略此独立功能字段。
+- `eyeVisibility` 绑定当前 GLB 的 `baseSha`。`openNodes` 和 `closedNodes` 仅填原模型的独立眼睑网格；闭眼网格同时列入 `hiddenNodes`，无动态眼睑配置时保持默认睁眼。两个集合不得重叠或与 MOD、换装及其他状态控制冲突。按源动画完整名称、原始帧率 `sourceFps` 和闭眼帧区间 `clips` 编写；区间不得超过实际动画。不得推测未验证的动画名称、闭眼时机或眼睑结构。可选 `blinkPattern` 仅接受原游戏已验证的两组时长参数，由用户主动开启，默认不替代原始动画状态。
+- `visibilityModes` 适用于基础 GLB 已有的可移除网格。每项使用 `id/title/baseSha/hideNodes/defaultEnabled`；SHA 等于当前基础 GLB，隐藏集合包含 1–128 个唯一实际网格。不得隐藏静态隐藏节点、动态眼部、其他 MOD 或可替换身体控制的部件。切换仅改变原模型网格的可见性，可恢复原部件；不增加虚构模型附件。不支持该配置时维持基础显隐。
 - 独立模型可使用顶层 `physics` 描述符：`schema:1, assetSha, releaseTag, file, size, sha, defaultEnabled`。配置为同仓库 Release 内不超过 65536 字节的 JSON，须完整校验后再更新指针。拒绝模型 SHA、骨架关系、源配置或动画通道不匹配。带 `allowConstantAuthored` 的独立配置须校验原动画所有目标骨骼含终端的旋转与缩放键在各个动作内恒定、无平移通道；不得覆盖变化的原始动作。源参数重建不等于复制原游戏物理解算器，碰撞及未知参数不得编造。
 - 功能描述符均位于对应 EM 的 features JSON，不更改信息索引字段、不新增不兼容的 `mods.kind`。基础 GLB 变更后必须重新验证各项 SHA 绑定的功能。
-- 具有 `motionSplit` 的模型如需启用物理，保留顶层完整 GLB 的 `physics`，并在 `motionSplit.physics` 提供独立描述符，`assetSha` 为快速加载底模 SHA，默认开关与完整模型一致。配置仅允许同一原始骨链的精确重绑定；逐项核对静态骨架、网格、材质、贴图、全部分离动作目标与 SHA，不允许驱动骨骼覆盖已存在的动作轨道。旧客户端回退完整 GLB 及原物理配置；不支持此接口的其他功能仍不得自动迁移。
-- 同一怪物的不同作品模型保持各自真实模型 ID、SHA、下载缓存与同作品变种关系。`editions.json` 是独立展示分组文件，`schema:1`、`models` 数组项含 `id/family/edition`。family 为已存在且自映射的稳定根模型 ID，不按名称或外观推断作品来源；新增作品版本不得覆盖旧模型 ID。旧客户端忽略该文件。使用 `python monster-models/validate_editions.py monster-models/catalog.json monster-models/editions.json` 校验。
+- 具有 `motionSplit` 的模型如需启用物理，保留顶层完整 GLB 的 `physics`，并在 `motionSplit.physics` 提供独立描述符，`assetSha` 为快速加载底模 SHA，默认开关与完整模型一致。配置仅允许同一原始骨链的精确重绑定；逐项核对静态骨架、网格、材质、贴图、全部分离动作目标与 SHA，不允许驱动骨骼覆盖已存在的动作轨道。不支持分离版本时回退完整 GLB 及原物理配置；不支持此接口的其他功能仍不得自动迁移。
+- 同一怪物的不同作品模型保持各自真实模型 ID、SHA、下载缓存与同作品变种关系。`editions.json` 是独立展示分组文件，`schema:1`、`models` 数组项含 `id/family/edition`。family 为已存在且自映射的稳定根模型 ID，不按名称或外观推断作品来源；新增作品版本不得覆盖旧模型 ID。未配置作品映射时保持原 EM 分组。使用 `python monster-models/validate_editions.py monster-models/catalog.json monster-models/editions.json` 校验。
 
 ## 毛发覆盖材质
 
-`furCoverage` 为可选的本地渲染能力声明，只填写 schema=1、实际 GLB 的 baseSha 以及 1–8 个唯一、真实的标记材质名称。标记材质使用 `valstrax.furCoverage.v1.` 前缀、extras.valstraxFurCoverage=1、MASK/alphaCutoff=0.5；覆盖值保留于内嵌 RGBA PNG 的 alpha，不把透明范围扩大为普通不透明材质。验证实际 GLB 材质参数、UV1 覆盖贴图、UV0 法线、受支持的顶点和内嵌纹理。仅调用客户端预编译的固定实现；不从远程加载 shader 代码或任意着色参数。旧客户端按原 MASK 处理。不推测未还原的源游戏动态特效。资产更新必须重新校验 SHA 绑定的物理、位移与覆盖配置，保持其它目录信息。
+`furCoverage` 为可选的本地渲染能力声明，只填写 schema=1、实际 GLB 的 baseSha 以及 1–8 个唯一、真实的标记材质名称。标记材质使用 `valstrax.furCoverage.v1.` 前缀、extras.valstraxFurCoverage=1、MASK/alphaCutoff=0.5；覆盖值保留于内嵌 RGBA PNG 的 alpha，不把透明范围扩大为普通不透明材质。验证实际 GLB 材质参数、UV1 覆盖贴图、UV0 法线、COLOR_0 和内嵌纹理；当前专用覆盖材质校验器只接受第一组蒙皮属性，需支持八权重时应先完成该渲染路径与校验器验证。普通 GLB 不受此专项限制。仅调用客户端预编译的固定实现；不从远程加载 shader 代码或任意着色参数。无覆盖材质适配时保留原 MASK。不推测未还原的源游戏动态特效。资产更新必须重新校验 SHA 绑定的物理、位移与覆盖配置，保持其它目录信息。
 
 
 ## 8. 快速底模、分离动作与随从
+
+- [八权重补丁与源状态效果](../docs/rendering/ASSET_EXTENSIONS.md)：当前 Godot 专用附件规范；新增资产优先直接保留原生八权重。
 
 - [大型动作库拆分规范](../docs/rendering/MOTION_SPLIT.md)：完整 GLB 保留兼容，快速 GLB 内置动作索引，独立 VSM1 ZIP 分组按需下载；提供双 SHA 锁定的物理描述符。
 - [随从资源规范](companions/README.md)：非 EM 随从使用独立稳定身份、独立 feature 文件、槽位化装备与色层校验。
