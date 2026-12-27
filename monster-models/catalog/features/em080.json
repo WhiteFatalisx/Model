@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em080_00",
+      "sha": "49139cfa75efbf7de52d73bb433662eb836c7b0f35a048556eceeb8445676495",
+      "cameraAnchor": "MhBone_000",
+      "defaultAnimation": "MAIN | em080_00 | 0001",
+      "hiddenNodes": [
+        "LOD0_G90_I3_Ch_EM080_Mt__2"
+      ],
+      "mods": [],
+      "motionSplit": {
+        "baseSha": "49139cfa75efbf7de52d73bb433662eb836c7b0f35a048556eceeb8445676495",
+        "file": "em080_00_QuickLoad_v1.glb",
+        "physics": {
+          "assetSha": "7d1816da5e39bd9d4edd6d3f707809f1c3d89a2a68dcb8b48c1da9af21d7afed",
+          "defaultEnabled": true,
+          "file": "Glavenus_CTC_Physics_QuickLoad.json",
+          "releaseTag": "glavenus-world-2026-12-27",
+          "schema": 1,
+          "sha": "3edc8fac8eed65324d2e9b9fe0e368f496a6b008ee9c142e26cd844429361ba3",
+          "size": 770
+        },
+        "releaseTag": "glavenus-world-2026-12-27",
+        "sha": "7d1816da5e39bd9d4edd6d3f707809f1c3d89a2a68dcb8b48c1da9af21d7afed",
+        "size": 56406212,
+        "version": 1
+      },
+      "physics": {
+        "assetSha": "49139cfa75efbf7de52d73bb433662eb836c7b0f35a048556eceeb8445676495",
+        "defaultEnabled": true,
+        "file": "Glavenus_CTC_Physics.json",
+        "releaseTag": "glavenus-world-2026-12-27",
+        "schema": 1,
+        "sha": "79647107b974000beff022bc92353ba12d9f69d9d7858d1e35c40e51abdfae3e",
+        "size": 770
+      }
+    },
+    {
+      "id": "em080_01",
+      "sha": "e410fda5797043ef551ec7cf17b0c174e23b71a3a26f7e1404a8a5aad367e3ae",
+      "cameraAnchor": "MhBone_000",
+      "defaultAnimation": "MAIN | em080_00 | 0001",
+      "hiddenNodes": [
+        "LOD0_G90_I8_Ch_EM080_01_Mt__2"
+      ],
+      "mods": [],
+      "motionSplit": {
+        "baseSha": "e410fda5797043ef551ec7cf17b0c174e23b71a3a26f7e1404a8a5aad367e3ae",
+        "file": "em080_01_QuickLoad_v1.glb",
+        "physics": {
+          "assetSha": "9be2c10323a5206ab95ca9544a081a27f015e523e8f7892f880d6998290e5590",
+          "defaultEnabled": true,
+          "file": "AcidicGlavenus_CTC_Physics_QuickLoad.json",
+          "releaseTag": "glavenus-world-2026-12-27",
+          "schema": 1,
+          "sha": "78bd28361cd3541e93c7b1a5230bf7c12e97f04e2cf03813d2a6b25426317946",
+          "size": 861
+        },
+        "releaseTag": "glavenus-world-2026-12-27",
+        "sha": "9be2c10323a5206ab95ca9544a081a27f015e523e8f7892f880d6998290e5590",
+        "size": 59432740,
+        "version": 1
+      },
+      "physics": {
+        "assetSha": "e410fda5797043ef551ec7cf17b0c174e23b71a3a26f7e1404a8a5aad367e3ae",
+        "defaultEnabled": true,
+        "file": "AcidicGlavenus_CTC_Physics.json",
+        "releaseTag": "glavenus-world-2026-12-27",
+        "schema": 1,
+        "sha": "dabfa39d77f3d03265a7901a9154df8cf7ab8c5aab6ea8bb875f3885ba3b298e",
+        "size": 861
+      }
+    }
+  ]
+}

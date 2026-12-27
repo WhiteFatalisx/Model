@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em080_00",
+      "em": "em080",
+      "title": "斩龙",
+      "nameEn": "Glavenus",
+      "nameJa": "ディノバルド",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "兽龙种",
+      "detail": "完整体 · 原版骨骼动作",
+      "detailEn": "Intact model · source skeletal motions",
+      "iconFile": "Glavenus_Icon.png",
+      "iconSize": 29269,
+      "iconSha": "36ad9b54aca7ca30fcf6a444624496570528523bcbce910aff008d09399741fd",
+      "releaseTag": "glavenus-world-2026-12-27",
+      "file": "Glavenus_All_Actions.glb",
+      "size": 101958176,
+      "sha": "49139cfa75efbf7de52d73bb433662eb836c7b0f35a048556eceeb8445676495"
+    },
+    {
+      "id": "em080_01",
+      "em": "em080",
+      "variantOf": "em080_00",
+      "title": "硫斩龙",
+      "nameEn": "Acidic Glavenus",
+      "nameJa": "ディノバルド亜種",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "兽龙种",
+      "detail": "完整体 · 原版骨骼动作",
+      "detailEn": "Intact model · source skeletal motions",
+      "iconFile": "AcidicGlavenus_Icon.png",
+      "iconSize": 27853,
+      "iconSha": "b8e29b874d16ff075cc5f345d181dd7c69505a3ef81a400168d38893b240e749",
+      "releaseTag": "glavenus-world-2026-12-27",
+      "file": "AcidicGlavenus_All_Actions.glb",
+      "size": 116405848,
+      "sha": "e410fda5797043ef551ec7cf17b0c174e23b71a3a26f7e1404a8a5aad367e3ae"
+    }
+  ]
+}

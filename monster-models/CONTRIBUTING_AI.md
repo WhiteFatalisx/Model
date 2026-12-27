@@ -36,10 +36,10 @@
 按以下顺序处理转换后的 Blender/GLB 源文件：
 
 1. 选择 LOD0、未破坏的初始形态；排除断尾、断角、破损翼以及强化形态的重复网格。必须保留原版完整尾、角、翼和睁眼状态。不要通过随意删除身体网格解决重叠。必须核对独立完整部位组与损伤替换组：不能仅因组号大于基础身体组就将其视为损伤件。用完整角、翼刃、尾尖、原版贴图及原始模型局部对照确认实际分组，再做正面、侧面预览。
-2. 保留原始骨架、骨名、顺序、层级、逆绑定矩阵、UV、贴图和蒙皮权重。通常仅一个 skin，单个 skin 1–256 根关节，单顶点最多 4 个骨骼权重；渲染节点名称唯一。无局部 mesh MOD 的完整模型若原始加权骨骼超过 256 根，允许为各渲染网格分配独立 skin 骨骼调色板（最多 64 个），每个调色板仍不超过 256 根。不得删除骨骼层级、改变实际权重或合并不相同的关节；应重映射 JOINTS_0 与对应逆绑定矩阵，同一骨在不同调色板中的逆绑定矩阵必须一致。当前局部 MOD 仍仅支持单 skin。
+2. 保留原始骨架、骨名、顺序、层级、逆绑定矩阵、UV、贴图和蒙皮权重。通常仅一个 skin，单个 skin 1–256 根关节，Godot 客户端单顶点允许最多 8 个源骨骼权重；保留原权重，并成对提供 JOINTS_1 / WEIGHTS_1。两组权重合计须归一化，索引均在实际 skin 的关节范围内。兼容旧 Filament 的资产仍使用 4 权重或独立校验的八权重补丁；渲染节点名称唯一。无局部 mesh MOD 的完整模型若原始加权骨骼超过 256 根，允许为各渲染网格分配独立 skin 骨骼调色板（最多 64 个），每个调色板仍不超过 256 根。不得删除骨骼层级、改变实际权重或合并不相同的关节；应重映射 JOINTS_0 与对应逆绑定矩阵，同一骨在不同调色板中的逆绑定矩阵必须一致。当前局部 MOD 仍仅支持单 skin。
 3. 导出所有真实存在的独立原版动作为 glTF animations。动画名称使用原内部名称、保持唯一，关键帧时间单调且有限，旋转四元数归一化。所有动画 sampler 必须至少有两个严格递增的时间点；即使骨骼值固定，也必须在 0 秒和动作结尾重复该值。Filament 1.56 会跳过只有一个时间点的轨道，导致翅膀等部位保持错误的绑定姿势。保留原版位移、旋转、骨骼缩放及源采样时序，不人为更改动作轨迹。相同原始动作块的重复别名可以去重；仅为面部、材质、事件或运动树使用的附属数据不可混作独立骨骼动作。按原坐标系和骨骼空间作转换，禁止通过强制旋转、归零骨骼或随意改权重掩盖扭曲。若使用 VFM，基础动画应已经移除对应水平位移。
 4. 使用 glTF PBR 材质：Base Color 为 sRGB；Normal、Metallic/Roughness 为线性，G 通道为粗糙度、B 通道为金属度。保留必要的 Emissive、Alpha Mask。翼膜按原材质需要设置 doubleSided；透明可使用 KHR_materials_transmission 与 KHR_materials_ior。Filament 1.56 不宜同时使用 clearcoat 与 transmission/IOR。专有着色器、粒子与物理不能等价导入时，注明近似项。
-5. 导出单个 GLB，图片和二进制缓冲区全部嵌入，禁止外部 URI。所有渲染网格必须蒙皮，含 POSITION、JOINTS_0、WEIGHTS_0；禁止 COLOR_1、JOINTS_1、WEIGHTS_1。投稿验证器限定单 skin 基础 GLB JSON 块 ≤64 MiB；无局部 MOD 的多调色板基础 GLB JSON 块 ≤192 MiB；MOD JSON 块 ≤8 MiB。所有完整 GLB 文件仍须 ≤384 MiB。
+5. 导出单个 GLB，图片和二进制缓冲区全部嵌入，禁止外部 URI。所有渲染网格必须蒙皮，含 POSITION、JOINTS_0、WEIGHTS_0；禁止 COLOR_1、JOINTS_2 及更高组、WEIGHTS_2 及更高组。JOINTS_1 与 WEIGHTS_1 必须成对存在，检查两组访问器和合计权重。投稿验证器限定单 skin 基础 GLB JSON 块 ≤64 MiB；无局部 MOD 的多调色板基础 GLB JSON 块 ≤192 MiB；MOD JSON 块 ≤8 MiB。所有完整 GLB 文件仍须 ≤384 MiB。
 
 ## 3. 可切换形态、MOD 与材质
 
@@ -545,6 +545,7 @@ prefab 无 socket 且 relative transform 真等于原根坐标时，才可写 pa
 - `visibilityModes` 适用于基础 GLB 已有的可移除网格。每项使用 `id/title/baseSha/hideNodes/defaultEnabled`；SHA 等于当前基础 GLB，隐藏集合包含 1–128 个唯一实际网格。不得隐藏静态隐藏节点、动态眼部、其他 MOD 或可替换身体控制的部件。切换仅改变原模型网格的可见性，可恢复原部件；不增加虚构模型附件。旧客户端忽略此独立功能字段。
 - 独立模型可使用顶层 `physics` 描述符：`schema:1, assetSha, releaseTag, file, size, sha, defaultEnabled`。配置为同仓库 Release 内不超过 65536 字节的 JSON，须完整校验后再更新指针。拒绝模型 SHA、骨架关系、源配置或动画通道不匹配。带 `allowConstantAuthored` 的独立配置须校验原动画所有目标骨骼含终端的旋转与缩放键在各个动作内恒定、无平移通道；不得覆盖变化的原始动作。源参数重建不等于复制原游戏物理解算器，碰撞及未知参数不得编造。
 - 功能描述符均位于对应 EM 的 features JSON，不更改信息索引字段、不新增不兼容的 `mods.kind`。基础 GLB 变更后必须重新验证各项 SHA 绑定的功能。
+- 具有 `motionSplit` 的模型如需启用物理，保留顶层完整 GLB 的 `physics`，并在 `motionSplit.physics` 提供独立描述符，`assetSha` 为快速加载底模 SHA，默认开关与完整模型一致。配置仅允许同一原始骨链的精确重绑定；逐项核对静态骨架、网格、材质、贴图、全部分离动作目标与 SHA，不允许驱动骨骼覆盖已存在的动作轨道。旧客户端回退完整 GLB 及原物理配置；不支持此接口的其他功能仍不得自动迁移。
 - 同一怪物的不同作品模型保持各自真实模型 ID、SHA、下载缓存与同作品变种关系。`editions.json` 是独立展示分组文件，`schema:1`、`models` 数组项含 `id/family/edition`。family 为已存在且自映射的稳定根模型 ID，不按名称或外观推断作品来源；新增作品版本不得覆盖旧模型 ID。旧客户端忽略该文件。使用 `python monster-models/validate_editions.py monster-models/catalog.json monster-models/editions.json` 校验。
 
 ## 毛发覆盖材质

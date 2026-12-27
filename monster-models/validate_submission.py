@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Offline preflight for the public Valstrax catalog; no network or credentials."""
-import argparse, hashlib, json, mmap, struct, re, math, zlib
+import argparse, hashlib, json, mmap, struct, re, math, zlib, zipfile
 from pathlib import Path
 from validate_appearance import validate_appearance
 from validate_attachments import validate_attachments
@@ -148,55 +148,51 @@ def glb(path, allow_palettes=False, overlay=False, camera_targets=()):
                     {"POSITION", "JOINTS_0", "WEIGHTS_0"} <= attrs.keys(), "skinning attributes"
                 )
                 require(
-                    not ({"COLOR_1", "JOINTS_1", "WEIGHTS_1"} & attrs.keys()),
-                    "unavailable mobile attribute",
+                    "COLOR_1" not in attrs
+                    and ("JOINTS_1" in attrs) == ("WEIGHTS_1" in attrs)
+                    and not any(re.fullmatch(r"(?:JOINTS|WEIGHTS)_[0-9]+",key) and key not in {"JOINTS_0","JOINTS_1","WEIGHTS_0","WEIGHTS_1"} for key in attrs),
+                    "unavailable mobile attribute or incomplete skin influence set",
                 )
-                a = j["accessors"][attrs["JOINTS_0"]]
-                v = j["bufferViews"][a["bufferView"]]
-                require(
-                    a["type"] == "VEC4" and a["componentType"] in (5121, 5123),
-                    "joint indices accessor",
-                )
-                size = 1 if a["componentType"] == 5121 else 2
-                fmt = "<4B" if size == 1 else "<4H"
-                step = v.get("byteStride", 4 * size)
-                off = start + v.get("byteOffset", 0) + a.get("byteOffset", 0)
-                require(
-                    off >= start and off + max(0, a["count"] - 1) * step + 4 * size <= len(b),
-                    "joint index bounds",
-                )
-                require(
-                    all(
-                        max(struct.unpack_from(fmt, b, off + k * step)) < palette_sizes[skin]
-                        for k in range(a["count"])
-                    ),
-                    "joint index outside assigned palette",
-                )
-                if camera_desc and not all(x & camera_weighted for x in camera_desc.values()):
-                    w = j["accessors"][attrs["WEIGHTS_0"]]
-                    wv = j["bufferViews"][w["bufferView"]]
-                    code = {5121: "B", 5123: "H", 5126: "f"}.get(w["componentType"])
-                    require(
-                        code and w["type"] == "VEC4" and w["count"] == a["count"],
-                        "camera weight accessor",
-                    )
-                    wf = "<4" + code
-                    wsize = struct.calcsize(wf)
-                    ws = wv.get("byteStride", wsize)
-                    wo = start + wv.get("byteOffset", 0) + w.get("byteOffset", 0)
-                    require(
-                        wo >= start and wo + max(0, w["count"] - 1) * ws + wsize <= len(b),
-                        "camera weight bounds",
-                    )
-                    palette = skins[skin]["joints"]
-                    for k in range(a["count"]):
-                        ji = struct.unpack_from(fmt, b, off + k * step)
-                        ww = struct.unpack_from(wf, b, wo + k * ws)
-                        camera_weighted.update(
-                            palette[g]
-                            for g, weight in zip(ji, ww)
-                            if weight > 0 and math.isfinite(weight)
-                        )
+                vertex_count = j["accessors"][attrs["POSITION"]]["count"]
+                require(type(vertex_count) is int and vertex_count > 0, "position count")
+                def read_skin_accessor(key, components):
+                    a = j["accessors"][attrs[key]]
+                    v = j["bufferViews"][a["bufferView"]]
+                    code = components.get(a["componentType"])
+                    require(code and a["type"] == "VEC4" and a["count"] == vertex_count
+                            and not a.get("sparse") and v["buffer"] == 0, "skin accessor")
+                    if key.startswith("JOINTS"):
+                        require(not a.get("normalized",False), "normalized joint indices")
+                    else:
+                        require((code == "f" and not a.get("normalized", False))
+                                or (code != "f" and a.get("normalized") is True), "weight normalization")
+                    fmt = "<4" + code
+                    size = struct.calcsize(fmt)
+                    stride = v.get("byteStride", size)
+                    within = a.get("byteOffset", 0)
+                    offset = start + v.get("byteOffset", 0) + within
+                    require(size <= stride <= 252 and within >= 0 and offset >= start
+                            and within + (vertex_count-1)*stride + size <= v["byteLength"]
+                            and offset + (vertex_count-1)*stride+size <= len(b), "skin accessor bounds")
+                    divisor = {"B":255.0,"H":65535.0}.get(code,1.0) if key.startswith("WEIGHTS") else 1.0
+                    def value(k):
+                        raw = struct.unpack_from(fmt,b,offset+k*stride)
+                        return tuple(x/divisor for x in raw) if divisor != 1.0 else raw
+                    return value
+                sets = [0,1] if "JOINTS_1" in attrs else [0]
+                pairs = [(read_skin_accessor(f"JOINTS_{i}",{5121:"B",5123:"H"}),
+                          read_skin_accessor(f"WEIGHTS_{i}",{5121:"B",5123:"H",5126:"f"})) for i in sets]
+                palette = skins[skin]["joints"]
+                for k in range(vertex_count):
+                    mass = 0.0
+                    for read_joints, read_weights in pairs:
+                        ji, ww = read_joints(k), read_weights(k)
+                        require(all(0 <= x < palette_sizes[skin] for x in ji), "joint index outside assigned palette")
+                        require(all(math.isfinite(x) and 0 <= x <= 1 for x in ww), "invalid skin weights")
+                        mass += sum(ww)
+                        if camera_desc and not all(x & camera_weighted for x in camera_desc.values()):
+                            camera_weighted.update(palette[g] for g,weight in zip(ji,ww) if weight > 0)
+                    require(abs(mass-1.0) <= 0.02, "skin weights must normalize across both sets")
         for target, desc in camera_desc.items():
             require(
                 desc & camera_weighted,
@@ -385,6 +381,8 @@ def validate_emission_inheritance(modes):
 
 FATALIS_ORIGINAL = "b194ac8d6d2b4572dd7ef3508211549a925594d6884e0e0b8348b84c300a2989"
 FATALIS_COMPLETE = "8e42831b0174b4140ef182228d8045e392b9d0e699620011376f065325dd05d6"
+FATALIS_FACE_ORIGINAL = "7def6b6cafd17d87688c7917ac6180177129266b6f4c2987430af3a94c101981"
+FATALIS_FACE_COMPLETE = "6445839fffbcf3ff6a6fb58e2001377f3e8cbbe5c5fe5aacd5bc2d3056bb0847"
 
 
 def validate_inline_displacement(r, model_path=None):
@@ -453,7 +451,7 @@ def validate_motion_upgrade(r, root=None, old_asset=None):
         return
     u = r["motionUpgrade"]
     require(isinstance(u, dict) and set(u) == {"baseSha","sha","size","file","releaseTag","nodes"}, "motionUpgrade shape")
-    require(r["id"] == "em013_00" and r["sha"] == u["baseSha"] == FATALIS_ORIGINAL and u["sha"] == FATALIS_COMPLETE, "motionUpgrade verified revision")
+    require(r["id"] == "em013_00" and r["sha"] == u["baseSha"] and (r["sha"],u["sha"]) in {(FATALIS_ORIGINAL,FATALIS_COMPLETE),(FATALIS_FACE_ORIGINAL,FATALIS_FACE_COMPLETE)}, "motionUpgrade verified revision")
     require(isinstance(u["file"],str) and re.fullmatch(r"[A-Za-z0-9_-]{1,100}\.glb",u["file"]) and u["file"] != r["file"] and type(u["size"]) is int and 28 <= u["size"] <= 384*1024*1024, "motionUpgrade asset")
     require(isinstance(u["releaseTag"],str) and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,79}",u["releaseTag"]), "motionUpgrade release")
     require(u["nodes"] == ["MHW_RootMotion","MhBone_000"], "motionUpgrade verified root joints")
@@ -733,6 +731,122 @@ def validate_game_labels(row):
             "visible games must use the base work title, not an expansion label")
 
 
+def validate_split_physics(row, root=None):
+    split = row.get("motionSplit")
+    if not isinstance(split, dict) or "physics" not in split:
+        return
+    require(set(split) == {"version","baseSha","sha","file","size","releaseTag","physics"}
+            and type(split["version"]) is int and split["version"] == 1
+            and split["baseSha"] == row["sha"] and split["sha"] != row["sha"]
+            and re.fullmatch(r"[a-f0-9]{64}",split["sha"])
+            and re.fullmatch(r"[A-Za-z0-9_-]{1,80}\.glb",split["file"])
+            and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,79}",split["releaseTag"])
+            and type(split["size"]) is int and 28 <= split["size"] < row["size"],
+            "split physics revision")
+    require("physics" in row and not row.get("mods"), "split physics requires original pin and plain model")
+    validate_native_physics(split,split["sha"],"body_0000")
+    require(split["physics"]["defaultEnabled"] == row["physics"]["defaultEnabled"],
+            "split physics default must match")
+    if root is None:
+        return
+    base=asset(root,split)
+    full=asset(root,row)
+    graph=physics_doc(base)
+    original=physics_doc(full)
+    index=graph.get("extras",{}).get("valstraxMotionSplit",{})
+    require(index.get("version")==1 and index.get("sourceSha")==row["sha"]
+            and not graph.get("animations") and graph["nodes"]==original["nodes"],
+            "split physics source identity / node hierarchy")
+    require(graph.get("materials")==original.get("materials") and graph.get("textures")==original.get("textures"),
+            "split changed material or texture references")
+    def digest_view(path,doc,index,within=0,span=None):
+        view=doc["bufferViews"][index]
+        with path.open("rb") as f:
+            header=f.read(20);start=28+struct.unpack_from("<I",header,12)[0]
+            count=view["byteLength"]-within if span is None else span
+            require(0<=within and 0<count<=view["byteLength"]-within,"split static buffer span")
+            f.seek(start+view.get("byteOffset",0)+within)
+            b=f.read(count)
+        require(len(b)==count,"split static buffer length")
+        return hashlib.sha256(b).hexdigest()
+    def acc_signature(path,doc,index):
+        a=doc["accessors"][index];v=doc["bufferViews"][a["bufferView"]]
+        require(not a.get("sparse"),"split physics sparse accessor requires dedicated audit")
+        c={5120:1,5121:1,5122:2,5123:2,5125:4,5126:4}[a["componentType"]]
+        typ=a["type"]
+        if typ.startswith("MAT"):
+            dim=int(typ[-1]);elem=dim*((dim*c+3)//4*4)
+        else:elem=c*{"SCALAR":1,"VEC2":2,"VEC3":3,"VEC4":4}[typ]
+        size=(a["count"]-1)*v.get("byteStride",elem)+elem
+        return ({k:x for k,x in a.items() if k not in ("bufferView","byteOffset")},
+                digest_view(path,doc,a["bufferView"],a.get("byteOffset",0),size))
+    def static_equal(old_i,new_i):
+        require(acc_signature(full,original,old_i)==acc_signature(base,graph,new_i),"split changed static accessor")
+    require(len(graph["meshes"])==len(original["meshes"]) and len(graph["skins"])==len(original["skins"])
+            and len(graph["images"])==len(original["images"]),"split static counts")
+    for old,new in zip(original["skins"],graph["skins"]):
+        require({k:v for k,v in old.items() if k!="inverseBindMatrices"}==
+                {k:v for k,v in new.items() if k!="inverseBindMatrices"},"split skin hierarchy")
+        static_equal(old["inverseBindMatrices"],new["inverseBindMatrices"])
+    for old,new in zip(original["meshes"],graph["meshes"]):
+        require({k:v for k,v in old.items() if k!="primitives"}==
+                {k:v for k,v in new.items() if k!="primitives"} and len(old["primitives"])==len(new["primitives"]),
+                "split mesh identity")
+        for a,b in zip(old["primitives"],new["primitives"]):
+            require({k:v for k,v in a.items() if k not in ("attributes","indices","targets")}==
+                    {k:v for k,v in b.items() if k not in ("attributes","indices","targets")}
+                    and a["attributes"].keys()==b["attributes"].keys()
+                    and ("indices" in a)==("indices" in b),"split primitive mapping")
+            for key in a["attributes"]:static_equal(a["attributes"][key],b["attributes"][key])
+            if "indices" in a:static_equal(a["indices"],b["indices"])
+            require(len(a.get("targets",[]))==len(b.get("targets",[])),"split morph target count")
+            for at,bt in zip(a.get("targets",[]),b.get("targets",[])):
+                require(at.keys()==bt.keys(),"split morph target mapping")
+                for key in at:static_equal(at[key],bt[key])
+    for old,new in zip(original["images"],graph["images"]):
+        require({k:v for k,v in old.items() if k!="bufferView"}=={k:v for k,v in new.items() if k!="bufferView"}
+                and digest_view(full,original,old["bufferView"])==digest_view(base,graph,new["bufferView"]),
+                "split changed embedded image")
+    clips=index.get("clips",[])
+    require([c["name"] for c in clips]==[c["name"] for c in original.get("animations",[])],
+            "split clip names/order")
+    targets={ch["target"]["node"] for clip in original["animations"] for ch in clip["channels"]}
+    require(isinstance(index.get("nodes"),list) and len(index["nodes"])==len(targets)
+            and set(index["nodes"])==targets,"split target union differs from source")
+    original_config=json.loads((root/row["physics"]["file"]).read_bytes())
+    split_config=json.loads((root/split["physics"]["file"]).read_bytes())
+    require({**original_config,"assetSha":split["sha"]}==split_config
+            and not split_config.get("allowAnimatedSourceReference")
+            and not split_config.get("allowConstantAuthored"),"split physics config is not an exact re-pin")
+    validate_native_physics(split,split["sha"],"body_0000",root,graph,independent_path=base)
+    target_names={graph["nodes"][i].get("name") for i in targets}
+    driven={j for c in split_config["chains"] for j in c["joints"][:-1]}
+    require(not driven & target_names,"split physics targets authored animation")
+    cursor=0
+    for group in index.get("groups",[]):
+        name=group["file"];length=group["size"];count=group["count"]
+        require(re.fullmatch(r"[A-Za-z0-9_-]{1,100}\.zip",name) and group["start"]==cursor
+                and 0<count<=32 and cursor+count<=len(clips) and 0<length<=32*1024*1024,
+                "split motion group range")
+        p=root/name
+        require(p.is_file() and p.stat().st_size==length,"split motion group length")
+        with p.open("rb") as f:require(hashlib.file_digest(f,"sha256").hexdigest()==group["sha"],"split motion group SHA")
+        with zipfile.ZipFile(p) as z:
+            require(z.namelist()==[c["file"] for c in clips[cursor:cursor+count]],"split motion group contents")
+            for ci,c in enumerate(clips[cursor:cursor+count],cursor):
+                b=z.read(c["file"])
+                require(len(b)==c["size"] and hashlib.sha256(b).hexdigest()==c["sha"],"split clip bytes")
+                magic,rows=struct.unpack_from("<4sI",b)
+                require(magic==b'VSM1' and rows==10*c["tracks"] and len(b)>=8+4*rows,"split clip header")
+                channels={(struct.unpack_from("<i",b,8+i*40)[0],
+                           struct.unpack_from("<i",b,12+i*40)[0]) for i in range(rows//10)}
+                original_channels={(ch["target"]["node"],{"translation":1,"rotation":2,"scale":3}[ch["target"]["path"]])
+                                   for ch in original["animations"][ci]["channels"]}
+                require(len(channels)==rows//10 and channels==original_channels,"split clip target identity")
+        cursor+=count
+    require(cursor==len(clips),"split motion group coverage")
+
+
 def validate_forms(models, full_catalog=False):
     by_id = {}
     for r in models:
@@ -741,6 +855,7 @@ def validate_forms(models, full_catalog=False):
         validate_attachments(r)
         validate_no_shadow(r)
         validate_native_physics(r,r["sha"],"body_0000")
+        validate_split_physics(r)
         validate_eye_visibility(r)
         validate_visibility_modes(r)
         validate_body_profiles(r, validate_appearance=validate_appearance)
@@ -840,6 +955,7 @@ def row(root, r):
     validate_body_profiles(r, root, asset, glb, validate_appearance)
     validate_camera_targets(r)
     p = asset(root, r)
+    validate_split_physics(r,root)
     if "physics" in r:
         validate_native_physics(r,r["sha"],"body_0000",root,physics_doc(p),independent_path=p)
     j, m, names, clips = glb(
