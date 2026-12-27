@@ -46,6 +46,18 @@
       "models": [
         "em081"
       ]
+    },
+    {
+      "id": "bgm-70acf6fa290e4ea085e6",
+      "title": "牧野忠義 - 閃烈なる蒼光_ジンオウガ (World version)",
+      "file": "bgm-70acf6fa290e4ea085e6-208f6e1637fa08a4.flac",
+      "releaseTag": "",
+      "sha": "208f6e1637fa08a4cdbdb3df5b975fa7eb28d951549ae0585f6a445b55e7be0d",
+      "size": 29134171,
+      "format": "flac",
+      "models": [
+        "em057"
+      ]
     }
   ]
 }
