@@ -22,6 +22,18 @@
       "size": 49361880,
       "format": "wav",
       "models": []
+    },
+    {
+      "id": "bgm-2039b29258ce42db9bf8",
+      "title": "裏谷玲央 - 妖艶なる舞 ～ タマミツネ",
+      "file": "bgm-2039b29258ce42db9bf8-38c9fca03b65022f.flac",
+      "releaseTag": "",
+      "sha": "38c9fca03b65022ffbcd7b5655f62d13a76b482b46e33e0882df137b73c4cc17",
+      "size": 24483678,
+      "format": "flac",
+      "models": [
+        "em082"
+      ]
     }
   ]
 }
