@@ -209,55 +209,127 @@ MOD 对象：`id`（唯一，`[a-z0-9][a-z0-9_-]{0,31}`）、`title`（功能显
 - 命名明确的 Rise/Wilds/本地骨架可省略字段；不匹配的 IK 控制器、眼、装饰及重复节点不会作为猜测项展示。
 - 何时核验：换 GLB / 重新导出、替换骨架、改变资产 SHA 时重新读取实际文件；没有明确证据的部位不写入。
 
-### 条目模板
+### 现行 v2 条目示例
 
-以下为字段结构示例。**所有以 REPLACE_ 开头的值和大小数字均须替换成实际文件信息；不得直接提交示例。** 无 MOD 时删除样例 MOD 对象，保留空数组。
+以下使用已发布的斩龙资源，展示同一 ID 和基础 SHA 的两个分区。完整 EM 族包含斩龙与硫斩龙，参见 [info/em080.json](catalog/info/em080.json)、[features/em080.json](catalog/features/em080.json)。下方只摘录原种，展示写法；维护完整族时保留亚种行及顺序。以线上当前文件为准，不要复制现有 ID 作为新条目。
+
+#### 1. 模型信息（info/em080.json）
 
 ```json
 {
-  "id": "em124_00",
-  "em": "em124",
-  "title": "冰呪龙",
-  "nameEn": "Velkhana",
-  "nameJa": "イヴェルカーナ",
-  "game": "怪物猎人：世界 冰原",
-  "games": ["怪物猎人：世界 冰原"],
-  "species": "古龙种",
-  "detail": "完整体 · 原版动作",
-  "releaseTag": "REPLACE_RELEASE_TAG",
-  "file": "Velkhana_All_Actions.glb",
-  "size": 0,
-  "sha": "REPLACE_BASE_SHA256",
-  "iconFile": "Velkhana_Icon.png",
-  "iconSize": 0,
-  "iconSha": "REPLACE_ICON_SHA256",
-  "hiddenNodes": [],
-  "cameraHome": [2.7, 1.2, 4.0],
-  "keyLux": 55000,
-  "fillLux": 24000,
-  "ambientLux": 38000,
-  "loopDefault": true,
-  "displacementDefault": true,
-  "cameraFollowDefault": false,
-  "mods": [
+  "schema": 1,
+  "models": [
     {
-      "id": "ice",
-      "title": "冰铠",
-      "kind": "mesh",
-      "baseSha": "REPLACE_BASE_SHA256",
-      "releaseTag": "REPLACE_RELEASE_TAG",
-      "file": "Velkhana_IceArmor.glb",
-      "size": 0,
-      "sha": "REPLACE_MOD_SHA256",
-      "jointCount": 157,
-      "showNodes": ["REPLACE_EXACT_RENDER_NODE"],
-      "hideNodes": [],
-      "refraction": true,
-      "defaultEnabled": false
+      "id": "em080_00",
+      "em": "em080",
+      "title": "斩龙",
+      "nameEn": "Glavenus",
+      "nameJa": "ディノバルド",
+      "game": "怪物猎人：世界",
+      "games": [
+        "怪物猎人：世界"
+      ],
+      "species": "兽龙种",
+      "detail": "完整体 · 原版骨骼动作",
+      "detailEn": "Intact model · source skeletal motions",
+      "iconFile": "Glavenus_Icon.png",
+      "iconSize": 29269,
+      "iconSha": "36ad9b54aca7ca30fcf6a444624496570528523bcbce910aff008d09399741fd",
+      "releaseTag": "glavenus-world-2026-12-27",
+      "file": "Glavenus_All_Actions.glb",
+      "size": 101958176,
+      "sha": "49139cfa75efbf7de52d73bb433662eb836c7b0f35a048556eceeb8445676495"
     }
   ]
 }
 ```
+
+#### 2. 模型功能（features/em080.json）
+
+基础模型保留完整动作和原参数物理，快速底模提供独立动作组及匹配的物理引用。无 Mod 时保留空数组。字段值均来自已发布资源。
+
+```json
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em080_00",
+      "sha": "49139cfa75efbf7de52d73bb433662eb836c7b0f35a048556eceeb8445676495",
+      "cameraAnchor": "MhBone_000",
+      "defaultAnimation": "MAIN | em080_00 | 0001",
+      "hiddenNodes": [
+        "LOD0_G90_I3_Ch_EM080_Mt__2"
+      ],
+      "mods": [],
+      "motionSplit": {
+        "baseSha": "49139cfa75efbf7de52d73bb433662eb836c7b0f35a048556eceeb8445676495",
+        "file": "em080_00_QuickLoad_v1.glb",
+        "physics": {
+          "assetSha": "7d1816da5e39bd9d4edd6d3f707809f1c3d89a2a68dcb8b48c1da9af21d7afed",
+          "defaultEnabled": true,
+          "file": "Glavenus_CTC_Physics_QuickLoad.json",
+          "releaseTag": "glavenus-world-2026-12-27",
+          "schema": 1,
+          "sha": "3edc8fac8eed65324d2e9b9fe0e368f496a6b008ee9c142e26cd844429361ba3",
+          "size": 770
+        },
+        "releaseTag": "glavenus-world-2026-12-27",
+        "sha": "7d1816da5e39bd9d4edd6d3f707809f1c3d89a2a68dcb8b48c1da9af21d7afed",
+        "size": 56406212,
+        "version": 1
+      },
+      "physics": {
+        "assetSha": "49139cfa75efbf7de52d73bb433662eb836c7b0f35a048556eceeb8445676495",
+        "defaultEnabled": true,
+        "file": "Glavenus_CTC_Physics.json",
+        "releaseTag": "glavenus-world-2026-12-27",
+        "schema": 1,
+        "sha": "79647107b974000beff022bc92353ba12d9f69d9d7858d1e35c40e51abdfae3e",
+        "size": 770
+      }
+    }
+  ]
+}
+```
+
+#### 3. 可选 Mod
+
+以下为 [冰呪龙现行功能分区](catalog/features/em124.json) 中一个 Mod 对象，位于对应模型的 `mods` 数组。model ID、baseSha、骨架、节点及附件必须匹配，不得将此对象套用到其他怪物。
+
+```json
+{
+  "baseSha": "85d25ec264b48c027c3dbf7ff4e5819cb3295c4de7e9aec6063770c5a69583f1",
+  "defaultEnabled": false,
+  "file": "Velkhana_Mesh_Mode_V2.glb",
+  "hideNodes": [
+    "LOD_0_Group_0_Sub_4__Ch_EM024_Mt__2_body"
+  ],
+  "id": "mesh",
+  "jointCount": 157,
+  "kind": "mesh",
+  "releaseTag": "velkhana-mesh-v2",
+  "sha": "0a44d8ecdcf83fb85812f91b1f4cd2d7c83c232ee59523393056a1aac5e2f900",
+  "showNodes": [
+    "Velkhana_MeshV2_Body",
+    "Velkhana_MeshV2_Part"
+  ],
+  "size": 67009640,
+  "title": "龙缝模式"
+}
+```
+
+#### 4. 组装与实际资产校验
+
+在仓库根目录运行。请先将该族实际 Release 附件下载至独立 assets 目录；以下为已发布 EM080 的验证命令：
+
+```sh
+python tools/catalog/split_catalog.py assemble monster-models
+python tools/catalog/split_catalog.py verify monster-models
+python monster-models/validate_submission.py monster-models/catalog/groups/em080.json ./assets
+python monster-models/validate_submission.py monster-models/catalog.json --catalog-only
+```
+
+[合并组 em080.json](catalog/groups/em080.json) 是生成文件，可作为完整资产校验输入，不作作者编辑入口。单模型收件的 `entry.json` 是校验暂存文件（信息与功能合并后的模型对象），不直接上传替代 v2 配置。新增族时将自己的信息、功能文件成对放入作者目录后生成。
 
 ### VFM1（可选）
 

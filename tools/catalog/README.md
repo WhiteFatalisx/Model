@@ -34,3 +34,7 @@ python monster-models/validate_submission.py monster-models/catalog.json --catal
 `python tools/catalog/test_catalog_v2.py monster-models` 可运行真实目录及负样本测试（测试在临时目录运行，不改仓库）；完整模型资产仍使用对应资源验证器。
 
 随从与音乐目录不属于 EM 生成器输入，分别参见 [随从规范](../../monster-models/companions/README.md) 和 [音乐规范](../../monster-models/music/README.md)。快速加载、动作分组、物理与外观依赖写入 features，不在 info 增加技术字段。
+
+## 校验例
+
+直接使用 [EM080 信息文件](../../monster-models/catalog/info/em080.json)及[功能文件](../../monster-models/catalog/features/em080.json)了解当前结构。下载该族 Release 附件至独立 assets 文件夹后，运行 `python monster-models/validate_submission.py monster-models/catalog/groups/em080.json ./assets`。不要以单独 info 或 features 作为完整资产校验输入。

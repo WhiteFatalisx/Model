@@ -28,24 +28,33 @@ Android 不读取 .blend 运行 Blender 驱动器。导出插件对选定帧进�
 
 UTF-8 JSON，不包含脚本或可执行代码。以秒为时间单位。duration: 0 表示单帧定格。loop 是初始循环选项。骨骼的旋转为 xyzw 单位四元数；平移、旋转、缩放均为原基础 GLB 的**绝对局部 TRS**（父级坐标系），不是 Blender matrix_basis、世界坐标或相对叠加值。每个通道可有独立时间轴。不提供的骨骼或通道使用基础 GLB 的绑定局部姿态。
 
-示例结构（签名、骨名和数值需替换为真实导出结果）：
+已登记示例：[岚龙转头定格](em058_00/sample_head_turn.vma)（单帧静态姿势）。以下为同一文件的易读格式，下载原文件时使用目录记录的实际字节；格式化后的 JSON 不具有相同文件哈希。
 
 ~~~json
 {
   "schema": 1,
-  "monsterId": "em086_05",
-  "rigSha256": "REPLACE_WITH_ACTUAL_RIG_SHA256",
-  "title": "自定义姿势",
-  "author": "作者",
-  "duration": 1.0,
-  "loop": true,
-  "tracks": [{
-    "bone": "REPLACE_WITH_ACTUAL_JOINT_NAME",
-    "rotation": {
-      "times": [0.0, 1.0],
-      "values": [0, 0, 0, 1, 0, 0.2, 0, 0.9797959]
+  "monsterId": "em058_00",
+  "rigSha256": "6e6107d797f43a3661c56d5252eb4ce1249b503872dfa9768456e94dbb54f669",
+  "title": "示例：岚龙转头定格",
+  "author": "Valstrax 示例",
+  "duration": 0.0,
+  "loop": false,
+  "tracks": [
+    {
+      "bone": "Head_00",
+      "rotation": {
+        "times": [
+          0.0
+        ],
+        "values": [
+          -0.1427065,
+          0.0149989,
+          0.1034468,
+          0.98423
+        ]
+      }
     }
-  }]
+  ]
 }
 ~~~
 
@@ -80,18 +89,18 @@ rigSha256 不使用整个 GLB 文件的 SHA-256。模型仅更新材质、动画
 
 2. 将动作文件放入 <monsterId>/<id>.vma。ID 只能包含 ASCII 字母、数字、下划线与连字符，长度 1–80；不得覆盖别人的动作 ID。
 
-3. 在 catalog.json 的 actions 增加条目。只有目录中列出且 SHA-256 和大小匹配的文件会被客户端识别。示例：
+3. 在 catalog.json 的 actions 增加条目。下方为现有登记的 [岚龙示例](em058_00/sample_head_turn.vma)，文件 SHA-256 与长度均指原始文件字节。新增动作需使用自己的 ID，重新计算实际长度和 SHA。
 
    ~~~json
    {
-     "id": "rest_pose",
-     "monsterId": "em086_05",
-     "title": "自定义姿势",
-     "author": "作者",
-     "file": "em086_05/rest_pose.vma",
-     "size": 1024,
-     "sha256": "REPLACE_WITH_ACTUAL_FILE_SHA256",
-     "rigSha256": "REPLACE_WITH_ACTUAL_RIG_SHA256"
+     "id": "sample_head_turn",
+     "monsterId": "em058_00",
+     "title": "示例：岚龙转头定格",
+     "author": "Valstrax 示例",
+     "file": "em058_00/sample_head_turn.vma",
+     "size": 315,
+     "sha256": "f58f1701d2b64279b2b37ecf77850ff8c97475bcd55fa418a05fe2e8577a1604",
+     "rigSha256": "6e6107d797f43a3661c56d5252eb4ce1249b503872dfa9768456e94dbb54f669"
    }
    ~~~
 

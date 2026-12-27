@@ -1,0 +1,77 @@
+{
+  "type": "valstrax-godot-scene",
+  "schema": 1,
+  "instances": [
+    {
+      "id": "em080_00-example",
+      "modelId": "em080_00",
+      "modelSha256": "7d1816da5e39bd9d4edd6d3f707809f1c3d89a2a68dcb8b48c1da9af21d7afed",
+      "title": "斩龙",
+      "name": "斩龙",
+      "translation": [
+        -6,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "actionName": "MAIN | em080_00 | 0001",
+      "actionIndex": 0,
+      "time": 0,
+      "speed": 1,
+      "playing": false,
+      "loop": true,
+      "visible": true,
+      "hidden": false,
+      "hiddenBoneControls": []
+    },
+    {
+      "id": "em080_01-example",
+      "modelId": "em080_01",
+      "modelSha256": "9be2c10323a5206ab95ca9544a081a27f015e523e8f7892f880d6998290e5590",
+      "title": "硫斩龙",
+      "name": "硫斩龙",
+      "translation": [
+        6,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "actionName": "MAIN | em080_00 | 0001",
+      "actionIndex": 0,
+      "time": 0,
+      "speed": 1,
+      "playing": false,
+      "loop": true,
+      "visible": true,
+      "hidden": false,
+      "hiddenBoneControls": []
+    }
+  ],
+  "settings": {
+    "snapGround": true,
+    "moveVertical": false,
+    "grid": true,
+    "qualityScale": 1.0,
+    "walls": []
+  }
+}
