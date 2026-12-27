@@ -12,6 +12,16 @@
       "models": [
         "em086"
       ]
+    },
+    {
+      "id": "bgm-06f6020a72d74694a1f9",
+      "title": "银翼的小凶星",
+      "file": "bgm-06f6020a72d74694a1f9-b872190aaab9387a.wav",
+      "releaseTag": "valstrax-bgm",
+      "sha": "b872190aaab9387a789719cbe37acd03cee83ca64c16c2753736a9ec34a5b3d6",
+      "size": 49361880,
+      "format": "wav",
+      "models": []
     }
   ]
 }
