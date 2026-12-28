@@ -156,7 +156,7 @@ features 每行必须重复 `id`（实际身份）与 `sha`（实际基础 GLB S
 | nameEn / nameJa | 可选真实英文、日文名称，各 ≤96 字符。 |
 | game / games | 单作品名称 / 作品名称数组 |
 | species | 物种名称 |
-| detail / detailEn | `detail` 为中文译名，优先使用有出处的中文学名译名，未有可靠译名时保留已有内容；新条目可使用怪物中文名。`detailEn` 为原英文名。每项 ≤100 字符。不得填写完整体、动作数量、材质/骨骼/物理、修复情况或技术说明；这些信息放验收记录。 |
+| detail / detailEn | `detail` 为中文译名，优先参考[萌娘百科怪物猎人系列怪物条目](https://moegirl.uk/index.php?title=%E6%80%AA%E7%89%A9%E7%8C%8E%E4%BA%BA%E7%B3%BB%E5%88%97%2F%E6%80%AA%E7%89%A9%E9%80%9F%E6%9F%A5%E8%A1%A8&variant=zh-cn)的书士队资料卡及正文明确列出的中文学名译名，未有可靠译名时保留已有内容；新条目可使用怪物中文名。`detailEn` 为原英文名。每项 ≤100 字符。不得填写完整体、动作数量、材质/骨骼/物理、修复情况或技术说明；这些信息放验收记录。 |
 | releaseTag | 真实已发布或待创建的 Release 标签；`[A-Za-z0-9][A-Za-z0-9_.-]{0,79}` |
 | file / size / sha | GLB 文件名 / 实际字节数 / 64 位小写 SHA-256 |
 | iconFile / iconSize / iconSha | PNG 文件名 / 实际字节数 / SHA-256；三项同时提供；实际宽高均≤512 像素 |
