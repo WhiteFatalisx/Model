@@ -720,13 +720,13 @@ DLC_GAME_LABELS = {
 
 
 def validate_card_introduction(row):
-    """Keep public card descriptions separate from technical delivery notes."""
+    """Validate public Chinese translations and English names, not technical delivery notes."""
     banned = re.compile(r"完整体|完整模型|原版(?:骨骼)?动作|动作(?:数|数量|列表|库)|[0-9]+\s*(?:个|段)\s*(?:原版)?(?:骨骼)?动作|骨骼数|未(?:复现|移植|还原)|校验|修复(?:版|状态)|自发光参数|SHA-?256|(?:intact|complete)\s+model|(?:original|native|source)\s+(?:skeletal\s+)?(?:motions?|actions?)|motion\s+clips?|not\s+(?:simulated|reproduced|implemented)|real-time\s+(?:CTC|IK|physics)", re.I)
     for key in ("detail", "detailEn"):
         if key in row:
             text=row[key]
             require(isinstance(text,str) and len(text)<=100 and not banned.search(text),
-                    f"{key} must contain only a monster name or nickname: {row.get('id','')}")
+                    f"{key} must contain only a Chinese translated name or English name, not technical details: {row.get('id','')}")
 
 
 def validate_game_labels(row):

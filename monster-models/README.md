@@ -9,6 +9,8 @@
 - [catalog/info/](catalog/info/)：按 EM 的真实模型身份、显示信息和基础资产下载字段。
 - [catalog/features/](catalog/features/)：与 info 精确对应的模型功能、换装、附件及原始动画等配置。
 
+信息分区的 `title` 为游戏中文名，`detail` 为中文学名译名（例：黑龙 → 米拉波雷亚斯）；优先参考[萌娘百科怪物条目](https://moegirl.uk/index.php?title=%E6%80%AA%E7%89%A9%E7%8C%8E%E4%BA%BA%E7%B3%BB%E5%88%97%2F%E6%80%AA%E7%89%A9%E9%80%9F%E6%9F%A5%E8%A1%A8&variant=zh-cn)，无可靠译名不修改已有内容。不得在名称字段填写资源参数。
+
 ## 生成文件（请勿人工编辑）
 
 - [catalog/index-v2.json](catalog/index-v2.json)：新版双分区轻量索引。

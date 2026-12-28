@@ -5,6 +5,7 @@
 ## 文件与编辑规则
 
 - **作者入口**：monster-models/catalog/info/emNNN.json 与 features/emNNN.json。每族必须双文件齐全，所有 info 与 features 对象的 id、sha 与嵌套 sourceForms 顺序精确匹配。新增未知功能字段写 features。
+- `info` 内 `title` 为游戏中文名，`detail` 为中文学名译名；依对应怪物的萌娘百科条目核对，未有明确译名不改旧值。名称调整不得变更 `id`、`sha`、`file`、功能分区或下载记录。
 - **派生文件，禁止人工编辑**：catalog/index-v2.json、catalog/index.json、catalog/groups/emNNN.json、catalog.json。它们同时生成，分别适配新版、v1 与旧完整目录。
 - 所有分区、组、摘要与旧完整目录实行 512 KiB 上限，文件的 SHA-256 以实际 UTF-8 字节计算。正文配置不嵌入大二进制图片或 GLB。
 

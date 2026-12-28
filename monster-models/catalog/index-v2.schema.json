@@ -144,9 +144,13 @@
           "type": "string"
         },
         "detail": {
+          "title": "中文学名译名",
+          "description": "优先采用萌娘百科明确列出的中文学名译名；未有可靠译名保留已有内容。不得填写技术说明。",
           "type": "string"
         },
         "detailEn": {
+          "title": "英文名称",
+          "description": "英文名称；不得填写技术说明。",
           "type": "string"
         },
         "icon": {

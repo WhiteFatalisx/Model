@@ -30,4 +30,4 @@
 - 大型动作及辅助链：EM080 原种 382、硫斩龙 568 动作，完整 GLB 与快速底模均通过资产一致性、分组目标与链冲突检查；详情以 [现行目录](../monster-models/catalog/features/em080.json) 及附件 SHA 为准。Godot headless 逐动作加载与两条实例记录恢复通过；Android 真机性能及原版酸/锈材质事件仍未完成专项验证。
 - [材质专项记录](validation/SEIKRET_MATERIALS.md)、[物理专项记录](validation/SEIKRET_PHYSICS.md)、[源动作数据记录](validation/VALIDATION_20261224_ACTIONS.md) 保留原资产与验证条件。历史记录不代替 Godot 版本的验收。
 
-当前校验器设卡片简介技术词检查、分离动作修订身份检查、VSK8 引用与源状态效果包逐项校验；运行 `python tools/catalog/test_skin_influence_audit.py`、`python tools/catalog/test_source_effect.py` 和源主体预检用例、`python tools/catalog/test_godot_skin8.py monster-models`，确保这些问题不会因规范重排重新引入。
+当前校验器设中文学名译名与英文名称技术词检查、分离动作修订身份检查、VSK8 引用与源状态效果包逐项校验；运行 `python tools/catalog/test_skin_influence_audit.py`、`python tools/catalog/test_source_effect.py` 和源主体预检用例、`python tools/catalog/test_godot_skin8.py monster-models`，确保这些问题不会因规范重排重新引入。
