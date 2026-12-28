@@ -46,3 +46,7 @@
 - [鹭鹰龙材质](validation/SEIKRET_MATERIALS.md) · [鹭鹰龙物理](validation/SEIKRET_PHYSICS.md)
 
 历史记录限定于当时的资产与测试环境。新版本必须重新验收发生变化的功能。
+
+## 动作拆分 V2 验收
+
+按[拆分规范](rendering/MOTION_SPLIT.md)检查逐动作源字节、真实眼睑事件、形态节点所有权、逐动作骨链兼容性及独立实例。未解析源事件、碰撞或真机未验证的功能须如实记录。

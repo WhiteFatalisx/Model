@@ -748,9 +748,10 @@ def validate_split_physics(row, root=None):
         return
     require(isinstance(split,dict), "split revision object")
     with_physics = "physics" in split
+    version=split.get("version")
     keys={"version","baseSha","sha","file","size","releaseTag"}
-    require(set(split)==(keys|{"physics"} if with_physics else keys)
-            and type(split["version"]) is int and split["version"] == 1
+    optional={"physics"} if version==1 else {"physics","sourcePhysics","eyeVisibility","visibilityModes"}
+    require(keys<=set(split)<=keys|optional and type(version) is int and version in (1,2)
             and split["baseSha"] == row["sha"] and split["sha"] != row["sha"]
             and re.fullmatch(r"[a-f0-9]{64}",split["sha"])
             and re.fullmatch(r"[A-Za-z0-9_-]{1,80}\.glb",split["file"])
@@ -758,15 +759,30 @@ def validate_split_physics(row, root=None):
             and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,79}",split["releaseTag"])
             and type(split["size"]) is int and 28 <= split["size"] < row["size"],
             "split revision pin")
-    require(not row.get("mods") and ("physics" in row)==with_physics,"split model feature compatibility")
-    for field in ("appearance","attachedSkins","bodyProfiles","bodyAttachments","bodyConfiguration","nativePhysics",
-                  "sourceEffect","sourceEffectPack","eyeVisibility","godotSkin8","skin8","inlineDisplacement",
-                  "previewScale","furCoverage","visibilityModes","motionUpgrade"):
+    require(not row.get("mods"),"split model feature compatibility")
+    for field in ("appearance","attachments","attachedSkins","bodyProfiles","bodyAttachments","bodyConfiguration","nativePhysics",
+                  "sourceEffect","sourceEffectPack","godotSkin8","skin8","inlineDisplacement",
+                  "previewScale","furCoverage","motionUpgrade"):
         require(field not in row,"split incompatible feature: "+field)
+    for field in ("eyeVisibility","visibilityModes"):
+        require((field in row)==(field in split) and (version==2 or field not in row),"split explicit feature pin: "+field)
+        if field in row:
+            original=row[field]
+            remapped=([{**m,"baseSha":split["sha"]} for m in original] if field=="visibilityModes"
+                      else {**original,"baseSha":split["sha"]})
+            require(split[field]==remapped,"split changed source feature: "+field)
+            require(all(m["baseSha"]==row["sha"] for m in (original if field=="visibilityModes" else [original])),
+                    "source feature identity: "+field)
+    if version==1:
+        require(("physics" in row)==with_physics,"legacy physics pin")
+    else:
+        require(not ("physics" in row and not with_physics) and
+                ("sourcePhysics" in split)==(with_physics and "physics" not in row),"split physics evidence")
     if with_physics:
+        source_ref=row.get("physics",split.get("sourcePhysics"))
+        validate_native_physics({"physics":source_ref},row["sha"],"body_0000")
         validate_native_physics(split,split["sha"],"body_0000")
-        require(split["physics"]["defaultEnabled"] == row["physics"]["defaultEnabled"],
-                "split physics default must match")
+        require(split["physics"]["defaultEnabled"] == source_ref["defaultEnabled"],"split physics default must match")
     if root is None:
         return
     base=asset(root,split)
@@ -803,7 +819,7 @@ def validate_split_physics(row, root=None):
     def static_equal(old_i,new_i):
         require(acc_signature(full,original,old_i)==acc_signature(base,graph,new_i),"split changed static accessor")
     require(len(graph["meshes"])==len(original["meshes"]) and len(graph["skins"])==len(original["skins"])
-            and len(graph["images"])==len(original["images"]),"split static counts")
+            and len(graph.get("images",[]))==len(original.get("images",[])),"split static counts")
     for old,new in zip(original["skins"],graph["skins"]):
         require({k:v for k,v in old.items() if k!="inverseBindMatrices"}==
                 {k:v for k,v in new.items() if k!="inverseBindMatrices"},"split skin hierarchy")
@@ -823,7 +839,7 @@ def validate_split_physics(row, root=None):
             for at,bt in zip(a.get("targets",[]),b.get("targets",[])):
                 require(at.keys()==bt.keys(),"split morph target mapping")
                 for key in at:static_equal(at[key],bt[key])
-    for old,new in zip(original["images"],graph["images"]):
+    for old,new in zip(original.get("images",[]),graph.get("images",[])):
         require({k:v for k,v in old.items() if k!="bufferView"}=={k:v for k,v in new.items() if k!="bufferView"}
                 and digest_view(full,original,old["bufferView"])==digest_view(base,graph,new["bufferView"]),
                 "split changed embedded image")
@@ -834,15 +850,39 @@ def validate_split_physics(row, root=None):
     require(isinstance(index.get("nodes"),list) and len(index["nodes"])==len(targets)
             and set(index["nodes"])==targets,"split target union differs from source")
     if with_physics:
-        original_config=json.loads((root/row["physics"]["file"]).read_bytes())
-        split_config=json.loads((root/split["physics"]["file"]).read_bytes())
-        require({**original_config,"assetSha":split["sha"]}==split_config
-                and not split_config.get("allowAnimatedSourceReference")
-                and not split_config.get("allowConstantAuthored"),"split physics config is not an exact re-pin")
+        source_ref=row.get("physics",split.get("sourcePhysics"))
+        def read_physics(ref):
+            with (root/ref["file"]).open("rb") as f:raw=f.read(65537)
+            require(len(raw)==ref["size"] and hashlib.sha256(raw).hexdigest()==ref["sha"],"physics evidence SHA/size")
+            return json.loads(raw)
+        original_config=read_physics(source_ref)
+        split_config=read_physics(split["physics"])
+        expected={**original_config,"assetSha":split["sha"]}
+        if version==2:
+            require("splitSourceSha" not in original_config and original_config["assetSha"]==row["sha"],"source physics identity")
+            expected["splitSourceSha"]=row["sha"]
+        require(expected==split_config,"split physics config is not an exact re-pin")
+        # Static rig, hierarchy, rest lengths, gravity, damping and bounds checked
+        # independently; VSM tracks are authenticated below and at playback.
         validate_native_physics(split,split["sha"],"body_0000",root,graph,independent_path=base)
-        target_names={graph["nodes"][i].get("name") for i in targets}
-        driven={j for c in split_config["chains"] for j in c["joints"][:-1]}
-        require(not driven & target_names,"split physics targets authored animation")
+        if version==1:
+            require(not split_config.get("allowAnimatedSourceReference") and not split_config.get("allowConstantAuthored"),
+                    "legacy split physics authored policy")
+            target_names={graph["nodes"][i].get("name") for i in targets}
+            driven={j for c in split_config["chains"] for j in c["joints"][:-1]}
+            require(not driven & target_names,"split physics targets authored animation")
+    def source_span(f,doc,accessor_index,components):
+        a=doc["accessors"][accessor_index];v=doc["bufferViews"][a["bufferView"]]
+        require(a["componentType"]==5126 and a["type"]=={1:"SCALAR",3:"VEC3",4:"VEC4"}[components] and
+                not a.get("sparse") and not a.get("normalized"),"split source accessor type")
+        count=a["count"];stride=v.get("byteStride",components*4);within=a.get("byteOffset",0)
+        size=(count-1)*stride+components*4
+        require(v["buffer"]==0 and 0<count<=200000 and components*4<=stride<=252 and
+                0<=within and within+size<=v["byteLength"],"split source accessor span")
+        f.seek(12);start=28+struct.unpack("<I",f.read(4))[0]
+        f.seek(start+v.get("byteOffset",0)+within);payload=f.read(size)
+        require(len(payload)==size,"short source motion span")
+        return count,stride,size,payload
     cursor=0
     for group in index.get("groups",[]):
         name=group["file"];length=group["size"];count=group["count"]
@@ -859,11 +899,29 @@ def validate_split_physics(row, root=None):
                 require(len(b)==c["size"] and hashlib.sha256(b).hexdigest()==c["sha"],"split clip bytes")
                 magic,rows=struct.unpack_from("<4sI",b)
                 require(magic==b'VSM1' and rows==10*c["tracks"] and len(b)>=8+4*rows,"split clip header")
-                channels={(struct.unpack_from("<i",b,8+i*40)[0],
-                           struct.unpack_from("<i",b,12+i*40)[0]) for i in range(rows//10)}
-                original_channels={(ch["target"]["node"],{"translation":1,"rotation":2,"scale":3}[ch["target"]["path"]])
-                                   for ch in original["animations"][ci]["channels"]}
-                require(len(channels)==rows//10 and channels==original_channels,"split clip target identity")
+                descriptors=list(struct.iter_unpack("<10i",b[8:8+rows*4]))
+                channels=original["animations"][ci]["channels"]
+                require(len(channels)==len(descriptors),"split clip track count")
+                digest=hashlib.sha256();seen=set();key_count=0;duration=0.0
+                with full.open("rb") as source:
+                    for item,channel in zip(descriptors,channels):
+                        node,kind,step,ta,n,tstride,tspan,va,vstride,vspan=item
+                        target=channel["target"];sampler=original["animations"][ci]["samplers"][channel["sampler"]]
+                        expected_kind={"translation":1,"rotation":2,"scale":3}[target["path"]]
+                        interp=sampler.get("interpolation","LINEAR")
+                        require(node==target["node"] and kind==expected_kind and interp in ("LINEAR","STEP") and
+                                step==int(interp=="STEP"),"split clip target/interpolation")
+                        t=source_span(source,original,sampler["input"],1)
+                        v=source_span(source,original,sampler["output"],4 if kind==2 else 3)
+                        require((n,tstride,tspan)==t[:3] and (n,vstride,vspan)==v[:3] and
+                                ta>=8+rows*4 and va>=8+rows*4 and ta+tspan<=len(b) and va+vspan<=len(b) and
+                                b[ta:ta+tspan]==t[3] and b[va:va+vspan]==v[3],"split changed source motion bytes")
+                        for off,span in ((ta,tspan),(va,vspan)):
+                            if (off,span) not in seen:
+                                digest.update(b[off:off+span]);seen.add((off,span))
+                        key_count+=n;duration=max(duration,struct.unpack_from("<f",b,ta+(n-1)*tstride)[0])
+                require(key_count==c["keys"] and abs(duration-c["length"])<=1e-6 and digest.hexdigest()==c["spanSha"],
+                        "split clip key count/duration/source digest")
         cursor+=count
     require(cursor==len(clips),"split motion group coverage")
 

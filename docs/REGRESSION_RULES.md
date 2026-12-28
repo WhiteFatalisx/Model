@@ -31,3 +31,7 @@
 - [材质专项记录](validation/SEIKRET_MATERIALS.md)、[物理专项记录](validation/SEIKRET_PHYSICS.md)、[源动作数据记录](validation/VALIDATION_20261224_ACTIONS.md) 保留原资产与验证条件。历史记录不代替 Godot 版本的验收。
 
 当前校验器设中文学名译名与英文名称技术词检查、分离动作修订身份检查、VSK8 引用与源状态效果包逐项校验；运行 `python tools/catalog/test_skin_influence_audit.py`、`python tools/catalog/test_source_effect.py` 和源主体预检用例、`python tools/catalog/test_godot_skin8.py monster-models`，确保这些问题不会因规范重排重新引入。
+
+## 拆分功能回归
+
+不得为拆分删除原眼睑、脱壳网格、物理骨链或静默丢弃配置；版本 2 必须使用双 SHA 绑定，逐动作检查实际解码轨道，冲突骨链暂停且原动作保留。检查源事件、节点所有权、恢复、旧版回退、缓存损坏及多实例隔离。参见[拆分 V2](rendering/MOTION_SPLIT.md)。

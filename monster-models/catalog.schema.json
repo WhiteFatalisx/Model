@@ -1211,6 +1211,9 @@
           },
           "godotSkin8": {
             "$ref": "#/$defs/godotSkin8"
+          },
+          "motionSplit": {
+            "$ref": "#/$defs/motionSplit"
           }
         }
       }
@@ -2395,6 +2398,9 @@
         },
         "godotSkin8": {
           "$ref": "#/$defs/godotSkin8"
+        },
+        "motionSplit": {
+          "$ref": "#/$defs/motionSplit"
         }
       },
       "oneOf": [
@@ -3922,6 +3928,108 @@
           }
         }
       }
+    },
+    "motionSplit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "baseSha",
+        "sha",
+        "file",
+        "size",
+        "releaseTag"
+      ],
+      "properties": {
+        "version": {
+          "type": "integer",
+          "enum": [
+            1,
+            2
+          ]
+        },
+        "baseSha": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "sha": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "file": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]{1,80}\\.glb$"
+        },
+        "size": {
+          "type": "integer",
+          "minimum": 28,
+          "maximum": 402653184
+        },
+        "releaseTag": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,79}$"
+        },
+        "physics": {
+          "$ref": "#/$defs/nativePhysicsRef"
+        },
+        "sourcePhysics": {
+          "$ref": "#/$defs/nativePhysicsRef"
+        },
+        "eyeVisibility": {
+          "$ref": "#/$defs/eyeVisibility"
+        },
+        "visibilityModes": {
+          "type": "array",
+          "maxItems": 16,
+          "items": {
+            "$ref": "#/$defs/visibilityMode"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "version": {
+                "const": 1
+              }
+            }
+          },
+          "then": {
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "sourcePhysics"
+                  ]
+                },
+                {
+                  "required": [
+                    "eyeVisibility"
+                  ]
+                },
+                {
+                  "required": [
+                    "visibilityModes"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "sourcePhysics"
+            ]
+          },
+          "then": {
+            "required": [
+              "physics"
+            ]
+          }
+        }
+      ]
     }
   }
 }

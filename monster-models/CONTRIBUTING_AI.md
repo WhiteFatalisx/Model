@@ -61,7 +61,7 @@ python tools/catalog/split_catalog.py verify monster-models
 python monster-models/validate_submission.py monster-models/catalog.json --catalog-only
 ```
 
-外观/附件/身体/眼睑/火焰/八权重等对应校验器在 monster-models/ 中，按其帮助参数运行。快速底模须核验完整模型与静态内容一致、每个分组和 VSM 成员 SHA、动作目标和物理驱动冲突。不能因校验器尚无某项功能而省略运行时测试。
+外观/附件/身体/眼睑/火焰/八权重等对应校验器在 monster-models/ 中，按其帮助参数运行。新投稿使用[拆分 V2](../docs/rendering/MOTION_SPLIT.md)与 tools/motion-split/build_feature_split.py。眨眼、固定主体脱壳、原参数物理不再与拆分互斥；双 SHA 精确绑定，原事件、部件、原骨链参数不得删改。校验全部静态内容、每个分组及 VSM 成员字节、动作目标和逐动作骨链冲突。若原始事件或物理未提取，列明缺失，不猜造；正式启用前须通过客户端与真机验收。
 
 参考：[源参数保全](../tools/source-intake/SOURCE_INTAKE.md)、[主体选择](../tools/source-intake/PRIMARY_MODEL_GUARD.md)、[故障排查](../docs/TROUBLESHOOTING.md)、[验收模板](../docs/VALIDATION.md)、[快速加载](../docs/rendering/MOTION_SPLIT.md)。
 

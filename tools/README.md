@@ -7,3 +7,5 @@
 [source-intake/](source-intake/) 提供独立的本地源文件保全、转换追溯和投稿摘要工具；解包与转换推荐参阅外部 [MH-studio](https://github.com/OLYJNO/MH-studio)，不包含上游程序或游戏资源。
 
 提交前参见 [贡献流程](../docs/CONTRIBUTING.md)、[自动化工作指引](../monster-models/CONTRIBUTING_AI.md) 与 [验收规范](../docs/VALIDATION.md)。
+
+- [动作拆分 V2 工具](motion-split/README.md)：快速底模、VSM1、眨眼、固定主体显隐和原参数物理的独立校验与绑定。

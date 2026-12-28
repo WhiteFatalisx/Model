@@ -21,7 +21,7 @@
 | 基础模型 | 是 | `<Monster>_All_Actions.glb`，glTF 2.0，≤384 MiB |
 | 图标 | 是 | `<Monster>_Icon.png`，宽高均为 1–512 像素（建议 256×256），游戏对应作品的图鉴图标，透明底，≤256 KiB |
 | 每项可选 MOD | 按需 | `<Monster>_<Mode>.glb`，≤128 MiB |
-| 快速底模与分组动作 | 按需 | `<Monster>_QuickLoad_v1.glb` 与 VSM1 ZIP，见分离动作规范 |
+| 快速底模与分组动作 | 按需 | `<Monster>_QuickLoad_v2.glb（V1 兼容）` 与 VSM1 ZIP，见分离动作规范 |
 | 作者目录 | 是 | 同 EM 的 info / features JSON，UTF-8；合并后的 entry.json 仅供本地校验 |
 | 验证结果 | 是 | 动作数、骨骼数、文件大小、SHA-256、检测结果 |
 
@@ -221,7 +221,7 @@ Godot 相机跟随当前模型中心或选取的实际骨骼。不要通过改�
 
 #### 2. 模型功能（features/em080.json）
 
-基础模型保留完整动作和原参数物理，快速底模提供独立动作组及匹配的物理引用。无 Mod 时保留空数组。字段值均来自已发布资源。
+以下为已经发布的 V1 兼容示例。新投稿采用 [拆分 V2](../docs/rendering/MOTION_SPLIT.md)，并在存在眨眼、显隐或物理时分别提供精确 SHA 绑定。无 Mod 时保留空数组。字段值均来自已发布资源。
 
 ```json
 {
@@ -584,7 +584,7 @@ prefab 无 socket 且 relative transform 真等于原根坐标时，才可写 pa
 - `visibilityModes` 适用于基础 GLB 已有的可移除网格。每项使用 `id/title/baseSha/hideNodes/defaultEnabled`；SHA 等于当前基础 GLB，隐藏集合包含 1–128 个唯一实际网格。不得隐藏静态隐藏节点、动态眼部、其他 MOD 或可替换身体控制的部件。切换仅改变原模型网格的可见性，可恢复原部件；不增加虚构模型附件。不支持该配置时维持基础显隐。
 - 独立模型可使用顶层 `physics` 描述符：`schema:1, assetSha, releaseTag, file, size, sha, defaultEnabled`。配置为同仓库 Release 内不超过 65536 字节的 JSON，须完整校验后再更新指针。拒绝模型 SHA、骨架关系、源配置或动画通道不匹配。带 `allowConstantAuthored` 的独立配置须校验原动画所有目标骨骼含终端的旋转与缩放键在各个动作内恒定、无平移通道；不得覆盖变化的原始动作。源参数重建不等于复制原游戏物理解算器，碰撞及未知参数不得编造。
 - 功能描述符均位于对应 EM 的 features JSON，不更改信息索引字段、不新增不兼容的 `mods.kind`。基础 GLB 变更后必须重新验证各项 SHA 绑定的功能。
-- 具有 `motionSplit` 的模型如需启用物理，保留顶层完整 GLB 的 `physics`，并在 `motionSplit.physics` 提供独立描述符，`assetSha` 为快速加载底模 SHA，默认开关与完整模型一致。配置仅允许同一原始骨链的精确重绑定；逐项核对静态骨架、网格、材质、贴图、全部分离动作目标与 SHA，不允许驱动骨骼覆盖已存在的动作轨道。不支持分离版本时回退完整 GLB 及原物理配置；不支持此接口的其他功能仍不得自动迁移。
+- 拆分 V2 允许原版眨眼、固定主体脱壳显隐与源参数物理。完整模型和快速底模分别绑定 SHA；原骨链配置须精确复用，按实际解码 VSM 动作逐链检查恒定 TRS 或有界旋转参考，不能无条件覆盖原动画。若原物理仅能作为证据，使用 motionSplit.sourcePhysics；旧客户端回退完整 GLB。详见[拆分 V2](../docs/rendering/MOTION_SPLIT.md)。
 - 同一怪物的不同作品模型保持各自真实模型 ID、SHA、下载缓存与同作品变种关系。`editions.json` 是独立展示分组文件，`schema:1`、`models` 数组项含 `id/family/edition`。family 为已存在且自映射的稳定根模型 ID，不按名称或外观推断作品来源；新增作品版本不得覆盖旧模型 ID。未配置作品映射时保持原 EM 分组。使用 `python monster-models/validate_editions.py monster-models/catalog.json monster-models/editions.json` 校验。
 
 ## 毛发覆盖材质
