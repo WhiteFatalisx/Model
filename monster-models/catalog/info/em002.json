@@ -12,7 +12,7 @@
         "怪物猎人：世界"
       ],
       "species": "飞龙种",
-      "detail": "无能的丈夫",
+      "detail": "里奥雷乌斯",
       "iconFile": "Rathalos_Icon.png",
       "iconSize": 107986,
       "iconSha": "11d17d8559b0c8e93487aa7dd07e7dc55938cd4259a6467638841cad4b124092",
@@ -33,7 +33,7 @@
         "怪物猎人：世界"
       ],
       "species": "飞龙种",
-      "detail": "没那么无能的丈夫",
+      "detail": "里奥雷乌斯亚种",
       "iconFile": "AzureRathalos_Icon.png",
       "iconSize": 108766,
       "iconSha": "bc3fbd5ff91d5127ff66144c48d8ab524f5d2e0e156b5b9aedadc56026a1f60a",
@@ -54,7 +54,7 @@
         "怪物猎人：世界"
       ],
       "species": "飞龙种",
-      "detail": "有点用的丈夫",
+      "detail": "里奥雷乌斯稀少种",
       "iconFile": "SilverRathalos_Icon.png",
       "iconSize": 104799,
       "iconSha": "bf9d7748b7379bafffbb12ee516f3ecb86ad12fa6ca493c8d6ee143fc92cf639",

@@ -156,7 +156,7 @@ features 每行必须重复 `id`（实际身份）与 `sha`（实际基础 GLB S
 | nameEn / nameJa | 可选真实英文、日文名称，各 ≤96 字符。 |
 | game / games | 单作品名称 / 作品名称数组 |
 | species | 物种名称 |
-| detail / detailEn | 怪物名称或已存在的别称，每项 ≤100 字符。不得填写完整体、动作数量、材质/骨骼/物理、修复情况或技术说明；这些信息放验收记录。 |
+| detail / detailEn | `detail` 为中文译名，优先使用有出处的中文学名译名，未有可靠译名时保留已有内容；新条目可使用怪物中文名。`detailEn` 为原英文名。每项 ≤100 字符。不得填写完整体、动作数量、材质/骨骼/物理、修复情况或技术说明；这些信息放验收记录。 |
 | releaseTag | 真实已发布或待创建的 Release 标签；`[A-Za-z0-9][A-Za-z0-9_.-]{0,79}` |
 | file / size / sha | GLB 文件名 / 实际字节数 / 64 位小写 SHA-256 |
 | iconFile / iconSize / iconSha | PNG 文件名 / 实际字节数 / SHA-256；三项同时提供；实际宽高均≤512 像素 |
@@ -205,7 +205,7 @@ Godot 相机跟随当前模型中心或选取的实际骨骼。不要通过改�
         "怪物猎人：世界"
       ],
       "species": "兽龙种",
-      "detail": "斩龙",
+      "detail": "迪诺巴鲁托",
       "detailEn": "Glavenus",
       "iconFile": "Glavenus_Icon_Game.png",
       "iconSize": 114714,
