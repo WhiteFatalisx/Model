@@ -9,7 +9,15 @@
       "displacementDefault": true,
       "hiddenNodes": [],
       "loopDefault": true,
-      "mods": []
+      "mods": [],
+      "motionSplit": {
+        "baseSha": "5bd6390f53d21814e1c37028b80f41c910a416078bc9bd23fb800287e5257a0e",
+        "file": "JinDahaad_QuickLoad_v2.glb",
+        "releaseTag": "jindahaad-wilds-2026-12-29-split-v2",
+        "sha": "e9deb8a20c9faefc75debc76f8fb6b651156c0a9543e2b6366a776ecf45879b8",
+        "size": 127269376,
+        "version": 2
+      }
     }
   ]
 }
